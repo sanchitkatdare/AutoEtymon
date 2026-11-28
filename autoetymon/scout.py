@@ -10,7 +10,6 @@ import urllib.request
 from . import store
 
 API = "https://en.wiktionary.org/w/api.php?"
-SEED = 20261128
 DELAY = 1.5  # seconds between requests, to respect the rate limit
 RANKS = [f"{a}-{a + 999}" for a in range(3001, 10000, 1000)]
 BLOCK = re.compile(r"fuck|shit|bitch|whore|slut|nigg|fag|cunt|dick|cock|porn|rape|rapis|retard|tits|pussy|bastard|"
@@ -44,10 +43,8 @@ def build_pool():
         page = api(action="parse", prop="links", page=f"Wiktionary:Frequency lists/TV/2006/{ranks}", redirects=1)
         words |= {x["title"] for x in page["parse"]["links"]
                   if x["ns"] == 0 and WORD.fullmatch(x["title"]) and not BLOCK.search(x["title"])}
-    words = sorted(words)
-    random.Random(SEED).shuffle(words)
-    store.write(store.POOL, words)
-    return words
+    store.write(store.POOL, sorted(words))
+    return sorted(words)
 
 
 def parse_english(extract):
@@ -102,9 +99,10 @@ def related_form(word, taken):
     return any(s in taken or s + "e" in taken for s in stems)
 
 
-def pick(count, taken, skip=()):
-    """Pick the next qualifying words from the shuffled pool."""
+def pick(count, taken, skip, seed):
+    """Draw random qualifying words. The run id is the seed, so a draw is random but repeatable."""
     pool = store.read(store.POOL) if store.POOL.exists() else build_pool()
+    random.Random(seed).shuffle(pool)
     rejected = set(store.read(store.REJECTED)) if store.REJECTED.exists() else set()
     chosen = []
     for word in pool:

@@ -102,7 +102,7 @@ def execute(run_id, kind, target):
         need = target - len(accepted)
         if need <= 0:
             break
-        words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces))
+        words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces), run_id)
         sources = {w: scout.fetch(w) for w in words}
         batches = [words[i:i + BATCH] for i in range(0, len(words), BATCH)]
         for batch in batches:

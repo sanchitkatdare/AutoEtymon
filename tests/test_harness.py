@@ -90,6 +90,16 @@ class ScoutTest(unittest.TestCase):
     def test_first_english_etymology_only(self):
         self.assertEqual(scout.parse_english(self.PAGE), ("From Old English x.", "Noun: sense one"))
 
+    def draw(self, seed):
+        with mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(store, "REJECTED", Path("none")), \
+             mock.patch.object(store, "POOL", mock.Mock()), mock.patch.object(store, "read", return_value=[f"word{c}" for c in "abcdefghijklmnop"]):
+            return scout.pick(7, {"worda"}, {"wordb"}, seed)
+
+    def test_each_run_draws_at_random(self):
+        self.assertEqual(self.draw("2026-W48"), self.draw("2026-W48"))
+        self.assertNotEqual(self.draw("2026-W48"), self.draw("2026-W49"))
+        self.assertFalse({"worda", "wordb"} & set(self.draw("2026-W48")))
+
     def test_no_english(self):
         self.assertIsNone(scout.parse_english("\n== French ==\n\n=== Etymology ===\nx\n"))
 

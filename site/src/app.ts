@@ -159,7 +159,7 @@ type Kind = "agent" | "code" | "human" | "store";
 type Part = [name: string, kind: Kind, x: number, y: number, job: string, input: string, output: string, power: string];
 const NODES: Record<string, Part> = {
   wiktionary: ["Wiktionary", "store", 20, 90, "The public source. Its text is untrusted data.", "Nothing", "Etymology text at a fixed revision", "Read only"],
-  scout: ["Scout", "code", 220, 90, "Draws words from a seeded shuffle. Fetches each source once and pins its revision.", "Word pool", "Pinned sources", "Network, writes sources"],
+  scout: ["Scout", "code", 220, 90, "Draws random words again for each run. Fetches each source once and pins its revision.", "Word pool", "Pinned sources", "Network, writes sources"],
   etymologist: ["Etymologist", "agent", 420, 90, "Turns source text into a story, a timeline and tags. Quotes the source for each step.", "Sources, lessons, rejection reasons", "Proposed entries", "No tools, no files, no network"],
   guard: ["Guard", "code", 620, 90, "Checks schema, verbatim quotes, forms, languages, dates, tags and markup.", "Proposed entries, sources", "Pass, or exact violations", "Writes regression cases"],
   skeptic: ["Skeptic", "agent", 820, 90, "Looks for prose claims that the source does not support.", "Guarded entries, sources", "A verdict for each word", "No tools, no files, no network"],
