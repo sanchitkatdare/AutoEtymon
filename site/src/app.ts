@@ -1,27 +1,37 @@
-const main = document.getElementById("main");
-let D, byWord, groupOf = {};
+import type { Audition, Data, Entry, Role } from "./types.js";
+
+type Kid = Node | string | false | null | undefined | Kid[];
+type Handler = (event: Event) => void;
+type Props = Record<string, string | number | boolean | null | undefined | Handler>;
+type Page = [title: string, ...body: Kid[]];
+
+const main = document.getElementById("main") as HTMLElement;
+let D: Data;
+let byWord = new Map<string, Entry>();
+const groupOf: Record<string, string> = {};
 
 // All data reaches the page as text nodes. Nothing here parses HTML.
-function h(tag, props = {}, ...kids) {
-  const svg = ["svg", "g", "path", "rect", "text", "defs", "marker", "polygon", "ellipse", "title"].includes(tag) && props.ns;
-  const el = svg ? document.createElementNS("http://www.w3.org/2000/svg", tag) : document.createElement(tag);
+const flat = (kids: Kid[]): (Node | string)[] => kids.flatMap(k => Array.isArray(k) ? flat(k) : k == null || k === false ? [] : [k]);
+function fill<T extends Element>(el: T, props: Props, kids: Kid[]): T {
   for (const [k, v] of Object.entries(props)) {
-    if (k === "ns" || v == null || v === false) continue;
-    if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
-    else if (k === "class") el.setAttribute("class", v);
-    else el.setAttribute(k, v === true ? "" : v);
+    if (v == null || v === false) continue;
+    if (typeof v === "function") el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : String(v));
   }
-  el.append(...kids.flat().filter(k => k != null && k !== false));
+  el.append(...flat(kids));
   return el;
 }
-const s = (tag, props, ...kids) => h(tag, { ...props, ns: 1 }, ...kids);
-const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
-const wordHref = w => `#/w/${encodeURIComponent(w)}`;
-const wordLink = w => h("a", { href: wordHref(w) }, w);
-const safeUrl = u => /^https:\/\/en\.wiktionary\.org\//.test(u) ? u : "#/";
-const tagList = e => h("ul", { class: "tags", "aria-label": "Type tags", role: "list" },
+const h = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Props = {}, ...kids: Kid[]): HTMLElementTagNameMap[K] =>
+  fill(document.createElement(tag), props, kids);
+const s = (tag: string, props: Props, ...kids: Kid[]): SVGElement => fill(document.createElementNS("http://www.w3.org/2000/svg", tag), props, kids);
+const valueOf = (event: Event): string => (event.target as HTMLInputElement | HTMLSelectElement).value;
+const plural = (n: number, one: string, many = one + "s"): string => `${n} ${n === 1 ? one : many}`;
+const wordHref = (w: string): string => `#/w/${encodeURIComponent(w)}`;
+const wordLink = (w: string) => h("a", { href: wordHref(w) }, w);
+const safeUrl = (u: string): string => /^https:\/\/en\.wiktionary\.org\//.test(u) ? u : "#/";
+const tagList = (e: Entry) => h("ul", { class: "tags", "aria-label": "Type tags", role: "list" },
   e.tag_names.map(t => h("li", { class: `tag ${groupOf[t]}` }, t.replaceAll("-", " "))));
-const ERAS = {
+const ERAS: Record<string, string> = {
   "Proto-Indo-European": "about 4500-2500 BCE", "Proto-Germanic": "about 500 BCE-200 CE", "Proto-West Germanic": "about 1-600 CE",
   "Ancient Greek": "about 800 BCE-600 CE", "Latin": "about 75 BCE onward", "Late Latin": "about 200-700", "Vulgar Latin": "about 1-700",
   "Medieval Latin": "about 700-1500", "New Latin": "about 1500 onward", "Old English": "about 450-1150", "Middle English": "about 1150-1500",
@@ -29,18 +39,19 @@ const ERAS = {
   "Old High German": "about 750-1050", "Middle High German": "about 1050-1350", "Middle Dutch": "about 1150-1500",
   "Middle Low German": "about 1200-1600", "Old Italian": "about 1200-1500", "Old Persian": "about 525-330 BCE",
 };
-const isModern = l => /^(modern )?english$/i.test(l);
-const langs = e => [...new Set(e.stages.map(x => x.lang).filter(l => !isModern(l)))];
-const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+const isModern = (l: string): boolean => /^(modern )?english$/i.test(l);
+const langs = (e: Entry): string[] => [...new Set(e.stages.map(x => x.lang).filter(l => !isModern(l)))];
+const today = (): number => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
 
 /* Atlas */
-const state = { q: "", tags: new Set(), status: "", sort: "az" };
-function atlas() {
-  const pick = D.words[today() * 37 % D.words.length];
+type Sort = "az" | "new" | "deep";
+const state = { q: "", tags: new Set<string>(), status: "", sort: "az" as Sort };
+function atlas(): Page {
+  const pick = D.words[today() * 37 % D.words.length]!;
   const last = D.runs.filter(r => r.promoted && r.kind === "weekly").at(-1);
   const fresh = last ? D.words.filter(e => e.run === last.id) : [];
-  const counts = {};
-  D.words.forEach(e => e.tag_names.forEach(t => counts[t] = (counts[t] || 0) + 1));
+  const counts: Record<string, number> = {};
+  D.words.forEach(e => e.tag_names.forEach(t => counts[t] = (counts[t] ?? 0) + 1));
   const status = h("p", { role: "status", class: "soft" });
   const list = h("ul", { class: "cards", role: "list" });
   const clear = h("button", { type: "button", onclick() { Object.assign(state, { q: "", status: "", tags: new Set() }); render(true); } }, "Clear filters");
@@ -49,7 +60,7 @@ function atlas() {
     const found = D.words.filter(e => (!state.status || e.status === state.status) &&
       [...state.tags].every(t => e.tag_names.includes(t)) &&
       (!q || [e.word, e.gloss, e.story, ...e.stages.flatMap(x => [x.lang, x.form, x.meaning])].some(t => t.toLowerCase().includes(q))));
-    const sorts = { az: (a, b) => a.word.localeCompare(b.word), new: (a, b) => b.added.localeCompare(a.added) || b.run.localeCompare(a.run) || a.word.localeCompare(b.word),
+    const sorts: Record<Sort, (a: Entry, b: Entry) => number> = { az: (a, b) => a.word.localeCompare(b.word), new: (a, b) => b.added.localeCompare(a.added) || b.run.localeCompare(a.run) || a.word.localeCompare(b.word),
       deep: (a, b) => b.stages.length - a.stages.length || a.word.localeCompare(b.word) };
     found.sort(sorts[state.sort]);
     status.textContent = found.length ? `${found.length} of ${plural(D.words.length, "word")}` : "No word matches. Remove a filter or change the search.";
@@ -58,26 +69,26 @@ function atlas() {
     list.replaceChildren(...found.map(e => h("li", {}, wordLink(e.word), h("p", {}, e.gloss),
       h("p", { class: "route" }, langs(e).slice(0, 3).join(" → ") || (e.status === "unknown" ? "Origin unknown" : "Formed in English")), tagList(e))));
   };
-  const input = h("input", { id: "q", type: "search", autocomplete: "off", oninput(ev) { state.q = ev.target.value; apply(); } });
+  const input = h("input", { id: "q", type: "search", autocomplete: "off", oninput(ev) { state.q = valueOf(ev); apply(); } });
   input.value = state.q;
-  const select = (id, label, key, options) => {
-    const el = h("select", { id, onchange(ev) { state[key] = ev.target.value; apply(); } }, options.map(([v, t]) => h("option", { value: v }, t)));
+  const select = (id: string, label: string, key: "status" | "sort", options: [string, string][]) => {
+    const el = h("select", { id, onchange(ev) { if (key === "sort") state.sort = valueOf(ev) as Sort; else state.status = valueOf(ev); apply(); } }, options.map(([v, t]) => h("option", { value: v }, t)));
     el.value = state[key];
     return h("label", { for: id }, label, el);
   };
   const filters = h("div", { class: "filters" }, Object.entries(D.tag_groups).map(([name, tags]) => {
     const present = tags.filter(t => counts[t]);
-    return present.length > 0 && h("div", { role: "group", "aria-label": `${name} tags` }, h("span", { class: "group" }, name[0].toUpperCase() + name.slice(1)),
+    return present.length > 0 && h("div", { role: "group", "aria-label": `${name} tags` }, h("span", { class: "group" }, name.charAt(0).toUpperCase() + name.slice(1)),
       present.map(t => h("button", { type: "button", class: "chip", "aria-pressed": String(state.tags.has(t)), onclick(ev) {
         state.tags.has(t) ? state.tags.delete(t) : state.tags.add(t);
-        ev.currentTarget.setAttribute("aria-pressed", String(state.tags.has(t))); apply();
+        (ev.currentTarget as Element).setAttribute("aria-pressed", String(state.tags.has(t))); apply();
       } }, `${t.replaceAll("-", " ")} ${counts[t]}`)));
   }));
   apply();
   return ["Atlas", h("h1", { class: "soft small", tabindex: -1 }, "Word of the day"),
     h("div", { class: "lead" }, h("div", {}, h("a", { class: "big", href: wordHref(pick.word) }, pick.word), h("p", { class: "soft" }, pick.gloss)),
       h("div", {}, h("p", {}, pick.story), tagList(pick))),
-    fresh.length > 0 && [h("h2", {}, `Added in ${last.id}`), h("ul", { class: "inline" }, fresh.map(e => h("li", {}, wordLink(e.word))))],
+    fresh.length > 0 && [h("h2", {}, `Added in ${last?.id}`), h("ul", { class: "inline" }, fresh.map(e => h("li", {}, wordLink(e.word))))],
     h("h2", {}, "All words"),
     h("div", { class: "controls" }, h("label", { for: "q", class: "q" }, "Search words, meanings, languages", input),
       select("status", "Evidence", "status", [["", "Any"], ["attested", "Attested"], ["disputed", "Disputed"], ["unknown", "Unknown"]]),
@@ -86,18 +97,18 @@ function atlas() {
 }
 
 /* Word */
-const RELATION = { origin: "Earliest form given", inherited: "Inherited from the form above", borrowed: "Borrowed from the form above", derived: "Derived from the form above",
+const RELATION: Record<string, string> = { origin: "Earliest form given", inherited: "Inherited from the form above", borrowed: "Borrowed from the form above", derived: "Derived from the form above",
   compound: "Compound", affixed: "Formed with an affix", blend: "Blend", clipping: "Shortened", "back-formation": "Back-formation", calque: "Loan translation", coined: "Coined", uncertain: "The link is uncertain" };
-const evidence = quote => h("details", {}, h("summary", {}, "Source text"), h("blockquote", {}, quote));
-function highlighted(e) {
-  const text = e.source_text, hits = [];
+const evidence = (quote: string) => h("details", {}, h("summary", {}, "Source text"), h("blockquote", {}, quote));
+function highlighted(e: Entry): Kid[] {
+  const text = e.source_text, hits: [number, number][] = [];
   for (const q of e.stages.map(x => x.quote)) { const i = text.indexOf(q); if (i >= 0) hits.push([i, i + q.length]); }
   hits.sort((a, b) => a[0] - b[0]);
-  const out = []; let at = 0;
+  const out: Kid[] = []; let at = 0;
   for (const [a, b] of hits) { if (b <= at) continue; const from = Math.max(a, at); out.push(text.slice(at, from), h("mark", {}, text.slice(from, b))); at = b; }
   return [...out, text.slice(at)];
 }
-function word(name) {
+function word(name: string): Page {
   const e = byWord.get(name);
   if (!e) return missing(`The atlas does not have "${name}".`);
   const steps = e.stages.map(x => h("li", { class: x.relation === "uncertain" ? "unsure" : "" },
@@ -128,23 +139,25 @@ function word(name) {
 }
 
 /* Origins */
-function origins() {
-  const map = {};
+function origins(): Page {
+  const map: Record<string, string[]> = {};
   D.words.forEach(e => langs(e).forEach(l => (map[l] ||= []).push(e.word)));
   const rows = Object.entries(map).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
-  const links = words => h("ul", { class: "inline" }, words.map(w => h("li", {}, wordLink(w))));
-  const row = ([name, words], max) => {
-    const fill = h("span", { class: "fill" }); fill.style.width = `${words.length / max * 100}%`;
-    return h("li", {}, h("details", {}, h("summary", {}, h("span", {}, name), fill, h("span", { class: "num" }, String(words.length))), links(words)));
+  const links = (words: string[]) => h("ul", { class: "inline" }, words.map(w => h("li", {}, wordLink(w))));
+  const row = ([name, words]: [string, string[]], max: number) => {
+    const bar = h("span", { class: "fill" }); bar.style.width = `${words.length / max * 100}%`;
+    return h("li", {}, h("details", {}, h("summary", {}, h("span", {}, name), bar, h("span", { class: "num" }, String(words.length))), links(words)));
   };
   return ["Origins", h("h1", { tabindex: -1 }, "Where the words come from"), h("p", { class: "soft" }, "A word counts once for each language on its route, so the totals overlap."),
-    h("h2", {}, "Languages on the route"), h("ul", { class: "bars", role: "list" }, rows.map(r => row(r, rows[0][1].length))),
+    h("h2", {}, "Languages on the route"), h("ul", { class: "bars", role: "list" }, rows.map(r => row(r, rows[0]![1].length))),
     h("h2", {}, "Shared ancestors"), h("p", { class: "soft" }, "Code finds these. Two words are relatives only if they share the exact same ancestor form."),
     D.ancestors.length ? h("ul", { class: "plain" }, D.ancestors.map(a => h("li", {}, h("h3", {}, `${a.form} `, h("span", { class: "soft" }, a.lang)), links(a.words)))) : h("p", {}, "No two words share an ancestor yet.")];
 }
 
 /* System */
-const NODES = {
+type Kind = "agent" | "code" | "human" | "store";
+type Part = [name: string, kind: Kind, x: number, y: number, job: string, input: string, output: string, power: string];
+const NODES: Record<string, Part> = {
   wiktionary: ["Wiktionary", "store", 20, 90, "The public source. Its text is untrusted data.", "Nothing", "Etymology text at a fixed revision", "Read only"],
   scout: ["Scout", "code", 220, 90, "Draws words from a seeded shuffle. Fetches each source once and pins its revision.", "Word pool", "Pinned sources", "Network, writes sources"],
   etymologist: ["Etymologist", "agent", 420, 90, "Turns source text into a story, a timeline and tags. Quotes the source for each step.", "Sources, lessons, rejection reasons", "Proposed entries", "No tools, no files, no network"],
@@ -158,7 +171,7 @@ const NODES = {
   human: ["Human", "human", 420, 400, "Accepts or rejects each lesson. No agent can change its own rules.", "Proposed lesson", "Decision", "Full control"],
   lessons: ["Lessons", "store", 220, 400, "At most 12 accepted lessons. They join the Etymologist prompt.", "Accepted lesson", "Prompt text", "Human writes"],
 };
-const EDGES = [
+const EDGES: [path: string, label: string, x: number, y: number, back?: 1][] = [
   ["M150 120H216", "reads", 183, 112], ["M350 120H416", "sources", 383, 112], ["M550 120H616", "entries", 583, 112], ["M750 120H816", "passes", 783, 112],
   ["M665 90V62H505V86", "violations", 585, 56, 1], ["M885 90V28H465V86", "unsupported claims", 675, 22, 1],
   ["M685 150V246", "rejections", 722, 205], ["M750 280H816", "replay", 783, 272], ["M885 150V246", "supported", 920, 205],
@@ -166,27 +179,29 @@ const EDGES = [
   ["M950 120H972V430H954", "failures", 944, 372], ["M820 430H554", "one lesson", 687, 422], ["M420 430H354", "accepts", 386, 422],
   ["M220 430H190V190H485V154", "joins the prompt", 290, 182],
 ];
-function diagram(onpick) {
+function diagram(onpick: (id: string) => void): [SVGElement, Record<string, SVGElement>] {
   const svg = s("svg", { viewBox: "0 0 990 480", role: "group", "aria-label": "System diagram. Select a part to read about it." },
     s("defs", {}, ["", "back"].map(k => s("marker", { id: "arrow" + k, markerWidth: 8, markerHeight: 8, refX: 7, refY: 4, orient: "auto", markerUnits: "userSpaceOnUse" }, s("polygon", { points: "0,0 8,4 0,8", class: `head ${k}` })))),
     EDGES.map(([d, label, x, y, back]) => s("g", { "aria-hidden": "true" }, s("path", { d, class: back ? "edge back" : "edge", "marker-end": `url(#arrow${back ? "back" : ""})` }), s("text", { x, y, class: "lbl", "text-anchor": "middle" }, label))));
-  const shapes = {
+  const shapes: Record<Kind, (x: number, y: number) => SVGElement> = {
     code: (x, y) => s("rect", { x, y, width: 130, height: 60, class: "shape" }), agent: (x, y) => s("rect", { x, y, width: 130, height: 60, rx: 30, class: "shape" }),
     human: (x, y) => s("polygon", { points: `${x + 18},${y} ${x + 112},${y} ${x + 130},${y + 30} ${x + 112},${y + 60} ${x + 18},${y + 60} ${x},${y + 30}`, class: "shape" }),
     store: (x, y) => s("path", { d: `M${x} ${y + 8}a65 8 0 0 1 130 0v44a65 8 0 0 1 -130 0zM${x} ${y + 8}a65 8 0 0 0 130 0`, class: "shape" }),
   };
-  const els = {};
+  const els: Record<string, SVGElement> = {};
   for (const [id, [name, kind, x, y]] of Object.entries(NODES)) {
     const go = () => onpick(id);
-    els[id] = s("g", { class: `node ${kind}`, role: "button", tabindex: 0, "aria-pressed": "false", "aria-label": `${name}, ${kind}`, onclick: go,
-      onkeydown(ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } } },
+    const node = s("g", { class: `node ${kind}`, role: "button", tabindex: 0, "aria-pressed": "false", "aria-label": `${name}, ${kind}`, onclick: go,
+      onkeydown(ev) { const { key } = ev as KeyboardEvent; if (key === "Enter" || key === " ") { ev.preventDefault(); go(); } } },
       shapes[kind](x, y), s("text", { x: x + 65, y: y + 32, class: "name", "text-anchor": "middle" }, name), s("text", { x: x + 65, y: y + 48, class: "kind", "text-anchor": "middle" }, kind));
-    svg.append(els[id]);
+    els[id] = node;
+    svg.append(node);
   }
   return [svg, els];
 }
-function replaySteps(e) {
-  const out = [["scout", `Pinned revision ${e.rev} of "${e.word}".`]];
+type Step = [node: string, text: string, bad?: 1];
+function replaySteps(e: Entry): Step[] {
+  const out: Step[] = [["scout", `Pinned revision ${e.rev} of "${e.word}".`]];
   e.trace.forEach((a, i) => {
     const why = a.problems.map(p => `${p.code}: ${p.detail}`).join(" ");
     out.push(["etymologist", i ? `Attempt ${i + 1}: rewrote the entry with the rejection reasons.` : `Proposed ${plural(e.stages.length, "timeline stage")} and ${plural(e.tags.length, "tag")}.`]);
@@ -197,22 +212,22 @@ function replaySteps(e) {
   });
   return [...out, ["examiner", "The whole atlas and every regression case passed."], ["librarian", `Promoted the batch ${e.run}.`], ["atlas", `"${e.word}" is public.`]];
 }
-function system(name) {
+function system(name?: string): Page {
   const info = h("div", { class: "note", "aria-live": "polite" });
-  const show = id => {
-    const [title, kind, , , job, input, output, power] = NODES[id];
+  const show = (id: string): void => {
+    const [title, kind, , , job, input, output, power] = NODES[id]!;
     info.replaceChildren(h("h3", {}, `${title} (${kind})`), h("p", {}, job), h("dl", {}, h("dt", {}, "Receives"), h("dd", {}, input), h("dt", {}, "Returns"), h("dd", {}, output), h("dt", {}, "Permissions"), h("dd", {}, power)));
     for (const [k, el] of Object.entries(els)) el.setAttribute("aria-pressed", String(k === id));
   };
   const [svg, els] = diagram(show);
   const hard = [...D.words].sort((a, b) => b.trace.length - a.trace.length || a.word.localeCompare(b.word));
-  let current = byWord.get(name) || hard[0], steps, at;
+  let current = byWord.get(name ?? "") ?? hard[0]!, steps: Step[] = [], at = -1;
   const list = h("ol", { class: "steps" });
   const said = h("p", { role: "status" });
   const mark = () => {
     Object.values(els).forEach(el => el.classList.remove("live", "reject"));
-    list.replaceChildren(...steps.slice(0, at + 1).map(([id, text, bad], i) => h("li", { class: bad ? "bad" : "", "aria-current": i === at ? "step" : null }, `${NODES[id][0]}: ${text}`)));
-    if (at >= 0) { const [id, , bad] = steps[at]; els[id].classList.add(bad ? "reject" : "live"); els[id].classList.add("live"); show(id); }
+    list.replaceChildren(...steps.slice(0, at + 1).map(([id, text, bad], i) => h("li", { class: bad ? "bad" : "", "aria-current": i === at ? "step" : null }, `${NODES[id]![0]}: ${text}`)));
+    if (at >= 0) { const [id, , bad] = steps[at]!; els[id]!.classList.add("live"); if (bad) els[id]!.classList.add("reject"); show(id); }
     said.textContent = at < 0 ? `${plural(steps.length, "step")}, ${plural(current.trace.length, "attempt")}.` : `Step ${at + 1} of ${steps.length}.`;
     nextBtn.disabled = at >= steps.length - 1; backBtn.disabled = at < 0;
   };
@@ -220,7 +235,7 @@ function system(name) {
   const nextBtn = h("button", { type: "button", onclick() { at++; mark(); } }, "Next step");
   const backBtn = h("button", { type: "button", onclick() { at--; mark(); } }, "Previous step");
   const allBtn = h("button", { type: "button", onclick() { at = steps.length - 1; mark(); } }, "Show all");
-  const choose = h("select", { id: "replay-word", onchange(ev) { current = byWord.get(ev.target.value); load(); } }, hard.map(e => h("option", { value: e.word }, `${e.word} (${plural(e.trace.length, "attempt")})`)));
+  const choose = h("select", { id: "replay-word", onchange(ev) { current = byWord.get(valueOf(ev)) ?? current; load(); } }, hard.map(e => h("option", { value: e.word }, `${e.word} (${plural(e.trace.length, "attempt")})`)));
   choose.value = current.word;
   show("etymologist"); load();
   return ["How it works", h("h1", { tabindex: -1 }, "How the atlas grows"),
@@ -236,50 +251,67 @@ function system(name) {
 }
 
 /* Growth */
-function growth() {
-  const sum = k => D.runs.reduce((n, r) => n + (r.score[k] || 0), 0);
-  const codes = {};
+type Table = (caption: string, heads: string[], rows: (string | number)[][]) => HTMLElement;
+function growth(): Page {
+  const sum = (k: "first_pass" | "words"): number => D.runs.reduce((n, r) => n + (r.score[k] || 0), 0);
+  const codes: Record<string, number> = {};
   D.runs.forEach(r => Object.entries(r.score.violations).forEach(([k, v]) => codes[k] = (codes[k] || 0) + v));
   const held = D.runs.flatMap(r => r.held.map(x => ({ ...x, run: r.id })));
-  const table = (caption, heads, rows) => h("div", { class: "table", tabindex: 0, role: "region", "aria-label": `${caption}, scrollable` }, h("table", {}, h("caption", {}, caption), h("thead", {}, h("tr", {}, heads.map((t, i) => h("th", { scope: "col", class: i ? "num" : "" }, t)))),
-    h("tbody", {}, rows.map(r => h("tr", {}, r.map((c, i) => i ? h("td", { class: "num" }, String(c)) : h("th", { scope: "row" }, c)))))));
+  const table: Table = (caption, heads, rows) => h("div", { class: "table", tabindex: 0, role: "region", "aria-label": `${caption}, scrollable` }, h("table", {}, h("caption", {}, caption), h("thead", {}, h("tr", {}, heads.map((t, i) => h("th", { scope: "col", class: i ? "num" : "" }, t)))),
+    h("tbody", {}, rows.map(r => h("tr", {}, r.map((c, i) => i ? h("td", { class: "num" }, String(c)) : h("th", { scope: "row" }, String(c))))))));
   const c = D.calibration;
   return ["Growth", h("h1", { tabindex: -1 }, "Growth and scorecard"),
-    h("dl", { class: "figures" }, [["words in the atlas", D.words.length], ["passed on the first attempt", `${sum("first_pass")} of ${sum("words")}`], ["regression cases", Object.values(D.cases).reduce((a, b) => a + b, 0)], ["USD estimate at API list price", sum("cost_usd").toFixed(2)]].map(([t, v]) => h("div", {}, h("dt", {}, t), h("dd", { class: "num" }, String(v))))),
-    h("h2", {}, "Runs"), table("One row for each run", ["Run", "Tried", "First pass", "Accepted", "Held", "Atlas size", "Estimate USD", "Agent seconds", "Promoted"], D.runs.map(r => [r.id, r.score.words, r.score.first_pass, r.score.accepted, r.score.held, r.total_words, r.score.cost_usd.toFixed(2), Math.round(r.score.agent_seconds), r.promoted ? "yes" : "no"])),
+    h("dl", { class: "figures" }, ([["words in the atlas", D.words.length], ["passed on the first attempt", `${sum("first_pass")} of ${sum("words")}`], ["regression cases", Object.values(D.cases).reduce((a, b) => a + b, 0)], ["words written by a free model", D.runs.filter(r => r.model.startsWith("gemini") && r.promoted).reduce((n, r) => n + r.score.accepted, 0)]] as [string, string | number][]).map(([t, v]) => h("div", {}, h("dt", {}, t), h("dd", { class: "num" }, String(v))))),
+    h("h2", {}, "Runs"), table("One row for each run", ["Run", "Model", "Tried", "First pass", "Accepted", "Held", "Atlas size", "Estimate USD", "Agent seconds", "Promoted"], D.runs.map(r => [r.id, r.model, r.score.words, r.score.first_pass, r.score.accepted, r.score.held, r.total_words, r.score.cost_usd.toFixed(2), Math.round(r.score.agent_seconds), r.promoted ? "yes" : "no"])),
     h("h2", {}, "Failures caught"), Object.keys(codes).length ? table("Violations by rule, all runs", ["Rule", "Count", "Regression cases"], Object.entries(codes).sort((a, b) => b[1] - a[1]).map(([k, v]) => [k, v, D.cases[k] || 0])) : h("p", {}, "No failures yet."),
-    h("h2", {}, "Is the Skeptic reliable?"), c ? h("p", {}, `It saw ${c.claims} labelled claims, of which ${c.unsupported} were false. It caught ${c.caught} and raised ${plural(c.false_alarms, "false alarm")}. This is a small set of clear cases. The Skeptic and the Etymologist use the same model, so they can share blind spots.`) : h("p", {}, "Not calibrated yet."),
+    h("h2", {}, "Is the Skeptic reliable?"), c ? h("p", {}, `It saw ${c.claims} labelled claims, of which ${c.unsupported} were false. It caught ${c.caught} and raised ${plural(c.false_alarms, "false alarm")}. The Skeptic uses ${c.model}. The harness author wrote the claims, so the set is small and not independent.`) : h("p", {}, "Not calibrated yet."),
+    observability(table),
     h("h2", {}, "Lessons"), D.lessons.length ? h("ul", {}, D.lessons.map(t => h("li", {}, t))) : h("p", {}, "No lesson is accepted yet."),
     D.proposals.map(p => h("div", { class: "note" }, h("h3", {}, `${p.run}: ${p.status}`), h("p", {}, p.lesson), h("p", { class: "soft small" }, p.cause))),
     h("h2", {}, "Held words"), held.length ? h("ul", {}, held.map(x => h("li", {}, h("strong", {}, x.word), ` (${x.run}): ${x.attempts.at(-1)?.problems.map(p => p.detail).join(" ")}`))) : h("p", {}, "No word is held.")];
 }
 
-const missing = text => ["Not found", h("h1", { tabindex: -1 }, "Not found"), h("p", {}, text), h("p", {}, h("a", { href: "#/" }, "Open the atlas"))];
-function render(focus) {
+function observability(table: Table): Kid[] {
+  const R = D.registry, role = (m: string): string => Object.entries(R.active).filter(([, v]) => v === m).map(([k]) => k).join(", ") || "standby";
+  const test = (r: Role, m: string): string => { const a: Audition | undefined = R.auditions[r][m]; return a ? `${a.passed ? "passed" : "failed"}: ${a.detail}` : "not tested"; };
+  const traced = D.runs.filter(r => r.spans.length).at(-1);
+  const out = [h("h2", {}, "Models"), h("p", {}, `Before each run, code reads Google's model list, price page and shutdown dates. It tests new free models on fixed work and switches to the newest model that passes. A model without a proven free tier is never called. Last check: ${R.checked || "never"}.`),
+    table("Free models, newest first", ["Model", "Role", "Writer test", "Judge test", "Shutdown"], Object.keys(R.free).sort((a, b) => b.localeCompare(a, "en", { numeric: true })).map(m => [m, role(m), test("writer", m), test("judge", m), R.free[m]?.shutdown ?? "not announced"])),
+    h("details", {}, h("summary", {}, `Model history, ${plural(R.events.length, "event")}`), h("ul", {}, R.events.toReversed().map(e => h("li", {}, `${e.date} ${e.kind}: ${e.text}`)))),
+    h("h2", {}, "Agent calls"), table("All runs, by agent and model", ["Agent", "Model", "Calls", "Failed", "Retries", "Median s", "p95 s", "Tokens in", "Tokens out"], D.telemetry.map(t => [t.agent, t.model, t.calls, t.failed, t.retries, t.p50, t.p95, t.tokens_in.toLocaleString("en"), t.tokens_out.toLocaleString("en")]))];
+  if (!traced) return out;
+  const t0 = Math.min(...traced.spans.map(x => x.start)), end = Math.max(...traced.spans.map(x => x.start + x.seconds)) - t0 || 1;
+  return [...out, h("h2", {}, `Trace of ${traced.id}`), h("p", { class: "soft" }, `${plural(traced.spans.length, "call")} in ${Math.round(end)} seconds. Each bar starts when the call starts.`),
+    h("ol", { class: "trace", role: "list" }, traced.spans.map(x => { const bar = h("span", { class: x.ok ? "fill" : "fill failed" }); bar.style.marginLeft = `${(x.start - t0) / end * 100}%`; bar.style.width = `${x.seconds / end * 100}%`;
+      return h("li", {}, h("span", {}, `${x.agent} · ${x.model}`), h("span", { class: "lane" }, bar), h("span", { class: "num" }, `${x.seconds}s${x.ok ? "" : " failed"}${x.errors.length ? ` (${x.errors.join(", ")})` : ""}`)); }))];
+}
+
+const missing = (text: string): Page => ["Not found", h("h1", { tabindex: -1 }, "Not found"), h("p", {}, text), h("p", {}, h("a", { href: "#/" }, "Open the atlas"))];
+function render(focus = false): void {
   if (location.hash === "#main") { main.focus(); return; }
   const [view = "", arg] = location.hash.replace(/^#\/?/, "").split("/").map(x => { try { return decodeURIComponent(x); } catch { return x; } });
-  const views = { "": atlas, w: () => word(arg), origins, system: () => system(arg), growth };
-  const [title, ...body] = Object.hasOwn(views, view) ? views[view]() : missing("This page does not exist.");
-  main.replaceChildren(...body.flat().filter(Boolean));
+  const views: Record<string, () => Page> = { "": atlas, w: () => word(arg ?? ""), origins, system: () => system(arg), growth };
+  const [title, ...body] = Object.hasOwn(views, view) ? views[view]!() : missing("This page does not exist.");
+  main.replaceChildren(...flat(body));
   document.title = `${title} | AutoEtymon`;
-  document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === (view === "w" ? "" : view) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  document.querySelectorAll<HTMLElement>("[data-nav]").forEach(a => a.dataset.nav === (view === "w" ? "" : view) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (focus) { scrollTo(0, 0); main.querySelector("h1")?.focus({ preventScroll: true }); }
 }
-const button = document.getElementById("theme");
-const dark = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
-const label = () => button.textContent = dark() ? "Light theme" : "Dark theme";
+const button = document.getElementById("theme") as HTMLButtonElement;
+const dark = (): boolean => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
+const label = (): string => button.textContent = dark() ? "Light theme" : "Dark theme";
 button.addEventListener("click", () => { const t = dark() ? "light" : "dark"; document.documentElement.dataset.theme = t; try { localStorage.setItem("theme", t); } catch {} label(); });
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", label);
 label();
 try {
   const response = await fetch("data.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(`status ${response.status}`);
-  D = await response.json();
+  D = await response.json() as Data;
   if (!D.words.length) throw new Error("the atlas is empty");
   byWord = new Map(D.words.map(e => [e.word, e]));
   for (const [g, tags] of Object.entries(D.tag_groups)) tags.forEach(t => groupOf[t] = g);
   addEventListener("hashchange", () => render(location.hash !== "#main"));
   render();
 } catch (error) {
-  main.replaceChildren(h("h1", {}, "The atlas did not load"), h("p", {}, `Reason: ${error.message}. Run "make serve" and reload this page.`));
+  main.replaceChildren(h("h1", {}, "The atlas did not load"), h("p", {}, `Reason: ${error instanceof Error ? error.message : "unknown"}. Reload this page.`));
 }

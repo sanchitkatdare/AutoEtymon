@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ES2022", "moduleResolution": "bundler", "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "strict": true, "noUncheckedIndexedAccess": true, "noImplicitReturns": true, "noUnusedLocals": true, "noUnusedParameters": true,
+    "types": [], "rootDir": "site/src", "outDir": "dist", "noEmitOnError": true
+  },
+  "include": ["site/src"]
+}

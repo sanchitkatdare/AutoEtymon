@@ -6,3 +6,5 @@ __pycache__/
 data/.staging-*
 .env*
 .claude/
+node_modules/
+dist/
