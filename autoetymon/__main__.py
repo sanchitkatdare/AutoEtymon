@@ -4,7 +4,7 @@ import re
 import subprocess
 import sys
 
-from . import agents, examiner, models, publish, run, scout, store
+from . import agents, examiner, models, publish, roots, run, scout, store
 
 
 def check():
@@ -66,6 +66,25 @@ def decide(name, accept):
     store.write(path, {**proposal, "status": "accepted" if accept else "rejected"})
 
 
+def root(args):
+    reviews = store.read_all(store.REVIEWS)
+    if args.decision:
+        if not (store.WORD_NAME.fullmatch(args.word or "") and args.word in reviews):
+            sys.exit("No such review.")
+        review = reviews[args.word]
+        if not 1 <= args.number <= len(review["conflicts"]):
+            sys.exit("No such conflict number.")
+        store.write(store.ROOTS, {**roots.load(), **roots.decide(review, args.number - 1, args.decision == "same")})
+    book = roots.load()
+    for word, review in reviews.items():
+        for i, c in enumerate(review["conflicts"], 1):
+            state = book.get(f"{word}|{c['id']}", "open")
+            print(f"{word} {i}: {c['id']} ({c['meaning']})\n  {c['match']} match: {c['root']} ({'; '.join(c['root_meanings'])}), "
+                  f"used by {', '.join(c['root_words'])}\n  decision: {state}")
+    if not reviews:
+        print("No root conflicts.")
+
+
 def main():
     parser = argparse.ArgumentParser(prog="autoetymon")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -78,6 +97,10 @@ def main():
         sub.add_parser(name)
     for name in ("accept", "reject"):
         sub.add_parser(name).add_argument("proposal")
+    review = sub.add_parser("root", help="list root conflicts, or decide one")
+    review.add_argument("decision", nargs="?", choices=["same", "different"])
+    review.add_argument("word", nargs="?")
+    review.add_argument("number", nargs="?", type=int, default=1)
     args = parser.parse_args()
     if args.command == "bootstrap":
         while need := args.count - len(store.entries(store.WORDS)):
@@ -97,6 +120,8 @@ def main():
         problems = check()
         print(*problems or ["OK"], sep="\n")
         sys.exit(bool(problems))
+    elif args.command == "root":
+        root(args)
     elif args.command == "models":
         print(models.select())
     else:

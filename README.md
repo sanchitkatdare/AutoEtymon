@@ -19,6 +19,9 @@ Before each run, code reads Google's model list, price page and shutdown dates. 
 ## Data layout
 `data/words` and `data/sources` hold one file for each starting letter. A file with more than 100 words splits into letter ranges, such as `sa-sh` and `si-sz`.
 
+## Root lookup
+Before a word is accepted, code compares each ancestor with the roots in the atlas. The same language and form reuses the root. A near form, such as `sāl` and `sal`, reuses it only if the meanings agree. If meanings conflict, the word waits and another word replaces it. `python3 -m autoetymon root` lists conflicts. `root same <word> <number>` or `root different <word> <number>` decides one, and the next run adds the word.
+
 ## Deploy
 Cloudflare Pages: build command `npm ci && npm run build`, output directory `dist`. The build needs no secret.
 

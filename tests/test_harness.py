@@ -9,7 +9,7 @@ import urllib.error
 from pathlib import Path
 from unittest import mock
 
-from autoetymon import agents, examiner, guard, models, run, scout, store
+from autoetymon import agents, examiner, guard, models, roots, run, scout, store
 
 SOURCE = {"word": "salary", "rev": 1, "url": "u", "rev_date": "2026-01-01",
           "etymology": "From Middle English salarie, from Latin salārium (“wages”), from sal (“salt”). A commonly cited "
@@ -113,11 +113,14 @@ class LoopTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
-        for name in ("SOURCES", "WORDS", "RUNS", "CASES"):
+        for name in ("SOURCES", "WORDS", "RUNS", "CASES", "REVIEWS"):
             (root / name).mkdir()
             patch = mock.patch.object(store, name, root / name)
             patch.start()
             self.addCleanup(patch.stop)
+        patch = mock.patch.object(store, "ROOTS", root / "roots.json")
+        patch.start()
+        self.addCleanup(patch.stop)
         (root / "data").mkdir()
         patch = mock.patch.object(store, "ROOT", root)
         patch.start()
@@ -165,6 +168,32 @@ class LoopTest(unittest.TestCase):
         self.assertEqual(store.entries(store.WORDS), {})
         self.assertEqual(list(run.carry_over({})), ["salary"])
         self.assertEqual(run.carry_over({"salary": ENTRY}), {})
+
+    OTHER = {**ENTRY, "word": "other", "stages": [{**ENTRY["stages"][0], "meaning": "a kind of fish"}]}
+
+    def test_root_conflict_waits_for_a_human_then_joins(self):
+        traces = {"salary": {"trace": {"attempts": [], "result": "accepted"}}}
+        self.assertEqual(run.match_roots({"salary": ENTRY}, {}, {"other": self.OTHER}, {}, traces, "r"), {})
+        self.assertEqual(traces["salary"]["trace"]["result"], "review")
+        self.assertEqual(run.reviewed({}), {})
+        review = store.read(store.REVIEWS / "salary.json")
+        store.write(store.ROOTS, roots.decide(review, 0, same=False))
+        self.assertEqual(list(run.reviewed({})), ["salary"])
+        self.assertIn("salary", run.match_roots({"salary": ENTRY}, {}, {"other": self.OTHER}, roots.load(), traces, "r"))
+        self.assertEqual(run.promote({"salary": ENTRY}, {}, "r", roots.load()), [])
+        self.assertFalse((store.REVIEWS / "salary.json").exists())
+        self.assertEqual(set(examiner.graph({"salary": ENTRY, "other": self.OTHER})), {("Latin", "salārium"), ("Latin", "salārium#salary")})
+
+    def test_two_new_words_in_one_batch_share_a_root(self):
+        traces = {w: {"trace": {}} for w in ("salary", "twin")}
+        run.match_roots({"salary": ENTRY, "twin": {**ENTRY, "word": "twin"}}, {}, {}, {}, traces, "r")
+        self.assertEqual(traces["twin"]["trace"]["roots"], {"reused": ["Latin|salārium"], "new": 0})
+
+    def test_examiner_rejects_a_bad_root_book(self):
+        entry = {**ENTRY, "rev": 1}
+        for book in ({"salary|Latin|nope": "Latin|x"}, {"salary|Latin|salārium": "Greek|x"}):
+            store.write(store.ROOTS, book)
+            self.assertTrue(examiner.examine({"salary": entry}, {"salary": SOURCE}))
 
     def test_no_overwrite(self):
         with self.assertRaises(SystemExit):
@@ -215,6 +244,35 @@ class AgentTest(unittest.TestCase):
         with mock.patch.object(agents, "etymologist", side_effect=agents.QuotaError("x")):
             accepted, traces, _ = run.ingest(["salary"], {"salary": SOURCE})
         self.assertEqual((accepted, traces["salary"]["result"]), ({}, "deferred"))
+
+
+class RootTest(unittest.TestCase):
+    def lookup(self, form, meaning, lang="Latin"):
+        index = roots.known({"old": stage(form="sāl", meaning="salt, brine")}, {})
+        return roots.lookup("salary", stage(form=form, meaning=meaning, lang=lang), index, {})
+
+    def test_rules(self):
+        for form, meaning, lang, result in [
+            ("sāl", "salt", "Latin", "reused"), ("sāl", "not stated", "Latin", "reused"), ("sāl", "wit", "Latin", "conflict"),
+            ("sal", "salt", "Latin", "reused"), ("*sāl-", "salts", "Latin", "reused"), ("sal", "not stated", "Latin", "conflict"),
+            ("sal", "wit", "Latin", "conflict"), ("sāl, salis", "salt", "Latin", "reused"), ("salsa", "salt", "Latin", "new"),
+            ("sāl", "salt", "Old French", "new"),
+        ]:
+            with self.subTest(form=form, meaning=meaning, lang=lang):
+                _, report, conflicts = self.lookup(form, meaning, lang)
+                self.assertEqual("conflict" if conflicts else "reused" if report["reused"] else "new", result)
+
+    def test_near_match_is_assigned_to_the_old_root(self):
+        self.assertEqual(self.lookup("sal", "salt")[0], {"salary|Latin|sal": "Latin|sāl"})
+
+    def test_non_latin_forms_never_match_by_empty_fold(self):
+        index = roots.known({"old": stage(form="-", meaning="x")}, {})
+        self.assertEqual(roots.lookup("salary", stage(form="*", meaning="x"), index, {})[1]["new"], 1)
+
+    def test_human_says_same(self):
+        conflict = self.lookup("sal", "wit")[2]
+        book = roots.decide({"word": "salary", "conflicts": conflict}, 0, same=True)
+        self.assertEqual(book, {"salary|Latin|sal": "Latin|sāl"})
 
 
 class ShardTest(unittest.TestCase):

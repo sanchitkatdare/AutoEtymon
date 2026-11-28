@@ -1,12 +1,15 @@
 """Paths and atomic JSON files."""
 import json
 import os
+import re
 from pathlib import Path
 
+WORD_NAME = re.compile(r"[a-z]{4,20}")
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES, WORDS, RUNS = ROOT / "data/sources", ROOT / "data/words", ROOT / "data/runs"
 POOL, REJECTED = ROOT / "data/pool.json", ROOT / "data/rejected.json"
 CASES, CALIBRATION = ROOT / "evals/cases", ROOT / "evals/calibration.json"
+ROOTS, REVIEWS = ROOT / "harness/roots.json", ROOT / "harness/reviews"
 MODELS = ROOT / "harness/models.json"
 LESSONS, PROPOSALS = ROOT / "harness/lessons.md", ROOT / "harness/proposals"
 

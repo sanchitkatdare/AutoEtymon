@@ -2,7 +2,7 @@
 import datetime as dt
 from collections import Counter
 
-from . import agents, examiner, guard, models, scout, store
+from . import agents, examiner, guard, models, roots, scout, store
 
 ATTEMPTS, BATCH, ROUNDS = 3, 8, 3
 
@@ -64,7 +64,7 @@ def _ingest(words, sources, accepted, traces, usage):
                     feedback[word] = {"entry": entries[word], "problems": problems}
 
 
-def promote(new, existing, run_id):
+def promote(new, existing, run_id, book=None):
     """Librarian: stage in memory, examine, then write. A failed check writes nothing."""
     clash = set(new) & set(existing)
     if clash:
@@ -75,7 +75,11 @@ def promote(new, existing, run_id):
     problems = examiner.examine({**existing, **staged}, sources) + examiner.replay(store.read_all(store.CASES))
     if problems:
         return problems
+    if book:
+        store.write(store.ROOTS, book)
     store.put(store.WORDS, staged)
+    for word in staged:
+        (store.REVIEWS / f"{word}.json").unlink(missing_ok=True)
     return []
 
 
@@ -88,6 +92,31 @@ def scorecard(traces, usage):
             "violations": dict(codes), "cost_usd": round(sum(u["cost_usd"] for u in usage), 4),
             "tokens_in": sum(u["tokens_in"] for u in usage), "tokens_out": sum(u["tokens_out"] for u in usage),
             "agent_seconds": round(sum(u["seconds"] for u in usage), 1), "agent_calls": len(usage)}
+
+
+def match_roots(new, accepted, existing, book, traces, run_id):
+    """Look up every root before a word is accepted. A word with a conflict waits for a human. Updates book."""
+    passed, words = {}, {**existing, **accepted}
+    for word, entry in new.items():
+        assign, report, conflicts = roots.lookup(word, entry, roots.known(words, book), book)
+        trace = traces[word]["trace"]
+        if conflicts:
+            trace["result"] = "review"
+            store.write(store.REVIEWS / f"{word}.json",
+                        {"word": word, "run": run_id, "entry": entry, "trace": trace, "conflicts": conflicts})
+            continue
+        trace.update(result="accepted", roots=report)
+        book.update(assign)
+        passed[word] = words[word] = entry
+    return passed
+
+
+def reviewed(existing):
+    """Words whose root conflicts all have a human decision."""
+    book, sources = roots.load(), store.entries(store.SOURCES)
+    return {w: r for w, r in store.read_all(store.REVIEWS).items()
+            if w not in existing and all(f"{w}|{c['id']}" in book for c in r["conflicts"])
+            and not guard.check(r["entry"], sources[w])}
 
 
 def carry_over(existing):
@@ -106,19 +135,19 @@ def execute(run_id, kind, target):
     chosen = models.select()
     existing = store.entries(store.WORDS)
     held_before = {w for r in store.read_all(store.RUNS).values() for w, t in r["traces"].items() if t["result"] == "held"}
-    carried = carry_over(existing) if kind == "weekly" else {}
-    accepted = {w: c["entry"] for w, c in list(carried.items())[:target]}
-    traces, usage, problems = {}, [], []
+    carried = {**(carry_over(existing) if kind == "weekly" else {}), **reviewed(existing)}
+    book, traces, usage, problems = roots.load(), {}, [], []
+    accepted = match_roots({w: c["entry"] for w, c in list(carried.items())[:target]}, {}, existing, book, carried, run_id)
     for _ in range(ROUNDS):
         need = target - len(accepted)
         if need <= 0:
             break
-        words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces), run_id)
+        words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces) | set(carried) | set(store.read_all(store.REVIEWS)), run_id)
         sources = {w: scout.fetch(w) for w in words}
         batches = [words[i:i + BATCH] for i in range(0, len(words), BATCH)]
         for batch in batches:
             got, trace, used = ingest(batch, sources)
-            accepted.update(got)
+            accepted.update(match_roots(got, accepted, existing, book, {w: {"trace": t} for w, t in trace.items()}, run_id))
             traces.update(trace)
             usage += used
             print(f"{len(accepted)}/{target} accepted", flush=True)
@@ -129,7 +158,7 @@ def execute(run_id, kind, target):
     if len(accepted) < target and (kind == "weekly" or not accepted):
         problems = [f"only {len(accepted)} of {target} words passed"]
     else:
-        problems = promote(accepted, existing, run_id)
+        problems = promote(accepted, existing, run_id, book)
     score = scorecard(traces, usage)  # carried words were scored in their own run
     kept = {w: {"entry": e, "trace": traces.get(w) or carried[w]["trace"]} for w, e in accepted.items()}
     if problems and kind == "weekly":

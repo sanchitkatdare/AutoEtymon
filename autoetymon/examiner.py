@@ -1,15 +1,11 @@
 """Examiner: graph integrity and regression replay. Code only."""
-from . import guard, store
+from . import guard, roots, store
 
 
 def graph(words):
-    """Map each ancestor (lang, form) to the words that share it."""
-    nodes = {}
-    for word, entry in words.items():
-        for stage in entry["stages"]:
-            if stage["lang"] not in ("English", "Modern English"):
-                nodes.setdefault((stage["lang"], guard.norm(stage["form"])), set()).add(word)
-    return nodes
+    """Map each root, as (lang, form), to the words that share it."""
+    found = roots.known(words, roots.load())
+    return {tuple(r.split("|", 1)): v["words"] for r, v in found.items()}
 
 
 def relatives(words):
@@ -17,7 +13,7 @@ def relatives(words):
     for (lang, form), members in graph(words).items():
         for word in members:
             for other in members - {word}:
-                out[word].setdefault(other, []).append(f"{lang} {form}")
+                out[word].setdefault(other, []).append(f"{lang} {form.split('#')[0]}")
     return out
 
 
@@ -34,6 +30,12 @@ def examine(words, sources):
         if entry["rev"] != source["rev"]:
             problems.append(f"{word}: pinned revision differs")
         problems += [f"{word}: {v['code']} {v['detail']}" for v in guard.check(core, source)]
+    for place, target in roots.load().items():
+        word, _, own = place.partition("|")
+        if word in words and own not in {roots.key(s) for s in roots.steps(words[word])}:
+            problems.append(f"root book: {place} is not a stage of the word")
+        if own.split("|")[0] != target.split("|")[0]:
+            problems.append(f"root book: {place} links to another language")
     related = relatives(words)
     for word, others in related.items():
         problems += [f"{word}: relative {o} has no link back" for o in others if word not in related.get(o, {})]
