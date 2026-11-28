@@ -11,6 +11,7 @@ export interface Entry {
   fun_fact: { text: string; quote: string } | null;
   rev: number; rev_date: string; source_url: string; source_text: string; run: string; added: string;
   relatives: { word: string; via: string[] }[]; trace: Attempt[];
+  roots: { reused: string[]; new: number } | null;
 }
 export interface Span {
   agent: string; model: string; start: number; seconds: number; ok: boolean; retries: number;
@@ -30,9 +31,10 @@ export interface Registry {
   checked: string | null; free: Record<string, { shutdown: string | null }>; active: Partial<Record<Role, string>>;
   auditions: Record<Role, Record<string, Audition>>; events: { date: string; kind: string; text: string }[];
 }
+export interface RootConflict { id: string; meaning: string; root: string; root_meanings: string[]; root_words: string[]; match: "exact" | "near" }
 export interface Data {
   words: Entry[]; ancestors: { lang: string; form: string; words: string[] }[]; tag_groups: Record<string, string[]>;
-  runs: Run[]; cases: Record<string, number>; lessons: string[]; registry: Registry;
+  runs: Run[]; cases: Record<string, number>; lessons: string[]; reviews: { word: string; run: string; conflicts: RootConflict[] }[]; registry: Registry;
   calibration: { model: string; claims: number; unsupported: number; caught: number; false_alarms: number } | null;
   telemetry: { agent: string; model: string; calls: number; failed: number; retries: number; p50: number; p95: number; tokens_in: number; tokens_out: number }[];
   proposals: { run: string; status: string; lesson: string; cause: string }[];

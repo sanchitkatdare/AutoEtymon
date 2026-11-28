@@ -36,8 +36,9 @@ def build():
         out.append({**entry, "tag_names": guard.derived_tags(entry), "rev_date": sources[word]["rev_date"],
                     "source_text": sources[word]["etymology"],
                     "relatives": [{"word": o, "via": v} for o, v in sorted(related[word].items())],
-                    "trace": runs[entry["run"]]["traces"][word]["attempts"]})
-    ancestors = [{"lang": lang, "form": form, "words": sorted(members)}
+                    "trace": runs[entry["run"]]["traces"][word]["attempts"],
+                    "roots": runs[entry["run"]]["traces"][word].get("roots")})
+    ancestors = [{"lang": lang, "form": form.split("#")[0], "words": sorted(members)}
                  for (lang, form), members in examiner.graph(words).items() if len(members) > 1]
     data = {
         "words": out, "ancestors": sorted(ancestors, key=lambda a: (-len(a["words"]), a["lang"], a["form"])),
@@ -49,6 +50,7 @@ def build():
         "cases": Counter(c["expect"] for c in store.read_all(store.CASES).values()),
         "registry": models.load(), "telemetry": telemetry(runs),
         "calibration": judge_result(models.load()),
+        "reviews": [{"word": w, "run": r["run"], "conflicts": r["conflicts"]} for w, r in store.read_all(store.REVIEWS).items()],
         "lessons": [x[2:] for x in agents._lessons().splitlines()],
         "proposals": list(store.read_all(store.PROPOSALS).values()),
     }

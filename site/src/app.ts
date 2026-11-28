@@ -108,6 +108,7 @@ function highlighted(e: Entry): Kid[] {
   for (const [a, b] of hits) { if (b <= at) continue; const from = Math.max(a, at); out.push(text.slice(at, from), h("mark", {}, text.slice(from, b))); at = b; }
   return [...out, text.slice(at)];
 }
+const rootText = (r: NonNullable<Entry["roots"]>): string => `${plural(r.new, "new root")}, ${r.reused.length} reused${r.reused.length ? `: ${r.reused.map(x => x.replace("|", " ").split("#")[0]).join(", ")}` : ""}`;
 function word(name: string): Page {
   const e = byWord.get(name);
   if (!e) return missing(`The atlas does not have "${name}".`);
@@ -133,7 +134,7 @@ function word(name: string): Page {
         h("details", { class: "note" }, h("summary", {}, "Why these tags"), e.tags.map(t => h("div", {}, h("h3", {}, t.tag.replaceAll("-", " ")), h("blockquote", {}, t.quote)))))),
     h("h2", {}, "Evidence and provenance"),
     h("dl", {}, h("dt", {}, "Source"), h("dd", {}, h("a", { href: safeUrl(e.source_url) }, `Wiktionary revision ${e.rev}`), ` of ${e.rev_date}, first English etymology`),
-      h("dt", {}, "Added"), h("dd", {}, `${e.added}, run ${e.run}`), h("dt", {}, "Checks"), h("dd", {}, tries === 1 ? "Passed on the first attempt" : `Passed on attempt ${tries}`, " · ", h("a", { href: `#/system/${e.word}` }, "Replay this run"))),
+      h("dt", {}, "Added"), h("dd", {}, `${e.added}, run ${e.run}`), e.roots && [h("dt", {}, "Root lookup"), h("dd", {}, rootText(e.roots))], h("dt", {}, "Checks"), h("dd", {}, tries === 1 ? "Passed on the first attempt" : `Passed on attempt ${tries}`, " · ", h("a", { href: `#/system/${e.word}` }, "Replay this run"))),
     h("details", {}, h("summary", {}, "Full source etymology, with the quoted parts marked"), h("blockquote", {}, highlighted(e))),
     h("nav", { class: "pager", "aria-label": "Neighbouring words" }, prev ? h("a", { href: wordHref(prev.word) }, `← ${prev.word}`) : h("span"), next ? h("a", { href: wordHref(next.word) }, `${next.word} →`) : h("span")))];
 }
@@ -150,7 +151,7 @@ function origins(): Page {
   };
   return ["Origins", h("h1", { tabindex: -1 }, "Where the words come from"), h("p", { class: "soft" }, "A word counts once for each language on its route, so the totals overlap."),
     h("h2", {}, "Languages on the route"), h("ul", { class: "bars", role: "list" }, rows.map(r => row(r, rows[0]![1].length))),
-    h("h2", {}, "Shared ancestors"), h("p", { class: "soft" }, "Code finds these. Two words are relatives only if they share the exact same ancestor form."),
+    h("h2", {}, "Shared ancestors"), h("p", { class: "soft" }, "Code finds these. Two words are relatives if they share an ancestor form. A near form counts only if the meanings agree or a human says so."),
     D.ancestors.length ? h("ul", { class: "plain" }, D.ancestors.map(a => h("li", {}, h("h3", {}, `${a.form} `, h("span", { class: "soft" }, a.lang)), links(a.words)))) : h("p", {}, "No two words share an ancestor yet.")];
 }
 
@@ -165,7 +166,7 @@ const NODES: Record<string, Part> = {
   skeptic: ["Skeptic", "agent", 820, 90, "Looks for prose claims that the source does not support.", "Guarded entries, sources", "A verdict for each word", "No tools, no files, no network"],
   cases: ["Cases", "store", 620, 250, "Each Guard rejection becomes a permanent test. A weaker Guard fails the next run.", "Rejected entries", "Regression tests", "Append only"],
   examiner: ["Examiner", "code", 820, 250, "Checks the whole atlas and replays every case before anything is published.", "Staged words, cases", "Promote or stop", "Read only"],
-  librarian: ["Librarian", "code", 420, 250, "Moves a staged batch into the atlas and links relatives. All words move, or none.", "Examined words", "Entries and graph", "Writes words"],
+  librarian: ["Librarian", "code", 420, 250, "Looks up each root before a word is accepted: reuses a match, adds a new root, or holds a conflict for a human. Then it writes the batch. All words move, or none.", "Supported words, known roots", "Entries and graph", "Writes words"],
   atlas: ["Atlas", "store", 220, 250, "The words that you read on this site.", "Entries", "This site", "Public"],
   coach: ["Coach", "agent", 820, 400, "Reads the failures of a run and proposes one lesson.", "Failure reasons", "One proposed lesson", "No tools, no files, no network"],
   human: ["Human", "human", 420, 400, "Accepts or rejects each lesson. No agent can change its own rules.", "Proposed lesson", "Decision", "Full control"],
@@ -210,6 +211,7 @@ function replaySteps(e: Entry): Step[] {
     out.push(["guard", "Passed every deterministic check."]);
     out.push(a.stage === "skeptic" ? ["skeptic", `Rejected. ${why}`, 1] : ["skeptic", "Found no unsupported claim."]);
   });
+  if (e.roots) out.push(["librarian", `Root lookup: ${rootText(e.roots)}.`]);
   return [...out, ["examiner", "The whole atlas and every regression case passed."], ["librarian", `Promoted the batch ${e.run}.`], ["atlas", `"${e.word}" is public.`]];
 }
 function system(name?: string): Page {
@@ -268,6 +270,7 @@ function growth(): Page {
     observability(table),
     h("h2", {}, "Lessons"), D.lessons.length ? h("ul", {}, D.lessons.map(t => h("li", {}, t))) : h("p", {}, "No lesson is accepted yet."),
     D.proposals.map(p => h("div", { class: "note" }, h("h3", {}, `${p.run}: ${p.status}`), h("p", {}, p.lesson), h("p", { class: "soft small" }, p.cause))),
+    h("h2", {}, "Root conflicts"), D.reviews.length ? h("ul", {}, D.reviews.flatMap(r => r.conflicts.map(c => h("li", {}, h("strong", {}, r.word), `: is ${c.id.replace("|", " ")} (${c.meaning}) the same root as ${c.root.replace("|", " ").split("#")[0]} (${c.root_meanings.join("; ")}), used by ${c.root_words.join(", ")}?`)))) : h("p", {}, "No root conflict waits for a human."),
     h("h2", {}, "Held words"), held.length ? h("ul", {}, held.map(x => h("li", {}, h("strong", {}, x.word), ` (${x.run}): ${x.attempts.at(-1)?.problems.map(p => p.detail).join(" ")}`))) : h("p", {}, "No word is held.")];
 }
 
