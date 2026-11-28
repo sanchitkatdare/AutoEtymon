@@ -150,6 +150,22 @@ class LoopTest(unittest.TestCase):
         self.assertEqual(run.promote({"salary": ENTRY}, {}, "r"), [])
         self.assertIn("salary", store.entries(store.WORDS))
 
+    def weekly(self, run_id, accepted):
+        trace = {w: {"attempts": [{"stage": "accepted", "problems": []}], "result": "accepted"} for w in accepted}
+        with mock.patch.object(models, "select", return_value={"writer": "w", "judge": "j"}), \
+             mock.patch.object(models, "fingerprint", return_value="p"), \
+             mock.patch.object(scout, "pick", side_effect=[["salary", "other"], [], []] if not accepted else [["salary"], [], []]), \
+             mock.patch.object(scout, "fetch", return_value=SOURCE), mock.patch("builtins.print"), \
+             mock.patch.object(run, "ingest", return_value=(accepted, trace, [])):
+            return run.execute(run_id, "weekly", 2)
+
+    def test_unfinished_week_keeps_accepted_words(self):
+        record = self.weekly("2026-W01", {"salary": ENTRY})
+        self.assertFalse(record["promoted"])
+        self.assertEqual(store.entries(store.WORDS), {})
+        self.assertEqual(list(run.carry_over({})), ["salary"])
+        self.assertEqual(run.carry_over({"salary": ENTRY}), {})
+
     def test_no_overwrite(self):
         with self.assertRaises(SystemExit):
             run.promote({"salary": ENTRY}, {"salary": {}}, "r")

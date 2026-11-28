@@ -90,6 +90,15 @@ def scorecard(traces, usage):
             "agent_seconds": round(sum(u["seconds"] for u in usage), 1), "agent_calls": len(usage)}
 
 
+def carry_over(existing):
+    """Accepted words of the latest run, if it stopped before it had enough. The Guard checks them again."""
+    runs = [r for r in store.read_all(store.RUNS).values() if r["kind"] == "weekly"]
+    last = max(runs, key=lambda r: r.get("started", ""), default={})
+    sources = store.entries(store.SOURCES)
+    return {w: c for w, c in last.get("carry", {}).items()
+            if w not in existing and w in sources and not guard.check(c["entry"], sources[w])}
+
+
 def execute(run_id, kind, target):
     """Accept words, then promote them together. A weekly run needs exactly `target` words."""
     agents.spans.clear()
@@ -97,7 +106,9 @@ def execute(run_id, kind, target):
     chosen = models.select()
     existing = store.entries(store.WORDS)
     held_before = {w for r in store.read_all(store.RUNS).values() for w, t in r["traces"].items() if t["result"] == "held"}
-    accepted, traces, usage, problems = {}, {}, [], []
+    carried = carry_over(existing) if kind == "weekly" else {}
+    accepted = {w: c["entry"] for w, c in list(carried.items())[:target]}
+    traces, usage, problems = {}, [], []
     for _ in range(ROUNDS):
         need = target - len(accepted)
         if need <= 0:
@@ -119,11 +130,16 @@ def execute(run_id, kind, target):
         problems = [f"only {len(accepted)} of {target} words passed"]
     else:
         problems = promote(accepted, existing, run_id)
+    score = scorecard(traces, usage)  # carried words were scored in their own run
+    kept = {w: {"entry": e, "trace": traces.get(w) or carried[w]["trace"]} for w, e in accepted.items()}
+    if problems and kind == "weekly":
+        print(f"{len(kept)} accepted words are kept for the next run")
+    traces = {**{w: k["trace"] for w, k in kept.items()}, **traces}
     record = {"id": run_id, "kind": kind, "date": dt.date.today().isoformat(), "model": " + ".join(chosen[r] for r in ("writer", "judge")), "models": chosen,
               "started": started, "spans": agents.spans[:], "prompt": models.fingerprint("writer"),
               "deferred": sorted(w for w, t in traces.items() if t["result"] == "deferred"),
               "promoted": not problems, "problems": problems, "traces": traces, "usage": usage,
-              "score": scorecard(traces, usage), "total_words": len(existing) + (0 if problems else len(accepted))}
+              "score": score, "carry": kept if problems and kind == "weekly" else {}, "total_words": len(existing) + (0 if problems else len(accepted))}
     store.write(store.RUNS / f"{run_id}.json", record)
     if problems:
         print("\n".join(problems))
