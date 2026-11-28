@@ -6,5 +6,13 @@
   "senses": "Noun: quest (plural quests)\nA journey or effort in pursuit of a goal (often lengthy, ambitious, or fervent); a mission.\nSynonym: (literary) emprise\nthe hero's quest\n(video games, roleplaying games) A task that a player may complete in order to gain a reward or advance the story.\nThe act of seeking, or looking after anything; attempt to find or obtain; search; pursuit.\n(obsolete) A request; a desire; a solicitation.\n(obsolete) A group of people conducting a search or inquiry.\n(obsolete) An inquest; a jury of inquest.\nVerb: quest (third-person singular simple present quests, present participle questing, simple past and past participle quested)\n(intransitive) To seek or pursue a goal; to undertake a mission or job.\n(transitive) To search for something; to seek.\n(entomology, of a tick) To locate and attach to a host animal.",
   "url": "https://en.wiktionary.org/w/index.php?title=quest&oldid=93717631",
   "word": "quest"
+ },
+ "quote": {
+  "etymology": "From Middle English quoten, coten (“to mark (a book) with chapter numbers or marginal references”), from Old French coter, from Medieval Latin quotāre (“to distinguish by numbers, number chapters”), itself from Latin quotus (“which, what number (in sequence)”), from quot (“how many”) and related to quis (“who”). The sense developed via “to give as a reference, to cite as an authority” to “to copy out exact words” (since 1680); the business sense “to state the price of a commodity” (1866) revives the etymological meaning. The noun, in the sense of “quotation,” is attested from 1885; see also usage note, below.",
+  "rev": 94591422,
+  "rev_date": "2026-10-30",
+  "senses": "Noun: quote (plural quotes)\nA statement attributed to a person; a quotation.\nA quotation mark.\nA summary of work to be done with a set price; a quotation.\nA price set and offered (by the potential seller) for a financial security or commodity; a quotation.\nHyponym: estimate\nCoordinate terms: order, purchase order (the buyer's complement)\nVerb: quote (third-person singular simple present quotes, present participle quoting, simple past and past participle quoted)\n(transitive) To repeat (the exact words of a person).\n(transitive) To prepare a summary of work to be done and set a price; to estimate.\n(commerce, transitive) To name the current price, notably of a financial security.\n(intransitive) To indicate verbally or by equivalent means the start of a quotation.\n(archaic) To observe, to take account of.\n(computing, transitive) To mark an S-expression argument for self-evaluation by the interpreter in Lisp.",
+  "url": "https://en.wiktionary.org/w/index.php?title=quote&oldid=94591422",
+  "word": "quote"
  }
 }

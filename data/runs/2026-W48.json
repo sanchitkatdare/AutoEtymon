@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-28",
+ "deferred": [
+  "traumatic"
+ ],
+ "id": "2026-W48",
+ "kind": "weekly",
+ "model": "gemini-3.6-flash + gemini-3.8-flash",
+ "models": {
+  "judge": "gemini-3.8-flash",
+  "writer": "gemini-3.6-flash"
+ },
+ "problems": [
+  "only 6 of 7 words passed"
+ ],
+ "promoted": false,
+ "prompt": "61f8c6fa1e7e",
+ "score": {
+  "accepted": 6,
+  "agent_calls": 2,
+  "agent_seconds": 65.6,
+  "cost_usd": 0,
+  "first_pass": 6,
+  "held": 0,
+  "tokens_in": 6016,
+  "tokens_out": 2660,
+  "violations": {
+   "unsupported": 1
+  },
+  "words": 7
+ },
+ "spans": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 15.6,
+   "start": 1795908505.0,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.8,
+   "start": 1795908520.6,
+   "tokens_in": 10,
+   "tokens_out": 5
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 21.6,
+   "start": 1795908528.4,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 50.8,
+   "start": 1795908550.0,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.9,
+   "start": 1795908672.2,
+   "tokens_in": 2272,
+   "tokens_out": 2429
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 55.7,
+   "start": 1795908682.1,
+   "tokens_in": 3744,
+   "tokens_out": 231
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    429
+   ],
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "retries": 0,
+   "seconds": 0.2,
+   "start": 1795908737.8,
+   "tokens_in": 0,
+   "tokens_out": 0
+  }
+ ],
+ "started": "2026-11-28T18:28:22",
+ "total_words": 200,
+ "traces": {
+  "abortion": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "cracked": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "halfway": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "quote": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "slimy": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "terrorist": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "traumatic": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The source states Latin traumaticus is 'from the Ancient Greek τραυματικός', not inherited into Latin from Greek."
+      }
+     ],
+     "stage": "skeptic"
+    }
+   ],
+   "result": "deferred"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.9,
+   "start": 1795908672.2,
+   "tokens_in": 2272,
+   "tokens_out": 2429
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 55.7,
+   "start": 1795908682.1,
+   "tokens_in": 3744,
+   "tokens_out": 231
+  }
+ ]
+}

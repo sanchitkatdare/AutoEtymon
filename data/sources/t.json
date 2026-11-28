@@ -23,6 +23,14 @@
   "url": "https://en.wiktionary.org/w/index.php?title=tender&oldid=95608384",
   "word": "tender"
  },
+ "terrorist": {
+  "etymology": "From terror + -ist. In the historical sense, after French terroriste. First used in 1794 in the Courier and Evening Gazette.",
+  "rev": 95642383,
+  "rev_date": "2026-11-15",
+  "senses": "Noun: terrorist (plural terrorists)\nA person, group, or organization that uses violent action, or the threat of violent action, to further political goals.\n(historical) An agent or partisan of the revolutionary tribunal during the Reign of Terror in France.\n(The addition of quotations indicative of this usage is being sought:) (Internet slang, humorous) Deliberate misspelling of tourist.\nAdjective: terrorist (not comparable)\nOf or relating to terrorism.\n2002 January 29, George Walker Bush, \"2002 State of the Union Address\".",
+  "url": "https://en.wiktionary.org/w/index.php?title=terrorist&oldid=95642383",
+  "word": "terrorist"
+ },
  "therefore": {
   "etymology": "From Middle English therfore, therfor, tharfore, thorfore; synchronically a univerbation of there (pronominal adverb) +‎ for, literally “for that (reason)”. The spelling has been changed due to a reanalysis as there + fore (literally “forward from that; thence”). See also therefor, ultimately the same formation.\nCompare Saterland Frisian deerfoar, Dutch daarvoor, German dafür, Danish and Norwegian derfor, Swedish därför.",
   "rev": 95748851,
@@ -86,5 +94,13 @@
   "senses": "Noun: traitor (plural traitors)\nSomeone who violates an allegiance and betrays their country; someone guilty of treason; one who, in breach of trust, delivers their country to an enemy, or yields up any fort or place entrusted to their defense, or surrenders an army or body of troops to the enemy, unless when vanquished.\nSomeone who takes arms and levies war against their country; or one who aids an enemy in conquering their country.\nSynonyms: turncoat, withersake; see also Thesaurus:defector\n(by extension) One who betrays any confidence or trust.\nSynonyms: betrayer, fink, snake, snake in the grass; see also Thesaurus:betrayer\nVerb: traitor (third-person singular simple present traitors, present participle traitoring, simple past and past participle traitored)\nTo act the traitor toward; to betray; to deceive.\nAdjective: traitor (comparative more traitor, superlative most traitor)\nTraitorous.",
   "url": "https://en.wiktionary.org/w/index.php?title=traitor&oldid=95799419",
   "word": "traitor"
+ },
+ "traumatic": {
+  "etymology": "From the Latin traumaticus, from the Ancient Greek τραυματικός (traumatikós), from τραῦμα (traûma). By surface analysis, trauma +‎ -tic.",
+  "rev": 94584006,
+  "rev_date": "2026-10-29",
+  "senses": "Adjective: traumatic (comparative more traumatic, superlative most traumatic)\nOf, caused by, or causing trauma.\n(medicine, dated) Of or relating to wounds; applied to wounds.\n(dated) Adapted to the cure of wounds; vulnerary.\nProduced by wounds, especially as opposed to disease or other process.",
+  "url": "https://en.wiktionary.org/w/index.php?title=traumatic&oldid=94584006",
+  "word": "traumatic"
  }
 }

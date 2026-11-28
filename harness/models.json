@@ -100,6 +100,16 @@
    "date": "2026-11-28T18:24",
    "kind": "switch",
    "text": "judge: none to gemini-3.8-flash"
+  },
+  {
+   "date": "2026-11-28T18:28",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: status 503"
+  },
+  {
+   "date": "2026-11-28T18:29",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as judge: status 503"
   }
  ],
  "free": {

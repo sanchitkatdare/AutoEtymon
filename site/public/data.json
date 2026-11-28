@@ -133,6 +133,16 @@
     "date": "2026-11-28T18:24",
     "kind": "switch",
     "text": "judge: none to gemini-3.8-flash"
+   },
+   {
+    "date": "2026-11-28T18:28",
+    "kind": "skipped",
+    "text": "gemini-4-hydrogen as writer: status 503"
+   },
+   {
+    "date": "2026-11-28T18:29",
+    "kind": "skipped",
+    "text": "gemini-4-hydrogen as judge: status 503"
    }
   ],
   "free": {
@@ -553,6 +563,127 @@
    ],
    "started": "2026-11-28T18:16:49",
    "total_words": 200
+  },
+  {
+   "date": "2026-11-28",
+   "held": [],
+   "id": "2026-W48",
+   "kind": "weekly",
+   "model": "gemini-3.6-flash + gemini-3.8-flash",
+   "problems": [
+    "only 6 of 7 words passed"
+   ],
+   "promoted": false,
+   "score": {
+    "accepted": 6,
+    "agent_calls": 2,
+    "agent_seconds": 65.6,
+    "cost_usd": 0,
+    "first_pass": 6,
+    "held": 0,
+    "tokens_in": 6016,
+    "tokens_out": 2660,
+    "violations": {
+     "unsupported": 1
+    },
+    "words": 7
+   },
+   "spans": [
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [
+      503,
+      503
+     ],
+     "model": "gemini-4-hydrogen",
+     "ok": false,
+     "retries": 1,
+     "seconds": 15.6,
+     "start": 1795908505.0,
+     "tokens_in": 0,
+     "tokens_out": 0
+    },
+    {
+     "agent": "ping",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.6-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 7.8,
+     "start": 1795908520.6,
+     "tokens_in": 10,
+     "tokens_out": 5
+    },
+    {
+     "agent": "skeptic",
+     "cost_usd": 0,
+     "errors": [
+      503,
+      503
+     ],
+     "model": "gemini-4-hydrogen",
+     "ok": false,
+     "retries": 1,
+     "seconds": 21.6,
+     "start": 1795908528.4,
+     "tokens_in": 0,
+     "tokens_out": 0
+    },
+    {
+     "agent": "ping",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.8-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 50.8,
+     "start": 1795908550.0,
+     "tokens_in": 10,
+     "tokens_out": 6
+    },
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.6-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 9.9,
+     "start": 1795908672.2,
+     "tokens_in": 2272,
+     "tokens_out": 2429
+    },
+    {
+     "agent": "skeptic",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.8-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 55.7,
+     "start": 1795908682.1,
+     "tokens_in": 3744,
+     "tokens_out": 231
+    },
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [
+      429
+     ],
+     "model": "gemini-3.6-flash",
+     "ok": false,
+     "retries": 0,
+     "seconds": 0.2,
+     "start": 1795908737.8,
+     "tokens_in": 0,
+     "tokens_out": 0
+    }
+   ],
+   "started": "2026-11-28T18:28:22",
+   "total_words": 200
   }
  ],
  "tag_groups": {
@@ -608,14 +739,14 @@
   },
   {
    "agent": "etymologist",
-   "calls": 19,
-   "failed": 0,
+   "calls": 21,
+   "failed": 1,
    "model": "gemini-3.6-flash",
-   "p50": 12.2,
-   "p95": 22.3,
+   "p50": 12.1,
+   "p95": 22.1,
    "retries": 0,
-   "tokens_in": 46763,
-   "tokens_out": 48872
+   "tokens_in": 49035,
+   "tokens_out": 51301
   },
   {
    "agent": "etymologist",
@@ -630,14 +761,36 @@
   },
   {
    "agent": "etymologist",
-   "calls": 1,
-   "failed": 1,
+   "calls": 2,
+   "failed": 2,
    "model": "gemini-4-hydrogen",
-   "p50": 15.5,
-   "p95": 15.5,
-   "retries": 1,
+   "p50": 15.6,
+   "p95": 15.6,
+   "retries": 2,
    "tokens_in": 0,
    "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "calls": 1,
+   "failed": 0,
+   "model": "gemini-3.6-flash",
+   "p50": 7.8,
+   "p95": 7.8,
+   "retries": 0,
+   "tokens_in": 10,
+   "tokens_out": 5
+  },
+  {
+   "agent": "ping",
+   "calls": 1,
+   "failed": 0,
+   "model": "gemini-3.8-flash",
+   "p50": 50.8,
+   "p95": 50.8,
+   "retries": 0,
+   "tokens_in": 10,
+   "tokens_out": 6
   },
   {
    "agent": "skeptic",
@@ -663,23 +816,23 @@
   },
   {
    "agent": "skeptic",
-   "calls": 3,
+   "calls": 4,
    "failed": 0,
    "model": "gemini-3.8-flash",
    "p50": 177.7,
    "p95": 243.5,
    "retries": 0,
-   "tokens_in": 21057,
-   "tokens_out": 2188
+   "tokens_in": 24801,
+   "tokens_out": 2419
   },
   {
    "agent": "skeptic",
-   "calls": 1,
-   "failed": 1,
+   "calls": 2,
+   "failed": 2,
    "model": "gemini-4-hydrogen",
-   "p50": 15.6,
-   "p95": 15.6,
-   "retries": 1,
+   "p50": 21.6,
+   "p95": 21.6,
+   "retries": 2,
    "tokens_in": 0,
    "tokens_out": 0
   }
