@@ -29,7 +29,7 @@ def read_all(folder):
 
 # Shards: one file for each starting letter. A shard with more than MAX words splits into two letter ranges
 # ("s" becomes "sa-sh" and "si-sz", then "sha-shm"...). Other shards keep their names, so diffs stay small.
-MAX = 30
+MAX = 100
 
 
 def _range(name):

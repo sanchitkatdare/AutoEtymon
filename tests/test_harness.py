@@ -192,6 +192,11 @@ class AgentTest(unittest.TestCase):
 
 
 class ShardTest(unittest.TestCase):
+    def setUp(self):
+        patch = mock.patch.object(store, "MAX", 30)
+        patch.start()
+        self.addCleanup(patch.stop)
+
     def test_split_names(self):
         self.assertEqual(store.split("s", ["sand", "sell", "sing", "sure"]), ["sa-se", "sf-sz"])
         self.assertTrue(all(store.covers("sa-se", w) for w in ("sand", "sell")))

@@ -17,7 +17,7 @@ Adding words uses the free tier of the Gemini API. Set `GEMINI_API_KEY` in the e
 Before each run, code reads Google's model list, price page and shutdown dates. It considers only models with free input and output. The newest one that passes an audition becomes active, and `harness/models.json` records every change. An unreadable price page stops the run. To check without adding words, run `make models`.
 
 ## Data layout
-`data/words` and `data/sources` hold one file for each starting letter. A file with more than 30 words splits into letter ranges, such as `sa-sh` and `si-sz`.
+`data/words` and `data/sources` hold one file for each starting letter. A file with more than 100 words splits into letter ranges, such as `sa-sh` and `si-sz`.
 
 ## Deploy
 Cloudflare Pages: build command `npm ci && npm run build`, output directory `dist`. The build needs no secret.
