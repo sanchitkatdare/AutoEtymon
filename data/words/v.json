@@ -1,0 +1,421 @@
+{
+ "valentine": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An expression of affection, especially romantic affection, usually in the form of greeting card, gift, or message.",
+  "myth": null,
+  "rev": 92013892,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=valentine&oldid=92013892",
+  "stages": [
+   {
+    "form": "Saint Valentine's Day",
+    "lang": "English",
+    "meaning": "day of celebration of romantic love",
+    "quote": "Saint Valentine's Day (“day of celebration of romantic love”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The term valentine comes from Saint Valentine's Day. The day itself is described as a day of celebration of romantic love.",
+  "tags": [
+   {
+    "quote": "From Saint Valentine's Day",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "valentine"
+ },
+ "vault": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Cognate with Spanish vuelta (“turn”) and Portuguese volta (\"turn\"). Doublet of volute.",
+   "text": "Vault is a doublet of volute, and Spanish vuelta, meaning \"turn\", is a cognate."
+  },
+  "gloss": "An arched masonry structure supporting and forming a ceiling",
+  "myth": null,
+  "rev": 94577121,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=vault&oldid=94577121",
+  "stages": [
+   {
+    "form": "volvere",
+    "lang": "Latin",
+    "meaning": "roll, turn",
+    "quote": "volvere (“roll, turn”)",
+    "relation": "origin"
+   },
+   {
+    "form": "volūta",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin volūta",
+    "relation": "derived"
+   },
+   {
+    "form": "*volta",
+    "lang": "Vulgar Latin",
+    "meaning": "not stated",
+    "quote": "from Vulgar Latin *volta",
+    "relation": "derived"
+   },
+   {
+    "form": "volte",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French volte (modern voûte)",
+    "relation": "inherited"
+   },
+   {
+    "form": "vaute, vowte",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English vaute, vowte",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "A vault goes back to a turn: its root is Latin volvere, \"roll, turn\". The past participle volūta was regularized in Vulgar Latin, giving *volta, which became Old French volte and then Middle English vaute or vowte. The newcomer displaced the native Old English hwealf.",
+  "tags": [
+   {
+    "quote": "From Middle English vaute, vowte, from Old French volte",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of volute.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "vault"
+ },
+ "verse": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A poetic form with regular meter and a fixed rhyme scheme.",
+  "myth": null,
+  "rev": 93776963,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=verse&oldid=93776963",
+  "stages": [
+   {
+    "form": "vertō",
+    "lang": "Latin",
+    "meaning": "to turn around",
+    "quote": "from vertō (“to turn around”)",
+    "relation": "origin"
+   },
+   {
+    "form": "versus",
+    "lang": "Latin",
+    "meaning": "a line in writing, and in poetry a verse; (originally) row, furrow",
+    "quote": "both from Latin versus (“a line in writing, and in poetry a verse; (originally) row, furrow”)",
+    "relation": "derived"
+   },
+   {
+    "form": "vers",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English vers, from a mixture of Old English fers and Old French vers",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Verse arose in Middle English from a mix of Old English fers and Old French vers. Both terms came from Latin versus, which referred to a line in writing or poetry and originally meant a row or furrow. The Latin noun derives from vertō, meaning to turn around.",
+  "tags": [
+   {
+    "quote": "From Middle English vers",
+    "tag": "inherited"
+   },
+   {
+    "quote": "and Old French vers",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "verse"
+ },
+ "vice": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A defect in the temper or behavior of a horse, such as to make the animal dangerous, to injure its health, or to diminish its usefulness.",
+   "text": "Horses can have vices too: the word covers a defect of temper or behavior, such as one that makes the animal dangerous or less useful."
+  },
+  "gloss": "Bad or immoral behavior",
+  "myth": null,
+  "rev": 95739300,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=vice&oldid=95739300",
+  "stages": [
+   {
+    "form": "vitium",
+    "lang": "Latin",
+    "meaning": "fault or blemish",
+    "quote": "from Latin vitium (“fault or blemish”)",
+    "relation": "origin"
+   },
+   {
+    "form": "vice",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French vice",
+    "relation": "derived"
+   },
+   {
+    "form": "vice",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English vice, from Old French vice",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Vice goes back through Middle English and Old French to Latin vitium, a fault or blemish. In English it displaced a native word, Old English unþēaw.",
+  "tags": [
+   {
+    "quote": "from Old French vice, from Latin vitium",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "vice"
+ },
+ "viper": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of weever and wyvern.",
+   "text": "Viper is a doublet of both weever and wyvern."
+  },
+  "gloss": "A venomous snake in the family Viperidae",
+  "myth": null,
+  "rev": 93425766,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=viper&oldid=93425766",
+  "stages": [
+   {
+    "form": "vīvipara",
+    "lang": "Latin",
+    "meaning": "viviparous",
+    "quote": "contracted from vīvipara f (“viviparous”, adj.)",
+    "relation": "origin"
+   },
+   {
+    "form": "vīpera",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin vīpera, contracted from",
+    "relation": "derived"
+   },
+   {
+    "form": "vipre",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French vipre, from Latin",
+    "relation": "inherited"
+   },
+   {
+    "form": "vipere",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French vipere, from Old French",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The viper is named for live birth. Latin vīpera was contracted from vīvipara, viviparous, which joins vīvus, alive, to parere, to bear. The word passed through Old French vipre and Middle French vipere on its way to English.",
+  "tags": [
+   {
+    "quote": "From Middle French vipere",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from vīvus (“alive”, adj.) +‎ parere (“to bear”, verb)",
+    "tag": "compound"
+   },
+   {
+    "quote": "A venomous snake in the family Viperidae.",
+    "tag": "animal"
+   },
+   {
+    "quote": "Doublet of weever and wyvern.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "viper"
+ },
+ "vital": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Relating to or characteristic of life.",
+  "myth": null,
+  "rev": 93733423,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=vital&oldid=93733423",
+  "stages": [
+   {
+    "form": "vīvō",
+    "lang": "Latin",
+    "meaning": "to live",
+    "quote": "from vīvō (“to live”)",
+    "relation": "origin"
+   },
+   {
+    "form": "vīta",
+    "lang": "Latin",
+    "meaning": "life",
+    "quote": "from vīta (“life”)",
+    "relation": "derived"
+   },
+   {
+    "form": "vītālis",
+    "lang": "Latin",
+    "meaning": "of life, life-giving",
+    "quote": "from Latin vītālis (“of life, life-giving”)",
+    "relation": "derived"
+   },
+   {
+    "form": "vital",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French vital",
+    "relation": "inherited"
+   },
+   {
+    "form": "vital",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English vital",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Vital entered Middle English through Old French vital, which traces to Latin vītālis, meaning of life or life-giving. That Latin adjective descended from vīta, life, which in turn derived from the verb vīvō, meaning to live.",
+  "tags": [
+   {
+    "quote": "From Middle English vital, from Old French vital",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of jiva and quick.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "vital"
+ },
+ "vomit": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "That which causes vomiting; an emetic.",
+   "text": "As an obsolete noun, a vomit could be the thing that causes vomiting: an emetic."
+  },
+  "gloss": "To eject the contents of the stomach through the mouth",
+  "myth": null,
+  "rev": 93883037,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=vomit&oldid=93883037",
+  "stages": [
+   {
+    "form": "*wemh₁-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to spew, vomit",
+    "quote": "from Proto-Indo-European *wemh₁- (“to spew, vomit”)",
+    "relation": "origin"
+   },
+   {
+    "form": "vomō",
+    "lang": "Latin",
+    "meaning": "be sick, vomit",
+    "quote": "frequentative form of vomō (“be sick, vomit”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "vomitāre",
+    "lang": "Latin",
+    "meaning": "vomit repeatedly",
+    "quote": "from Latin vomitāre (“vomit repeatedly”), frequentative form of vomō",
+    "relation": "derived"
+   },
+   {
+    "form": "vomiten",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English vomiten, from Latin vomitāre",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Vomit goes back through Middle English vomiten to Latin vomitāre, which meant to vomit repeatedly. That verb was the frequentative form of vomō, to be sick. Further back lies a Proto-Indo-European root meaning to spew or vomit, so the sense has hardly changed.",
+  "tags": [
+   {
+    "quote": "From Middle English vomiten, from Latin vomitāre",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "vomō (“be sick, vomit”)",
+    "tag": "body"
+   }
+  ],
+  "word": "vomit"
+ },
+ "voyage": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A written account of a journey or travel.",
+   "text": "A voyage could once be something you read: an archaic sense is a written account of a journey."
+  },
+  "gloss": "A long journey, especially by ship",
+  "myth": null,
+  "rev": 95675334,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=voyage&oldid=95675334",
+  "stages": [
+   {
+    "form": "viāticum",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin viāticum",
+    "relation": "origin"
+   },
+   {
+    "form": "voiage",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French voiage, from Latin viāticum",
+    "relation": "inherited"
+   },
+   {
+    "form": "viage",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English viage, borrowed from Anglo-Norman viage and Old French voiage",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Voyage set out from Latin viāticum and reached Middle English as viage, by way of Anglo-Norman and Old French. Its spelling later changed course under the influence of Modern French voyage. English also has viaticum, its doublet.",
+  "tags": [
+   {
+    "quote": "borrowed from Anglo-Norman viage and Old French voiage",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of viaticum.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "voyage"
+ }
+}

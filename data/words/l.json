@@ -1,0 +1,166 @@
+{
+ "ling": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A codlike saltwater fish of the genus Molva, often eaten as food",
+  "myth": null,
+  "rev": 95739568,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=ling&oldid=95739568",
+  "stages": [
+   {
+    "form": "lenge",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English lenge",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "This codlike fish was lenge in Middle English, a name of Germanic origin. It has a cognate in Old Norse langa, and it is probably related to the word long.",
+  "tags": [
+   {
+    "quote": "Any of various codlike saltwater fish often used as food by humans",
+    "tag": "animal"
+   }
+  ],
+  "word": "ling"
+ },
+ "lodge": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The space at the mouth of a level next to the shaft, widened to permit wagons to pass, or ore to be deposited for hoisting",
+   "text": "In mining, a lodge is the widened space beside a shaft where wagons pass or ore waits to be hoisted."
+  },
+  "gloss": "A building for recreational use, such as a hunting lodge or summer cabin",
+  "myth": null,
+  "rev": 94561090,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "an arbour or covered walk-way",
+   "to": "a building for recreational use, such as a summer cabin"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=lodge&oldid=94561090",
+  "stages": [
+   {
+    "form": "loge",
+    "lang": "Old French",
+    "meaning": "an arbour, a covered walk-way",
+    "quote": "from Old French loge (“an arbour, a covered walk-way”)",
+    "relation": "origin"
+   },
+   {
+    "form": "logge",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English logge",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Lodge comes from Old French loge, an arbour or covered walk-way, by way of Middle English logge. The source also points to Medieval Latin lobia and laubia, and to Old High German words for a porch and for a leaf. Loggia and lobby are its doublets.",
+  "tags": [
+   {
+    "quote": "from Old French loge",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of loggia and lobby.",
+    "tag": "doublet"
+   },
+   {
+    "quote": "an arbour, a covered walk-way",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "lodge"
+ },
+ "lottery": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Allotment; a thing allotted.",
+   "text": "Lottery once also meant an allotment, or a thing allotted."
+  },
+  "gloss": "A scheme for distributing prizes by lot or chance",
+  "myth": null,
+  "rev": 91364572,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=lottery&oldid=91364572",
+  "stages": [
+   {
+    "form": "lotteria",
+    "lang": "Italian",
+    "meaning": "not stated",
+    "quote": "Borrowed from Italian lotteria",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "English borrowed lottery from Italian lotteria. The Italian word shares its root with Old English hlot, a relative of English lot, so on the surface lottery can be read as lot plus -ery.",
+  "tags": [
+   {
+    "quote": "Borrowed from Italian lotteria",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "lottery"
+ },
+ "luxury": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete) Lustfulness; sexual desire or attraction.",
+   "text": "Luxury used to mean lustfulness, a sense now obsolete."
+  },
+  "gloss": "Very wealthy and comfortable surroundings",
+  "myth": null,
+  "rev": 94561330,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=luxury&oldid=94561330",
+  "stages": [
+   {
+    "form": "luxus",
+    "lang": "Latin",
+    "meaning": "extravagance, luxury",
+    "quote": "from luxus (“extravagance, luxury”)",
+    "relation": "origin"
+   },
+   {
+    "form": "luxuria",
+    "lang": "Latin",
+    "meaning": "rankness, luxury",
+    "quote": "from Latin luxuria (“rankness, luxury”)",
+    "relation": "derived"
+   },
+   {
+    "form": "luxurie",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French luxurie",
+    "relation": "uncertain"
+   },
+   {
+    "form": "luxurie",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English luxurie",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Luxury goes back to Latin luxus, meaning extravagance or luxury. That gave luxuria, which could mean rankness as well as luxury, and Old French and Middle English both had it as luxurie.",
+  "tags": [
+   {
+    "quote": "from Old French luxurie",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "luxury"
+ }
+}

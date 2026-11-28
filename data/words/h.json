@@ -1,0 +1,491 @@
+{
+ "haha": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Compare Old Frisian haha (interjection), Middle Low German hahā, hahahā (interjection)",
+   "text": "Medieval Germanic relatives laughed much the same way: Old Frisian had haha, and Middle Low German could stretch it to hahahā."
+  },
+  "gloss": "A representation of the sound of laughter",
+  "myth": null,
+  "rev": 93698632,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=haha&oldid=93698632",
+  "stages": [
+   {
+    "form": "ha ha",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English ha ha (interjection), ultimately onomatopoeic",
+    "relation": "origin"
+   },
+   {
+    "form": "haha",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English haha, ha ha",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Laughter written down as it sounds: haha is ultimately onomatopoeic. English has been laughing on the page this way since Old English ha ha, which passed into Middle English as haha or ha ha.",
+  "tags": [
+   {
+    "quote": "ultimately onomatopoeic",
+    "tag": "imitative"
+   },
+   {
+    "quote": "From Middle English haha, ha ha, from Old English ha ha (interjection)",
+    "tag": "inherited"
+   }
+  ],
+  "word": "haha"
+ },
+ "hail": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Root-cognates outside of Germanic include Ancient Greek κάχληξ (kákhlēx, “pebble”)",
+   "text": "If the pebble theory is right, hail has a root-cognate in Ancient Greek kákhlēx, pebble."
+  },
+  "gloss": "Balls or pieces of ice falling as precipitation",
+  "myth": null,
+  "rev": 95708056,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hail&oldid=95708056",
+  "stages": [
+   {
+    "form": "*haglaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *haglaz, of uncertain origin",
+    "relation": "origin"
+   },
+   {
+    "form": "*hagl",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *hagl, from",
+    "relation": "inherited"
+   },
+   {
+    "form": "hæġl, hæġel, hagol",
+    "lang": "Old English",
+    "meaning": "hail",
+    "quote": "from Old English hæġl, hæġel, hagol (“hail”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "hayl, haul",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English hayl, haul",
+    "relation": "inherited"
+   }
+  ],
+  "status": "disputed",
+  "story": "Hail can be followed back through Old English and Proto-West Germanic to Proto-Germanic *haglaz, but there the origin becomes uncertain. One proposal takes it from a Proto-Indo-European word for pebble. The other sees a reduplication of a root meaning cold.",
+  "tags": [
+   {
+    "quote": "from Proto-West Germanic *hagl, from Proto-Germanic *haglaz",
+    "tag": "inherited"
+   },
+   {
+    "quote": "from Old English hæġl, hæġel, hagol (“hail”)",
+    "tag": "nature"
+   }
+  ],
+  "word": "hail"
+ },
+ "handcuffs": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1775",
+   "quote": "1775, from hand +‎ cuff"
+  },
+  "fun_fact": {
+   "quote": "Any abstract constraint, such as rules, regulations, or lack of resources.",
+   "text": "Handcuffs can also be figurative, meaning any abstract constraint such as rules or lack of resources."
+  },
+  "gloss": "Two connected metal rings designed to fasten around a person's wrists",
+  "myth": null,
+  "rev": 95847436,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=handcuffs&oldid=95847436",
+  "stages": [
+   {
+    "form": "hand +‎ cuff",
+    "lang": "English",
+    "meaning": "cuff: end of shirtsleeve",
+    "quote": "from hand +‎ cuff (“end of shirtsleeve”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Dated to 1775, handcuffs joins hand to cuff, the end of a shirtsleeve. Old English had a similar word, handcops, from hand and cops, 'fetter, chains', and it possibly influenced the modern one. But with centuries between the two, handcuffs is generally analyzed as a re-invention.",
+  "tags": [
+   {
+    "quote": "from hand +‎ cuff (“end of shirtsleeve”)",
+    "tag": "compound"
+   },
+   {
+    "quote": "from hand +‎ cuff",
+    "tag": "body"
+   }
+  ],
+  "word": "handcuffs"
+ },
+ "hart": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A male deer, especially the male of the red deer after his fifth year.",
+  "myth": null,
+  "rev": 95739189,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hart&oldid=95739189",
+  "stages": [
+   {
+    "form": "*ḱerh₂-",
+    "lang": "Proto-Indo-European",
+    "meaning": "horn",
+    "quote": "*ḱerh₂- (“horn”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*kerudos",
+    "lang": "Pre-Germanic",
+    "meaning": "not stated",
+    "quote": "Pre-Germanic *kerudos",
+    "relation": "inherited"
+   },
+   {
+    "form": "*herutaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-Germanic *herutaz",
+    "relation": "inherited"
+   },
+   {
+    "form": "*herut",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-West Germanic *herut",
+    "relation": "inherited"
+   },
+   {
+    "form": "heorot",
+    "lang": "Old English",
+    "meaning": "stag",
+    "quote": "Old English heorot (“stag”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "hert",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English hert",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Hart descends from Middle English hert, which comes from Old English heorot, meaning stag. It develops from Proto-West Germanic *herut and Proto-Germanic *herutaz. Pre-Germanic *kerudos goes back to the Proto-Indo-European root *ḱerh₂-, which meant horn.",
+  "tags": [
+   {
+    "quote": "From Middle English hert, from Old English heorot",
+    "tag": "inherited"
+   },
+   {
+    "quote": "heorot (“stag”)",
+    "tag": "animal"
+   },
+   {
+    "quote": "Doublet of Heorot.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "hart"
+ },
+ "hatchet": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Mostly displaced native Old English handæx, whence Modern English hand axe.",
+   "text": "The borrowing of hatchet mostly displaced the native Old English word handæx, the ancestor of hand axe."
+  },
+  "gloss": "A small, light axe with a short handle.",
+  "myth": null,
+  "rev": 94557690,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hatchet&oldid=94557690",
+  "stages": [
+   {
+    "form": "*kop-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to strike, to beat",
+    "quote": "from Proto-Indo-European *kop- (“to strike, to beat”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*hapjǭ",
+    "lang": "Proto-Germanic",
+    "meaning": "knife",
+    "quote": "from Proto-Germanic *hapjǭ, *habjǭ (“knife”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*happjā",
+    "lang": "Frankish",
+    "meaning": "not stated",
+    "quote": "from Frankish *happjā",
+    "relation": "inherited"
+   },
+   {
+    "form": "*happia",
+    "lang": "Vulgar Latin",
+    "meaning": "not stated",
+    "quote": "from Vulgar Latin *happia",
+    "relation": "borrowed"
+   },
+   {
+    "form": "hachete",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French hachete, diminutive of hache (“axe”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "hachet",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English hachet",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Hatchet stems from Proto-Indo-European *kop-, which meant to strike or beat. It evolved into Proto-Germanic *hapjǭ or *habjǭ (meaning knife) and Frankish *happjā, leading to Vulgar Latin *happia and Old French hachete, a diminutive of hache. Middle English borrowed the word as hachet, largely displacing the native Old English term handæx.",
+  "tags": [
+   {
+    "quote": "a borrowing from Old French hachete",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "A small, light axe with a short handle; a tomahawk.",
+    "tag": "war"
+   }
+  ],
+  "word": "hatchet"
+ },
+ "heartless": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "10th century",
+   "quote": "[10th–19th c.]"
+  },
+  "fun_fact": null,
+  "gloss": "Without feeling, emotion, or concern for others; uncaring; cruel.",
+  "myth": null,
+  "rev": 93699242,
+  "run": "bootstrap-05",
+  "shift": {
+   "from": "without courage; listless",
+   "to": "without feeling, emotion, or concern for others; uncaring; cruel"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=heartless&oldid=93699242",
+  "stages": [
+   {
+    "form": "heortlēas",
+    "lang": "Old English",
+    "meaning": "without courage; listless",
+    "quote": "Old English heortlēas (“without courage; listless”)",
+    "relation": "origin"
+   },
+   {
+    "form": "hertles",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English hertles, herteles, from Old English heortlēas",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Heartless goes back to Old English heortlēas, which meant without courage or listless. It was formed directly by combining heart with the suffix -less, appearing in Middle English as hertles or herteles. Over time, its meanings shifted from lacking courage or enthusiasm to lacking feeling for others.",
+  "tags": [
+   {
+    "quote": "from Old English heortlēas",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to heart +‎ -less",
+    "tag": "affixed"
+   },
+   {
+    "quote": "Without courage; fearful, cowardly. [10th–19th c.]",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "heartless"
+ },
+ "heavenly": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "by the influence or agency of heaven; divinely, miraculously.",
+   "text": "Heavenly can also be an adverb, meaning divinely or miraculously."
+  },
+  "gloss": "Of or pertaining to Heaven",
+  "myth": null,
+  "rev": 94592182,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=heavenly&oldid=94592182",
+  "stages": [
+   {
+    "form": "heofonlīċ",
+    "lang": "Old English",
+    "meaning": "heavenly, celestial, chaste",
+    "quote": "from Old English heofonlīċ (“heavenly, celestial, chaste”)",
+    "relation": "origin"
+   },
+   {
+    "form": "hevenely",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English hevenely, hevenly",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Heavenly goes back to Old English heofonlīċ, which meant not only heavenly and celestial but also chaste. It came through Middle English as hevenely or hevenly, and its makeup is equivalent to heaven plus -ly.",
+  "tags": [
+   {
+    "quote": "From Middle English hevenely, hevenly, from Old English heofonlīċ",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to heaven +‎ -ly",
+    "tag": "affixed"
+   }
+  ],
+  "word": "heavenly"
+ },
+ "hood": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A head covering placed on falcons to inhibit their vision.",
+   "text": "In falconry, a hood is placed on a falcon to inhibit its vision."
+  },
+  "gloss": "A covering for the head, usually attached to a larger garment",
+  "myth": null,
+  "rev": 95868986,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hood&oldid=95868986",
+  "stages": [
+   {
+    "form": "*hōdaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *hōdaz.",
+    "relation": "origin"
+   },
+   {
+    "form": "*hōd",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *hōd, from",
+    "relation": "inherited"
+   },
+   {
+    "form": "hōd",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English hōd, from",
+    "relation": "inherited"
+   },
+   {
+    "form": "hood",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English hood, hod, from Old English",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Hood has come down through a long Germanic line, from Proto-Germanic *hōdaz through Proto-West Germanic *hōd to Old English hōd. Middle English wrote it hood or hod. Its relatives in Dutch and German, hoed and Hut, mean \"hat\".",
+  "tags": [
+   {
+    "quote": "from Old English hōd, from Proto-West Germanic *hōd, from Proto-Germanic *hōdaz.",
+    "tag": "inherited"
+   }
+  ],
+  "word": "hood"
+ },
+ "hush": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To become quiet.",
+  "myth": null,
+  "rev": 93526849,
+  "run": "bootstrap-04",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hush&oldid=93526849",
+  "stages": [
+   {
+    "form": "huschen",
+    "lang": "Middle English",
+    "meaning": "to hush",
+    "quote": "From Middle English huschen (“to hush”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The word traces back to Middle English huschen, meaning to hush. It is related to quiet interjections and verbs in several Germanic languages.",
+  "tags": [
+   {
+    "quote": "From Middle English huschen (“to hush”)",
+    "tag": "inherited"
+   }
+  ],
+  "word": "hush"
+ },
+ "hustle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A type of disco dance, commonly danced to the Van McCoy song The Hustle (1975).",
+   "text": "The hustle is also a disco dance, commonly danced to the Van McCoy song The Hustle (1975)."
+  },
+  "gloss": "To push someone roughly; to crowd; to jostle",
+  "myth": null,
+  "rev": 95643698,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=hustle&oldid=95643698",
+  "stages": [
+   {
+    "form": "husselen",
+    "lang": "Dutch",
+    "meaning": "not stated",
+    "quote": "From Dutch husselen or by metathesis from Dutch hutselen",
+    "relation": "uncertain"
+   }
+  ],
+  "status": "disputed",
+  "story": "Hustle came from Dutch, but the source offers two routes. It is either from husselen or, by metathesis, from hutselen, \"to shake up\". Hutselen is a frequentative of hutsen, meaning to stir or to move something back and forth.",
+  "tags": [
+   {
+    "quote": "From Dutch husselen or by metathesis from Dutch hutselen",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "hustle"
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "date": "2026-11-28",
+ "deferred": [],
+ "id": "bootstrap-05",
+ "kind": "bootstrap",
+ "model": "gemini-3.6-flash + gemini-3.5-flash-lite",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 40,
+  "agent_calls": 18,
+  "agent_seconds": 146.0,
+  "cost_usd": 0,
+  "first_pass": 35,
+  "held": 1,
+  "tokens_in": 47027,
+  "tokens_out": 23511,
+  "violations": {
+   "quote": 2,
+   "schema": 4,
+   "unsupported": 3
+  },
+  "words": 41
+ },
+ "total_words": 168,
+ "traces": {
+  "agenda": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "anybody": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "atmosphere": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "banner": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "brush": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "challenging": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "clamp": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The stage relation for Middle Dutch clamp is listed as 'borrowed', but the source indicates it is the etymological source directly from Middle Dutch, not explicitly a borrowing from the modern perspective stated that way, or more specifically, the relation says borrowed whereas the etymology just lists it as 'From Middle Dutch'."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "clause": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "collect": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.stages[3].meaning: 122 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'from colligere, conligere (“to gather together, collect, consider, conclude, infer”)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.stages[3].meaning: 122 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "held"
+  },
+  "culture": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "detector": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "dilemma": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "discreet": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "engage": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "expression": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "gale": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "goal": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hart": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "heartless": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "impress": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mandatory": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "morgue": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "myrtle": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The source says myrtle comes from Middle English mirtille, from Old French mirtille, mirtile, from myrte, from Latin myrtillus, whereas the stages claim Old French is inherited and Middle English is borrowed."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rabbit": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "recommendation": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "represent": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "resemblance": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "retrieve": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'from Old French retrover (“to find again”, modern retrouver)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sacred": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "shepherd": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "shine": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sleaze": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "substitute": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sworn": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "tease": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ulterior": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "valentine": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The tag 'person' is not justified by the source text for the entry word 'valentine'."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "verse": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "witty": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "world": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 129 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "worthless": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 12.8,
+   "tokens_in": 2517,
+   "tokens_out": 3315
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.3,
+   "tokens_in": 2792,
+   "tokens_out": 134
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 13.5,
+   "tokens_in": 3308,
+   "tokens_out": 1942
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.8,
+   "tokens_in": 1821,
+   "tokens_out": 72
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 10.3,
+   "tokens_in": 1901,
+   "tokens_out": 888
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 4.0,
+   "tokens_in": 501,
+   "tokens_out": 20
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 17.5,
+   "tokens_in": 2724,
+   "tokens_out": 3074
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.4,
+   "tokens_in": 3937,
+   "tokens_out": 270
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 11.7,
+   "tokens_in": 2228,
+   "tokens_out": 1347
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.7,
+   "tokens_in": 1642,
+   "tokens_out": 36
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 22.3,
+   "tokens_in": 2686,
+   "tokens_out": 4582
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.6,
+   "tokens_in": 4426,
+   "tokens_out": 134
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 15.3,
+   "tokens_in": 2386,
+   "tokens_out": 2834
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.3,
+   "tokens_in": 4146,
+   "tokens_out": 236
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 19.2,
+   "tokens_in": 2843,
+   "tokens_out": 3950
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.0,
+   "tokens_in": 5461,
+   "tokens_out": 135
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 5.4,
+   "tokens_in": 877,
+   "tokens_out": 521
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 4.9,
+   "tokens_in": 831,
+   "tokens_out": 21
+  }
+ ]
+}

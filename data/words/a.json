@@ -1,0 +1,613 @@
+{
+ "abandoned": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1350 to 1470",
+   "quote": "First attested from 1350 to 1470"
+  },
+  "fun_fact": {
+   "quote": "No longer being acted upon by the geologic forces that formed it.",
+   "text": "In geology, something is abandoned when the geologic forces that formed it no longer act upon it."
+  },
+  "gloss": "No longer maintained by its former owners or residents; deserted",
+  "myth": null,
+  "rev": 93738019,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=abandoned&oldid=93738019",
+  "stages": [
+   {
+    "form": "abandoned",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English abandoned",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Abandoned comes from a Middle English word spelled just the same, equivalent to abandon plus -ed. Its earliest dated sense describes people given up to vice. The deserted sense is dated to the late 15th century, and the uninhibited one to the late 17th.",
+  "tags": [
+   {
+    "quote": "equivalent to abandon +‎ -ed",
+    "tag": "affixed"
+   },
+   {
+    "quote": "From Middle English abandoned",
+    "tag": "inherited"
+   }
+  ],
+  "word": "abandoned"
+ },
+ "adios": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "(in Spanish contexts) goodbye",
+  "myth": null,
+  "rev": 93497205,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=adios&oldid=93497205",
+  "stages": [
+   {
+    "form": "adiós",
+    "lang": "Spanish",
+    "meaning": "not stated",
+    "quote": "Borrowed from Spanish adiós",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Borrowed from Spanish adiós. It is a doublet of adieu.",
+  "tags": [
+   {
+    "quote": "Borrowed from Spanish adiós",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of adieu.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "adios"
+ },
+ "adopt": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To beat an opponent ten times in a row.",
+   "text": "In chess slang, to adopt an opponent is to beat them ten times in a row."
+  },
+  "gloss": "To take by choice into a relationship, as a child or heir",
+  "myth": null,
+  "rev": 95708725,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=adopt&oldid=95708725",
+  "stages": [
+   {
+    "form": "optō",
+    "lang": "Latin",
+    "meaning": "to choose, desire",
+    "quote": "ad +‎ optō (“to choose, desire”)",
+    "relation": "origin"
+   },
+   {
+    "form": "adoptō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin adoptō",
+    "relation": "affixed"
+   },
+   {
+    "form": "adopter",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French adopter",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Choice is built into adopt. Latin adoptō joins ad to optō, meaning to choose or desire. The verb reached English through Middle French adopter.",
+  "tags": [
+   {
+    "quote": "From Middle French adopter",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "ad +‎ optō (“to choose, desire”)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "adopt"
+ },
+ "agenda": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A temporally organized plan for matters to be attended to.",
+  "myth": null,
+  "rev": 95524083,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=agenda&oldid=95524083",
+  "stages": [
+   {
+    "form": "agō",
+    "lang": "Latin",
+    "meaning": "to do, act, make",
+    "quote": "of agō (“to do, act, make”)",
+    "relation": "origin"
+   },
+   {
+    "form": "agenda",
+    "lang": "Latin",
+    "meaning": "things that ought to be done",
+    "quote": "From Latin agenda (“things that ought to be done”)",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "The term comes directly from Latin agenda, which literally means things that ought to be done. Etymologically, it is the future passive participle, or gerundive, of the Latin verb agō, meaning to do, act, or make.",
+  "tags": [
+   {
+    "quote": "From Latin agenda (“things that ought to be done”)",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "agenda"
+ },
+ "alert": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Synonym of bell (“bell character”)",
+   "text": "In computing, alert is a synonym of the bell character."
+  },
+  "gloss": "Attentive; awake; on guard",
+  "myth": null,
+  "rev": 95524647,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "to the height",
+   "to": "attentive; on guard"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=alert&oldid=95524647",
+  "stages": [
+   {
+    "form": "erta",
+    "lang": "Italian",
+    "meaning": "lookout, tower",
+    "quote": "from erta (“lookout, tower”)",
+    "relation": "origin"
+   },
+   {
+    "form": "all'erta",
+    "lang": "Italian",
+    "meaning": "to the height",
+    "quote": "from Italian all'erta (“to the height”)",
+    "relation": "derived"
+   },
+   {
+    "form": "à l'erte",
+    "lang": "French",
+    "meaning": "on the watch",
+    "quote": "from the phrase à l'erte (“on the watch”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "alerte",
+    "lang": "French",
+    "meaning": "alert",
+    "quote": "From French alerte (“alert”)",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "To be alert was once, quite literally, to head for high ground. Italian erta, a lookout or tower, gave the phrase all'erta, to the height. French took it up as à l'erte, on the watch, and from that came alerte, the source of the English word.",
+  "tags": [
+   {
+    "quote": "From French alerte (“alert”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from Italian all'erta (“to the height”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "alert"
+ },
+ "analysis": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A broad field of study in modern mathematics (often mentioned alongside algebra) which developed out of the calculus",
+   "text": "In mathematics, analysis is a broad field that developed out of the calculus."
+  },
+  "gloss": "Decomposition of something complex into components in order to study it",
+  "myth": null,
+  "rev": 95607373,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=analysis&oldid=95607373",
+  "stages": [
+   {
+    "form": "λύω",
+    "lang": "Ancient Greek",
+    "meaning": "to loosen",
+    "quote": "λύω (lúō, “to loosen”)",
+    "relation": "origin"
+   },
+   {
+    "form": "ἀναλύω",
+    "lang": "Ancient Greek",
+    "meaning": "to unravel, investigate",
+    "quote": "ἀναλύω (analúō, “to unravel, investigate”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "ἀνάλυσις",
+    "lang": "Ancient Greek",
+    "meaning": "not stated",
+    "quote": "Ancient Greek ἀνάλυσις (análusis)",
+    "relation": "derived"
+   },
+   {
+    "form": "analysis",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "From Medieval Latin analysis",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "At its root, analysis is a matter of loosening things. Ancient Greek joined ana-, 'thoroughly', to lúō, 'to loosen', making a verb that meant to unravel or investigate. From that verb came análusis, which passed through Medieval Latin on its way to English.",
+  "tags": [
+   {
+    "quote": "From Medieval Latin analysis, from Ancient Greek ἀνάλυσις",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from ἀνα- (ana-, “thoroughly”) + λύω (lúō, “to loosen”)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "analysis"
+ },
+ "anonymous": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "around 1600",
+   "quote": "Borrowed into English around 1600"
+  },
+  "fun_fact": null,
+  "gloss": "Lacking a name, or of unknown or withheld name",
+  "myth": null,
+  "rev": 94545987,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=anonymous&oldid=94545987",
+  "stages": [
+   {
+    "form": "ὄνῠμᾰ",
+    "lang": "Ancient Greek",
+    "meaning": "name",
+    "quote": "ὄνῠμᾰ (ónŭmă), Aeolic and Doric dialectal form of ὄνομᾰ (ónomă, “name”)",
+    "relation": "origin"
+   },
+   {
+    "form": "ᾰ̓νώνῠμος",
+    "lang": "Ancient Greek",
+    "meaning": "without name",
+    "quote": "from Ancient Greek ᾰ̓νώνῠμος (ănṓnŭmos, “without name”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "anonymus",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin anonymus",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Anonymous means just what its Greek parts say: without name. Ancient Greek joined a prefix meaning un- to ὄνῠμᾰ, an Aeolic and Doric dialect form of the word for name. Late Latin had it as anonymus, and English borrowed it around 1600.",
+  "tags": [
+   {
+    "quote": "Borrowed into English around 1600 from Late Latin anonymus",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from ᾰ̓ν- (ăn-, “un-”) with ὄνῠμᾰ",
+    "tag": "affixed"
+   }
+  ],
+  "word": "anonymous"
+ },
+ "anybody": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Any one out of an indefinite number of persons; anyone; any person.",
+  "myth": null,
+  "rev": 92202890,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=anybody&oldid=92202890",
+  "stages": [
+   {
+    "form": "ani-bodi",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English ani-bodi, anybodi, eny body.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The word anybody entered the language in Middle English as ani-bodi, anybodi, or eny body. Surface analysis shows it forms from a combination of any and body.",
+  "tags": [
+   {
+    "quote": "By surface analysis, any +‎ body.",
+    "tag": "compound"
+   }
+  ],
+  "word": "anybody"
+ },
+ "anything": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Used as a placeholder verb for any verb out of a set of related verbs. [from 19th c.]",
+   "text": "Anything can even be a verb, a colloquial placeholder in use since the 19th century."
+  },
+  "gloss": "Any object, act, state, event or fact whatsoever",
+  "myth": null,
+  "rev": 95855120,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=anything&oldid=95855120",
+  "stages": [
+   {
+    "form": "ǣniġ þing",
+    "lang": "Old English",
+    "meaning": "any thing",
+    "quote": "from earlier ǣniġ þing (literally “any thing”)",
+    "relation": "origin"
+   },
+   {
+    "form": "aniþing",
+    "lang": "Late Old English",
+    "meaning": "not stated",
+    "quote": "from Late Old English aniþing",
+    "relation": "compound"
+   },
+   {
+    "form": "anything",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English anything, enything, onything",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Anything began as two words, ǣniġ þing, literally \"any thing\". By Late Old English they appear joined as aniþing, and Middle English spelled the result anything, enything or onything. The modern word still matches any plus thing.",
+  "tags": [
+   {
+    "quote": "From Middle English anything, enything, onything, from Late Old English aniþing",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to any +‎ thing",
+    "tag": "compound"
+   }
+  ],
+  "word": "anything"
+ },
+ "assembly": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A beat of the drum or sound of the bugle as a signal to troops to assemble.",
+   "text": "In the military, an assembly can be a sound: a drumbeat or bugle call telling troops to gather."
+  },
+  "gloss": "A congregation of people in one place for a purpose",
+  "myth": null,
+  "rev": 92747698,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=assembly&oldid=92747698",
+  "stages": [
+   {
+    "form": "asemblee",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman asemblee",
+    "relation": "origin"
+   },
+   {
+    "form": "assemblee",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English assemblee",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Assembly came into Middle English as assemblee, from Anglo-Norman asemblee, which had the same form in Old French. Looked at on the surface, the modern word splits neatly into assemble plus -y.",
+  "tags": [
+   {
+    "quote": "From Middle English assemblee, from Anglo-Norman asemblee",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "assembly"
+ },
+ "assumption": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The act of assuming, or taking to or upon oneself; the act of taking up or adopting.",
+  "myth": null,
+  "rev": 92140391,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=assumption&oldid=92140391",
+  "stages": [
+   {
+    "form": "assūmō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin assūmō",
+    "relation": "origin"
+   },
+   {
+    "form": "assūmptiō",
+    "lang": "Latin",
+    "meaning": "a taking up, adoption, the minor proposition of a syllogism",
+    "quote": "Latin assūmptiō",
+    "relation": "derived"
+   },
+   {
+    "form": "assūmptiō",
+    "lang": "Medieval Latin",
+    "meaning": "a taking up (into heaven)",
+    "quote": "from Medieval Latin assūmptiō",
+    "relation": "derived"
+   },
+   {
+    "form": "assumpcioun",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English assumpcioun",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The term traces back from Middle English assumpcioun. It was adopted from Medieval Latin assūmptiō (meaning a taking up into heaven) and Latin assūmptiō (a taking up, adoption, or minor proposition of a syllogism), which stems from Latin assūmō.",
+  "tags": [
+   {
+    "quote": "from Medieval Latin assūmptiō",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of assumptio.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "assumption"
+ },
+ "atmosphere": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The gases surrounding the Earth or any astronomical body.",
+  "myth": null,
+  "rev": 94546838,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=atmosphere&oldid=94546838",
+  "stages": [
+   {
+    "form": "ἀτμός",
+    "lang": "Ancient Greek",
+    "meaning": "steam",
+    "quote": "Ancient Greek ἀτμός (atmós, “steam”)",
+    "relation": "origin"
+   },
+   {
+    "form": "σφαῖρα",
+    "lang": "Ancient Greek",
+    "meaning": "sphere",
+    "quote": "σφαῖρα (sphaîra, “sphere”)",
+    "relation": "compound"
+   },
+   {
+    "form": "atmosphaera",
+    "lang": "New Latin",
+    "meaning": "not stated",
+    "quote": "New Latin atmosphaera",
+    "relation": "derived"
+   },
+   {
+    "form": "atmosphère",
+    "lang": "French",
+    "meaning": "not stated",
+    "quote": "French atmosphère",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Borrowed from French atmosphère, which came from New Latin atmosphaera. The Latin term was constructed from the Ancient Greek roots atmós, meaning steam, and sphaîra, meaning sphere.",
+  "tags": [
+   {
+    "quote": "Borrowed from French atmosphère",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "atmosphere"
+ },
+ "authentic": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of effendi.",
+   "text": "Authentic has a doublet in English: effendi."
+  },
+  "gloss": "Of the same origin as claimed; genuine",
+  "myth": null,
+  "rev": 93584151,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=authentic&oldid=93584151",
+  "stages": [
+   {
+    "form": "αὐθέντης",
+    "lang": "Ancient Greek",
+    "meaning": "autonomous actor, perpetrator, murderer, absolute ruler",
+    "quote": "from Ancient Greek αὐθέντης (authéntēs, “autonomous actor, perpetrator, murderer, absolute ruler”)",
+    "relation": "origin"
+   },
+   {
+    "form": "αὐθεντικός",
+    "lang": "Ancient Greek",
+    "meaning": "authentic, genuine",
+    "quote": "from Ancient Greek αὐθεντικός (authentikós, “authentic, genuine”)",
+    "relation": "derived"
+   },
+   {
+    "form": "authenticus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin authenticus",
+    "relation": "borrowed"
+   },
+   {
+    "form": "autentique",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French autentique",
+    "relation": "derived"
+   },
+   {
+    "form": "authentik",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English authentik",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Behind this trustworthy word stands a rather alarming figure: the Ancient Greek authéntēs, who could be an autonomous actor, a perpetrator, a murderer or an absolute ruler. From it came authentikós, \"authentic, genuine\", which passed through Latin and Old French into Middle English as authentik.",
+  "tags": [
+   {
+    "quote": "from Old French autentique, from Latin authenticus, from Ancient Greek αὐθεντικός",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of effendi.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "authentic"
+ }
+}

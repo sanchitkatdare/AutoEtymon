@@ -1,0 +1,165 @@
+{
+ "date": "2026-11-28",
+ "deferred": [],
+ "id": "bootstrap-04",
+ "kind": "bootstrap",
+ "model": "gemini-3.6-flash + gemini-3.5-flash-lite",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 8,
+  "agent_calls": 4,
+  "agent_seconds": 26.4,
+  "cost_usd": 0,
+  "first_pass": 5,
+  "held": 0,
+  "tokens_in": 12544,
+  "tokens_out": 4918,
+  "violations": {
+   "quote": 1,
+   "schema": 2,
+   "unsupported": 1
+  },
+  "words": 8
+ },
+ "total_words": 128,
+ "traces": {
+  "economy": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hush": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "instance": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "oven": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The tag 'food' is not justified by the source."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "riddle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sauce": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'from Latin salsus (“salted”)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "therefore": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "wretched": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.stages[3].meaning: 249 characters, limit 120"
+      },
+      {
+       "code": "schema",
+       "detail": "entry.stages[4].meaning: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 11.5,
+   "tokens_in": 3195,
+   "tokens_out": 3242
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.1,
+   "tokens_in": 3702,
+   "tokens_out": 189
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 12.2,
+   "tokens_in": 3190,
+   "tokens_out": 1433
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.6,
+   "tokens_in": 2457,
+   "tokens_out": 54
+  }
+ ]
+}

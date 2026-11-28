@@ -1,0 +1,204 @@
+{
+ "fest": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(in combination) An event in which the act denoted by the previous noun occurs.",
+   "text": "In English, fest is used in combination, and can name an event in which the act named by the preceding noun takes place."
+  },
+  "gloss": "A gathering for a specified reason or occasion (in combination)",
+  "myth": null,
+  "rev": 95739381,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=fest&oldid=95739381",
+  "stages": [
+   {
+    "form": "festum",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin festum",
+    "relation": "origin"
+   },
+   {
+    "form": "fëst",
+    "lang": "Middle High German",
+    "meaning": "not stated",
+    "quote": "from Middle High German fëst",
+    "relation": "borrowed"
+   },
+   {
+    "form": "Fest",
+    "lang": "German",
+    "meaning": "feast, festival, party",
+    "quote": "Borrowed from German Fest (“feast, festival, party”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "English took fest from German Fest, a feast, festival or party. The German word goes back through Middle High German to Latin festum, which also lies behind English feast, festival, festivity, fete and fiesta.",
+  "tags": [
+   {
+    "quote": "Borrowed from German Fest",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "fest"
+ },
+ "finance": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "c. 1400",
+   "quote": "Original English sense that appeared c. 1400 was “ending”."
+  },
+  "fun_fact": {
+   "quote": "whence also English fine (“to pay a penalty”)",
+   "text": "The English word fine, to pay a penalty, comes from the same French verb."
+  },
+  "gloss": "The management of money and other assets",
+  "myth": null,
+  "rev": 95586474,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "ending",
+   "to": "management of money"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=finance&oldid=95586474",
+  "stages": [
+   {
+    "form": "fīnis",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin fīnis",
+    "relation": "origin"
+   },
+   {
+    "form": "fin",
+    "lang": "Middle French",
+    "meaning": "end",
+    "quote": "from fin (“end”), from Latin fīnis",
+    "relation": "inherited"
+   },
+   {
+    "form": "finer",
+    "lang": "Middle French",
+    "meaning": "to pay ransom",
+    "quote": "from finer (“to pay ransom”)",
+    "relation": "derived"
+   },
+   {
+    "form": "finance",
+    "lang": "Anglo-Norman, Middle French",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman, Middle French finance, from finer",
+    "relation": "derived"
+   },
+   {
+    "form": "finaunce, fynaunce",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English finaunce, fynaunce",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Finance starts with an ending: Latin fīnis lies behind French fin, end, which gave finer, to pay ransom. English first used the word around 1400 to mean ending. French influence then brought the idea of settling a debt, with ransom in the mid 15th century and taxation later that century, before the money-management sense was recorded around 1770.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman, Middle French finance",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "In the sense of “manage money” first recorded c. 1770.",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "finance"
+ },
+ "fink": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1894",
+   "quote": "first attested in 1894"
+  },
+  "fun_fact": {
+   "quote": "If the term is from the corporate name, then it is of Scots origin, Pinkerton being from a place near Dunbar",
+   "text": "If the Pinkerton theory is right, the word would trace to a Scottish place near Dunbar."
+  },
+  "gloss": "A contemptible person, informer or strikebreaker",
+  "myth": null,
+  "rev": 95436492,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=fink&oldid=95436492",
+  "stages": [],
+  "status": "unknown",
+  "story": "Nobody knows where fink came from, though it was first attested in 1894. One suggestion is German Fink, a finch but also a dissolute person or informer, since finches chatter so much in groups. Another looks to pink, slang for the Pinkerton agents used as strikebreakers in the 1892 Homestead strike.",
+  "tags": [],
+  "word": "fink"
+ },
+ "foster": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Danish foster (“fetus”), Swedish foster (“fetus”)",
+   "text": "In Danish and Swedish, the cognate word foster means fetus."
+  },
+  "gloss": "Providing parental care to children not related to oneself",
+  "myth": null,
+  "rev": 94555968,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "food, sustenance",
+   "to": "providing parental care to children not related to oneself"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=foster&oldid=94555968",
+  "stages": [
+   {
+    "form": "*fōstrą",
+    "lang": "Proto-Germanic",
+    "meaning": "nourishment, food",
+    "quote": "from Proto-Germanic *fōstrą (“nourishment, food”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*fōstr",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *fōstr, from",
+    "relation": "inherited"
+   },
+   {
+    "form": "fōstor",
+    "lang": "Old English",
+    "meaning": "food, sustenance",
+    "quote": "from Old English fōstor (“food, sustenance”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "foster",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English foster, from Old English",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Foster began with food. Proto-Germanic *fōstrą meant nourishment, and its Old English descendant fōstor still meant food or sustenance. Through Middle English foster it became the modern word for giving parental care to children not one's own.",
+  "tags": [
+   {
+    "quote": "From Middle English foster, from Old English fōstor",
+    "tag": "inherited"
+   },
+   {
+    "quote": "Proto-Germanic *fōstrą (“nourishment, food”)",
+    "tag": "food"
+   },
+   {
+    "quote": "Old English fōstor (“food, sustenance”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "foster"
+ }
+}

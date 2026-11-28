@@ -1,0 +1,198 @@
+{
+ "date": "2026-11-28",
+ "deferred": [],
+ "id": "bootstrap-07",
+ "kind": "bootstrap",
+ "model": "gemini-3.6-flash + gemini-3.8-flash",
+ "models": {
+  "judge": "gemini-3.8-flash",
+  "writer": "gemini-3.6-flash"
+ },
+ "problems": [],
+ "promoted": true,
+ "prompt": "61f8c6fa1e7e",
+ "score": {
+  "accepted": 4,
+  "agent_calls": 2,
+  "agent_seconds": 184.9,
+  "cost_usd": 0,
+  "first_pass": 4,
+  "held": 0,
+  "tokens_in": 4899,
+  "tokens_out": 2171,
+  "violations": {},
+  "words": 4
+ },
+ "spans": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 15.5,
+   "start": 1795907811.7,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 1,
+   "seconds": 176.2,
+   "start": 1795907827.3,
+   "tokens_in": 2386,
+   "tokens_out": 2509
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.8,
+   "start": 1795908003.5,
+   "tokens_in": 2386,
+   "tokens_out": 2475
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 15.6,
+   "start": 1795908013.4,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 16.0,
+   "start": 1795908029.0,
+   "tokens_in": 8257,
+   "tokens_out": 1004
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 243.5,
+   "start": 1795908045.0,
+   "tokens_in": 9795,
+   "tokens_out": 1061
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.2,
+   "start": 1795908288.6,
+   "tokens_in": 1894,
+   "tokens_out": 2048
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 177.7,
+   "start": 1795908295.7,
+   "tokens_in": 3005,
+   "tokens_out": 123
+  }
+ ],
+ "started": "2026-11-28T18:16:49",
+ "total_words": 200,
+ "traces": {
+  "bunny": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "deer": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "distract": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sausage": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.2,
+   "start": 1795908288.6,
+   "tokens_in": 1894,
+   "tokens_out": 2048
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 177.7,
+   "start": 1795908295.7,
+   "tokens_in": 3005,
+   "tokens_out": 123
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”)",
+   "text": "The word world literally meant age or era of man in Proto-Germanic."
+  },
+  "gloss": "The subjective human experience, regarded collectively; human collective existence; existence in general; the reality we live in.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*weraldiz",
+    "lang": "Proto-Germanic",
+    "meaning": "lifetime, human existence, world",
+    "quote": "from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*weraldi",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *weraldi",
+    "relation": "inherited"
+   },
+   {
+    "form": "weorold",
+    "lang": "Old English",
+    "meaning": "world",
+    "quote": "from Old English weorold (“world”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "world",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English world",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word derives from Middle English world, from Old English weorold. This traces to Proto-West Germanic *weraldi, which came from Proto-Germanic *weraldiz, literally meaning age or era of man. It was formed by combining compounds equivalent to wer (man) and eld (age), and it eclipsed the non-native Middle English mounde.",
+  "tags": [
+   {
+    "quote": "From Middle English world, from Old English weorold",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to wer (“man”) +‎ eld (“age”).",
+    "tag": "compound"
+   }
+  ],
+  "word": "world"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From Middle English world, from Old English weorold (“world”), from Proto-West Germanic *weraldi, from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”), equivalent to wer (“man”) +‎ eld (“age”). Eclipsed non-native Middle English mounde (“world”), from Old French monde, munde (“world”).",
+  "rev": 95801343,
+  "rev_date": "2026-11-21",
+  "senses": "Noun: world (plural worlds)\n(with \"the\" or a plural possessive pronoun) The subjective human experience, regarded collectively; human collective existence; existence in general; the reality we live in.\nSynonym: (proper noun with alternative capitalization) World\n(with \"the\" or a singular possessive pronoun) The subjective human experience, regarded individually.\n(metonymic, with \"the\") A majority of people.\nRunning after God is the only life worth living. Even though the world believes that living for God is boring, we believe that there is nothing more exciting.\n The Universe.\n(with \"the\") The Earth, especially in a geopolitical or cultural context, or as the physical planet.\nSynonyms: the earth,\nVerb: world (third-person singular simple present worlds, present participle worlding, simple past and past participle worlded)\n(transitive) To consider or cause to be considered from a global perspective; to consider as a global whole, rather than making or focusing on national or other distinctions; compare globalize.\n(transitive) To make real; to make worldly.",
+  "url": "https://en.wiktionary.org/w/index.php?title=world&oldid=95801343",
+  "word": "world"
+ }
+}

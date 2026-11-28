@@ -1,0 +1,667 @@
+{
+ "backwards": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Synonym of backward",
+  "myth": null,
+  "rev": 95498734,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=backwards&oldid=95498734",
+  "stages": [
+   {
+    "form": "backward",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "From backward +‎ -s.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Backwards is simply backward with -s added. The same ending helps form certain other adverbs, such as downwards and inwards.",
+  "tags": [
+   {
+    "quote": "From backward +‎ -s.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "backwards"
+ },
+ "badge": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A brand on the hand of a thief, etc.",
+   "text": "In old thieves' cant, a badge was a brand on the hand of a thief."
+  },
+  "gloss": "A distinctive mark or emblem worn as a sign of rank or membership",
+  "myth": null,
+  "rev": 95864615,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=badge&oldid=95864615",
+  "stages": [
+   {
+    "form": "bage",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman bage or Medieval Latin bagea, bagia (“sign, emblem”), of uncertain origin",
+    "relation": "uncertain"
+   },
+   {
+    "form": "badge",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English badge, bagge, bage, bagy",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Badge came into Middle English from Anglo-Norman bage or Medieval Latin bagea, \"sign, emblem\", but beyond that its origin is uncertain. One possibility leads through Medieval Latin baga, \"ring\", to Old Saxon and a Proto-Germanic word for a ring, bracelet or armband. Another is that the Anglo-Norman word came from an earlier English word that was never recorded.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman bage or Medieval Latin bagea",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "badge"
+ },
+ "banner": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A flag or standard used by a military commander, monarch or nation.",
+  "myth": null,
+  "rev": 95527849,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=banner&oldid=95527849",
+  "stages": [
+   {
+    "form": "baniere",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French baniere (Modern bannière), of Germanic origin.",
+    "relation": "origin"
+   },
+   {
+    "form": "baner",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English baner",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The English word traces to Middle English baner. It was borrowed from Old French baniere, which modern French spells bannière. The Old French term is ultimately of Germanic origin.",
+  "tags": [
+   {
+    "quote": "From Middle English baner, from Old French baniere",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "banner"
+ },
+ "bark": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To make a short, loud, explosive noise with the vocal organs.",
+  "myth": null,
+  "rev": 95864696,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bark&oldid=95864696",
+  "stages": [
+   {
+    "form": "*bʰer-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to drone, hum, buzz",
+    "quote": "from *bʰer- (“to drone, hum, buzz”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*bʰerg-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to make a noise, growl, bark",
+    "quote": "from Proto-Indo-European *bʰerg- (“to make a noise, growl, bark”)",
+    "relation": "derived"
+   },
+   {
+    "form": "*berkan",
+    "lang": "Proto-West Germanic",
+    "meaning": "to bark",
+    "quote": "from the Proto-West Germanic *berkan (“to bark”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "beorcan",
+    "lang": "Old English",
+    "meaning": "to bark",
+    "quote": "from Old English beorcan (“to bark”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "barken",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English barken, berken, borken",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The verb bark originates from Proto-Indo-European *bʰer-, meaning to drone, hum, or buzz, which led to *bʰerg-, meaning to make a noise, growl, or bark. It passed through Proto-West Germanic *berkan into Old English beorcan. In Middle English, it was recorded as barken, berken, or borken.",
+  "tags": [
+   {
+    "quote": "From Middle English barken, berken, borken, from Old English beorcan",
+    "tag": "inherited"
+   },
+   {
+    "quote": "(said of animals, especially dogs)",
+    "tag": "animal"
+   }
+  ],
+  "word": "bark"
+ },
+ "behave": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete, transitive) To conduct, manage, regulate (something).",
+   "text": "Behave once took an object: in an obsolete sense, you could behave something, meaning to manage or regulate it."
+  },
+  "gloss": "To act or conduct oneself in a given way, especially politely or properly",
+  "myth": null,
+  "rev": 95585844,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "to surround, hold, hold back or restrain",
+   "to": "to conduct oneself in a given way"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=behave&oldid=95585844",
+  "stages": [
+   {
+    "form": "*bihabbjan",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *bihabbjan",
+    "relation": "origin"
+   },
+   {
+    "form": "behabban",
+    "lang": "Old English",
+    "meaning": "to surround, embrace, hold, contain, hold back, withhold, restrain",
+    "quote": "from Old English behabban (“to surround, embrace, hold, contain, hold back, withhold, restrain”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "behaven",
+    "lang": "Middle English",
+    "meaning": "to restrain, behave",
+    "quote": "From Middle English behaven, bihabben (“to restrain, behave”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "To behave was once to hold yourself in. The word goes back to Old English behabban, which meant to surround, hold or restrain, and is equivalent to be- plus have. By Middle English, its descendant could mean both to restrain and to behave.",
+  "tags": [
+   {
+    "quote": "from Old English behabban",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to be- +‎ have",
+    "tag": "affixed"
+   },
+   {
+    "quote": "to surround, embrace, hold, contain, hold back, withhold, restrain",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "behave"
+ },
+ "bench": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The people who decide on the verdict, collectively; the judiciary.",
+   "text": "In law, the bench can mean not just the judges' seat but the judges themselves."
+  },
+  "gloss": "A long seat with or without a back, as found in parks and schools",
+  "myth": null,
+  "rev": 95748182,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bench&oldid=95748182",
+  "stages": [
+   {
+    "form": "*bʰeg-",
+    "lang": "Proto-Indo-European",
+    "meaning": "not stated",
+    "quote": "from Proto-Indo-European *bʰeg-",
+    "relation": "origin"
+   },
+   {
+    "form": "*bankiz",
+    "lang": "Proto-Germanic",
+    "meaning": "bench",
+    "quote": "from Proto-Germanic *bankiz (“bench”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*banki",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *banki,",
+    "relation": "inherited"
+   },
+   {
+    "form": "benċ",
+    "lang": "Old English",
+    "meaning": "bench",
+    "quote": "from Old English benċ (“bench”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "bench",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English bench, benk, bynk",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Bench has kept its seat for a very long time: its Proto-Germanic ancestor *bankiz already meant a bench. The line runs back to Proto-Indo-European *bʰeg- and forward through Old English benċ. Banc, banco and bank are its doublets.",
+  "tags": [
+   {
+    "quote": "from Proto-West Germanic *banki, from Proto-Germanic *bankiz",
+    "tag": "inherited"
+   },
+   {
+    "quote": "Doublet of banc, banco, and bank.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "bench"
+ },
+ "bolt": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "This belief was still regarded as commonplace until at least 1929.",
+   "text": "The belief that lightning was caused by objects hurtling from the sky was still regarded as commonplace until at least 1929."
+  },
+  "gloss": "A metal fastener with a threaded cylindrical body and a larger head on one end",
+  "myth": null,
+  "rev": 95853348,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bolt&oldid=95853348",
+  "stages": [
+   {
+    "form": "*bʰeld-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to knock, strike",
+    "quote": "perhaps from Proto-Indo-European *bʰeld- (“to knock, strike”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*bultaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *bultaz",
+    "relation": "uncertain"
+   },
+   {
+    "form": "*bolt",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *bolt",
+    "relation": "inherited"
+   },
+   {
+    "form": "bolt",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English bolt",
+    "relation": "inherited"
+   },
+   {
+    "form": "bolt",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English bolt",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Bolt has kept the same form from Old English through Middle English to today. Behind it stands Proto-Germanic *bultaz, perhaps from a Proto-Indo-European root meaning to knock or strike. Lightning's link with bolts comes from an old, widespread belief that it was caused by bolts, darts or stones hurtling down from the sky.",
+  "tags": [
+   {
+    "quote": "From Middle English bolt, from Old English bolt, from Proto-West Germanic *bolt, from Proto-Germanic *bultaz",
+    "tag": "inherited"
+   }
+  ],
+  "word": "bolt"
+ },
+ "breaker": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Used to open a conversation or call for a response on CB radio.",
+   "text": "On CB radio in the US, \"breaker\" was used to open a conversation or call for a response."
+  },
+  "gloss": "Something that breaks something else",
+  "myth": null,
+  "rev": 95873868,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=breaker&oldid=95873868",
+  "stages": [
+   {
+    "form": "breker",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English breker, brekere",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "A breaker is exactly what it sounds like: break plus the ending -er. Middle English already had it as breker or brekere. Dutch breker and German Brecher are its cognates.",
+  "tags": [
+   {
+    "quote": "From Middle English breker, brekere",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to break +‎ -er",
+    "tag": "affixed"
+   }
+  ],
+  "word": "breaker"
+ },
+ "brian": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To keep fire at the mouth of (as of an oven), to give light or to preserve heat.",
+  "myth": null,
+  "rev": 95739481,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=brian&oldid=95739481",
+  "stages": [],
+  "status": "disputed",
+  "story": "The origin of the obsolete Northern English verb brian is uncertain. Proposed origins face major difficulties. A connection to Old English bryne is phonologically impossible. Meanwhile, derivation from Middle English briaunt is semantically hard to justify and fails to explain how a rare, learned Kentish word could appear in Northern England.",
+  "tags": [],
+  "word": "brian"
+ },
+ "bribe": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "That which seduces; seduction; allurement.",
+   "text": "Bribe can also mean something that seduces or allures."
+  },
+  "gloss": "Something, usually money, given in exchange for influence or to induce lawbreaking",
+  "myth": null,
+  "rev": 93744422,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "a gift",
+   "to": "something given in exchange for influence or to induce lawbreaking"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bribe&oldid=93744422",
+  "stages": [
+   {
+    "form": "bribe",
+    "lang": "Old French",
+    "meaning": "a gift",
+    "quote": "from the noun bribe (“a gift”)",
+    "relation": "origin"
+   },
+   {
+    "form": "briber",
+    "lang": "Old French",
+    "meaning": "go begging",
+    "quote": "from Old French briber (“go begging”)",
+    "relation": "derived"
+   },
+   {
+    "form": "bribe",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English bribe",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The trail of bribe leads back to an Old French noun meaning simply a gift. From that noun came the verb briber, to go begging, and from there the word passed into Middle English as bribe. What began as a gift is now an inducement to break the law.",
+  "tags": [
+   {
+    "quote": "from Old French briber (“go begging”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from the noun bribe (“a gift”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "bribe"
+ },
+ "brush": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle.",
+  "myth": null,
+  "rev": 95803171,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=brush&oldid=95803171",
+  "stages": [
+   {
+    "form": "*bʰrusgo-",
+    "lang": "Proto-Indo-European",
+    "meaning": "not stated",
+    "quote": "*bʰrusgo-",
+    "relation": "origin"
+   },
+   {
+    "form": "*bruskaz",
+    "lang": "Proto-Germanic",
+    "meaning": "tuft, thicket, underbrush",
+    "quote": "*bruskaz (“tuft, thicket, underbrush”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*bruscia",
+    "lang": "Vulgar Latin",
+    "meaning": "not stated",
+    "quote": "*bruscia, from Proto-Germanic *bruskaz",
+    "relation": "borrowed"
+   },
+   {
+    "form": "broisse",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French broisse (Modern French brosse)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "brusshe",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English brusshe",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "The noun brush was brusshe in Middle English, borrowed from Old French broisse. The French term came either from Vulgar Latin *brustia (from Frankish *bursti and Proto-Germanic *burstiz, meaning bristle) or Vulgar Latin *bruscia, from Proto-Germanic *bruskaz (tuft, thicket, underbrush), which perhaps traces back to Proto-Indo-European *bʰrusgo-.",
+  "tags": [
+   {
+    "quote": "from Old French broisse",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "brush"
+ },
+ "bully": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1530",
+   "quote": "From 1530, as a term of endearment"
+  },
+  "fun_fact": {
+   "quote": "The positive senses are dated, but survive in phrases such as bully pulpit.",
+   "text": "The dated positive senses of bully survive in phrases such as bully pulpit."
+  },
+  "gloss": "A person who is intentionally cruel to others, especially the vulnerable",
+  "myth": null,
+  "rev": 95642296,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "a term of endearment",
+   "to": "a person who is cruel to others"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bully&oldid=95642296",
+  "stages": [
+   {
+    "form": "*bōlô",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *bōlô (compare",
+    "relation": "origin"
+   },
+   {
+    "form": "*buolo",
+    "lang": "Old Dutch",
+    "meaning": "not stated",
+    "quote": "from Old Dutch *buolo, from",
+    "relation": "inherited"
+   },
+   {
+    "form": "boel, boele",
+    "lang": "Middle Dutch",
+    "meaning": "brother; lover",
+    "quote": "from Middle Dutch boel, boele (“brother; lover”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "boel",
+    "lang": "Dutch",
+    "meaning": "lover; brother",
+    "quote": "of Dutch boel (“lover; brother”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "disputed",
+  "story": "In 1530 bully was a term of endearment, probably a diminutive of Dutch boel, meaning lover or brother. It soured during the 17th century, first into a noisy, blustering fellow and then into a person who is cruel to others. The word bull or the sense of a prostitute's minder may have influenced the change.",
+  "tags": [
+   {
+    "quote": "of Dutch boel (“lover; brother”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "probably a diminutive ( +‎ -y) of Dutch boel",
+    "tag": "affixed"
+   },
+   {
+    "quote": "The term acquired a negative connotation during the 17th century",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "bully"
+ },
+ "bunny": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A rabbit, especially a juvenile one.",
+  "myth": null,
+  "rev": 94548932,
+  "run": "bootstrap-07",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=bunny&oldid=94548932",
+  "stages": [
+   {
+    "form": "*bonus",
+    "lang": "Proto-Celtic",
+    "meaning": "not stated",
+    "quote": "Proto-Celtic *bonus",
+    "relation": "origin"
+   },
+   {
+    "form": "bun",
+    "lang": "Old Irish",
+    "meaning": "the thick end of anything, base, butt, foot",
+    "quote": "Old Irish bun (“the thick end of anything, base, butt, foot”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "bun",
+    "lang": "Scottish Gaelic",
+    "meaning": "bottom, butt, stump, stub",
+    "quote": "Scottish Gaelic bun (“bottom, butt, stump, stub”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "bun",
+    "lang": "English",
+    "meaning": "rabbit",
+    "quote": "bun (“rabbit”)",
+    "relation": "uncertain"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word bunny was created by adding a diminutive suffix to bun, meaning rabbit. That base word probably comes from Scottish Gaelic bun, which means bottom or stump and traces back to Old Irish. However, its exact origin remains uncertain.",
+  "tags": [
+   {
+    "quote": "From bun (“rabbit”) +‎ -y (diminutive suffix).",
+    "tag": "affixed"
+   },
+   {
+    "quote": "A rabbit, especially a juvenile one.",
+    "tag": "animal"
+   }
+  ],
+  "word": "bunny"
+ },
+ "businessman": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "ultimately from Latin mercāns (“merchant, buyer”)",
+   "text": "Merchant, the word it displaced, goes back to a Latin word that could mean a buyer as well as a merchant."
+  },
+  "gloss": "A man in business, one who works at a commercial institution",
+  "myth": null,
+  "rev": 95530880,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=businessman&oldid=95530880",
+  "stages": [
+   {
+    "form": "business",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "From business +‎ -man",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Businessman is a plain piece of English assembly: business plus -man. It pushed aside the earlier word merchant, which goes back ultimately to Latin.",
+  "tags": [
+   {
+    "quote": "From business +‎ -man",
+    "tag": "affixed"
+   },
+   {
+    "quote": "Displaced earlier merchant",
+    "tag": "trade"
+   }
+  ],
+  "word": "businessman"
+ }
+}

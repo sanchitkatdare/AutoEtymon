@@ -1,0 +1,620 @@
+{
+ "mama": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "is possibly partly from a West African language; compare Akan mmá, mmaa (“woman”)",
+   "text": "The Caribbean use of mama as a term of address for a woman may partly come from a West African language; the source compares Akan mmá, mmaa, meaning woman."
+  },
+  "gloss": "Mother; a female parent",
+  "myth": null,
+  "rev": 95877863,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mama&oldid=95877863",
+  "stages": [
+   {
+    "form": "ma",
+    "lang": "English",
+    "meaning": "a sound thought to be made by babies when breastfeeding",
+    "quote": "it is probably a reduplication of ma, thought to be a sound made by babies when breastfeeding",
+    "relation": "origin"
+   }
+  ],
+  "status": "disputed",
+  "story": "Where mama comes from is uncertain, but it is probably ma said twice, and ma is thought to be a sound babies make while breastfeeding. Middle French maman and mamme may have influenced it, and behind them probably stands Latin mamma, meaning breast, nurse or mother. Even that link is shaky, since all these words could have arisen independently as onomatopoeias.",
+  "tags": [
+   {
+    "quote": "all the words could have developed independently as onomatopoeias",
+    "tag": "imitative"
+   }
+  ],
+  "word": "mama"
+ },
+ "mandatory": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "obligatory; required or commanded by authority.",
+  "myth": null,
+  "rev": 93706439,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mandatory&oldid=93706439",
+  "stages": [
+   {
+    "form": "mandātor",
+    "lang": "Late Latin",
+    "meaning": "one who commands",
+    "quote": "mandātor (“one who commands”)",
+    "relation": "origin"
+   },
+   {
+    "form": "mandatorius",
+    "lang": "Late Latin",
+    "meaning": "of or belonging to a mandator",
+    "quote": "Late Latin mandatorius (“of or belonging to a mandator”)",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Mandatory comes from Late Latin mandatorius, which means of or belonging to a mandator. That word is derived from the noun mandātor, meaning one who commands.",
+  "tags": [
+   {
+    "quote": "From Late Latin mandatorius",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "mandatory"
+ },
+ "manticore": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "its voice is described as a mixture of pipes and trumpets",
+   "text": "The manticore's voice is described as a mixture of pipes and trumpets."
+  },
+  "gloss": "A mythical beast with a lion's body, a scorpion's tail and a human face",
+  "myth": null,
+  "rev": 89269237,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=manticore&oldid=89269237",
+  "stages": [
+   {
+    "form": "𐎶𐎼𐎫𐎡𐎹",
+    "lang": "Old Persian",
+    "meaning": "man",
+    "quote": "from 𐎶𐎼𐎫𐎡𐎹 (m-r-t-i-y",
+    "relation": "origin"
+   },
+   {
+    "form": "*martyahvārah",
+    "lang": "Old Persian",
+    "meaning": "man-eater",
+    "quote": "from Old Persian *martyahvārah (“man-eater”)",
+    "relation": "derived"
+   },
+   {
+    "form": "μαρτιχόρας",
+    "lang": "Ancient Greek",
+    "meaning": "man-eater; tiger",
+    "quote": "from Ancient Greek μαρτιχόρας (martikhóras, “man-eater; tiger”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "mantichōras",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "From Latin mantichōras",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The manticore's name is a warning: its Old Persian source, *martyahvārah, meant man-eater and was built on a word for man. Greek took it as martikhóras, used for a man-eater or a tiger. Latin then had mantichōras, from which English gets its monster.",
+  "tags": [
+   {
+    "quote": "From Latin mantichōras, from Ancient Greek μαρτιχόρας",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "(Greek mythology) A beast with the body of a lion",
+    "tag": "mythology"
+   },
+   {
+    "quote": "“man-eater; tiger”",
+    "tag": "animal"
+   }
+  ],
+  "word": "manticore"
+ },
+ "marshal": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "An official responsible for signalling track conditions to drivers (through use of flags), extinguishing fires, removing damaged cars from the track",
+   "text": "In motor racing, a marshal's duties include signalling with flags, putting out fires and removing damaged cars."
+  },
+  "gloss": "A high-ranking officer in the household of a medieval prince or lord",
+  "myth": null,
+  "rev": 93557007,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "horse-servant, groom",
+   "to": "high-ranking officer"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=marshal&oldid=93557007",
+  "stages": [
+   {
+    "form": "*marh + *skalk",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *marh + *skalk",
+    "relation": "origin"
+   },
+   {
+    "form": "mariscalcus",
+    "lang": "Medieval Latin",
+    "meaning": "groom, army commander, court dignitary",
+    "quote": "Medieval Latin mariscalcus (“groom, army commander, court dignitary”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "mareschal",
+    "lang": "Anglo-Norman",
+    "meaning": "farrier; military commander",
+    "quote": "from Anglo-Norman mareschal (“farrier; military commander”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "marschal",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English marschal",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The marshal began among the horses: the word goes back to a Germanic compound meaning horse-servant, though whether it came through Frankish or Old High German is left open. In Medieval Latin, mariscalcus could be a groom, an army commander or a court dignitary. Anglo-Norman mareschal, a farrier or a military commander, then passed the word to Middle English.",
+  "tags": [
+   {
+    "quote": "marah-scalc (“horse-servant”)",
+    "tag": "animal"
+   },
+   {
+    "quote": "from Proto-West Germanic *marh + *skalk",
+    "tag": "compound"
+   },
+   {
+    "quote": "from Anglo-Norman mareschal (“farrier; military commander”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "mariscalcus (“groom, army commander, court dignitary”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "marshal"
+ },
+ "mercy": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Relenting; forbearance to cause or allow harm to another.",
+  "myth": null,
+  "rev": 93707219,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mercy&oldid=93707219",
+  "stages": [
+   {
+    "form": "merx",
+    "lang": "Latin",
+    "meaning": "wares, merchandise",
+    "quote": "from merx (“wares, merchandise”)",
+    "relation": "origin"
+   },
+   {
+    "form": "mercēs",
+    "lang": "Latin",
+    "meaning": "wages, fee, price",
+    "quote": "from Latin mercēs (“wages, fee, price”)",
+    "relation": "derived"
+   },
+   {
+    "form": "merci",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman merci",
+    "relation": "inherited"
+   },
+   {
+    "form": "mercy",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English mercy, merci",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Mercy entered Middle English from Anglo-Norman merci. This traces back to Latin mercēs, meaning wages, fee, or price, which comes from merx, meaning wares or merchandise.",
+  "tags": [
+   {
+    "quote": "From Middle English mercy, merci, from Anglo-Norman merci",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "whence the doublet merci.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "mercy"
+ },
+ "meter": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A line above or below a hanging net, to which the net is attached in order to strengthen it.",
+   "text": "In American spelling, a meter can also be a line above or below a hanging net, attached to strengthen it."
+  },
+  "gloss": "A device that measures things",
+  "myth": null,
+  "rev": 95605163,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "person who measures",
+   "to": "device that measures"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=meter&oldid=95605163",
+  "stages": [
+   {
+    "form": "metend",
+    "lang": "Old English",
+    "meaning": "one who measures or metes",
+    "quote": "perhaps (with change in suffix) from Old English metend (“one who measures or metes”)",
+    "relation": "origin"
+   },
+   {
+    "form": "metere",
+    "lang": "Middle English",
+    "meaning": "one who measures, measurer",
+    "quote": "From Middle English metere (“one who measures, measurer”)",
+    "relation": "uncertain"
+   }
+  ],
+  "status": "disputed",
+  "story": "The first meters were people: Middle English metere meant one who measures. It perhaps comes, with a change of suffix, from Old English metend, and amounts to mete, to measure, plus -er. The jump from measuring person to measuring device was probably helped along by the -meter in words like barometer.",
+  "tags": [
+   {
+    "quote": "The transference from \"person who measures\" to \"device that measures\"",
+    "tag": "meaning-shift"
+   },
+   {
+    "quote": "equivalent to mete (“to measure”) +‎ -er",
+    "tag": "affixed"
+   }
+  ],
+  "word": "meter"
+ },
+ "mighty": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A warrior of great strength and courage.",
+   "text": "Mighty was once also a noun: a rare, now obsolete word for a warrior of great strength and courage."
+  },
+  "gloss": "Very strong; possessing might",
+  "myth": null,
+  "rev": 93707614,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mighty&oldid=93707614",
+  "stages": [
+   {
+    "form": "*mahtīgaz",
+    "lang": "Proto-Germanic",
+    "meaning": "mighty",
+    "quote": "from Proto-Germanic *mahtīgaz (“mighty”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*mahtīg",
+    "lang": "Proto-West Germanic",
+    "meaning": "mighty",
+    "quote": "from Proto-West Germanic *mahtīg (“mighty”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "mihtiġ",
+    "lang": "Old English",
+    "meaning": "mighty",
+    "quote": "from Old English mihtiġ, mehtiġ, meahtiġ, mæhtiġ (“mighty”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "mighty",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English mighty, mightie",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Mighty has kept its meaning all the way from Proto-Germanic *mahtīgaz. Old English spelled it several ways, including mihtiġ and mæhtiġ, and Middle English added still more. In modern terms it is simply might plus -y.",
+  "tags": [
+   {
+    "quote": "from Old English mihtiġ, mehtiġ, meahtiġ, mæhtiġ (“mighty”), from Proto-West Germanic *mahtīg",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to might +‎ -y",
+    "tag": "affixed"
+   }
+  ],
+  "word": "mighty"
+ },
+ "mode": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "any state of the system associated with certain behaviours",
+   "text": "In computing, a mode can be any state of a system associated with certain behaviours."
+  },
+  "gloss": "A particular means of accomplishing something",
+  "myth": null,
+  "rev": 95889197,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "measure, due measure, rhythm, melody",
+   "to": "a particular means of accomplishing something"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mode&oldid=95889197",
+  "stages": [
+   {
+    "form": "modus",
+    "lang": "Latin",
+    "meaning": "measure, due measure, rhythm, melody",
+    "quote": "from Latin modus (“measure, due measure, rhythm, melody”)",
+    "relation": "origin"
+   },
+   {
+    "form": "mode",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "From Old French mode (masculine)",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Mode came from the Old French masculine noun mode, which goes back to Latin modus. The Latin word covered measure and due measure, as well as rhythm and melody.",
+  "tags": [
+   {
+    "quote": "From Old French mode (masculine), from Latin modus",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of modus.",
+    "tag": "doublet"
+   },
+   {
+    "quote": "from Latin modus (“measure, due measure, rhythm, melody”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "mode"
+ },
+ "morgue": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The second sense developed from the first, via \"a prison examination room\", probably with reference to the haughty attitude of the jailers.",
+   "text": "The meaning of a place to keep dead bodies probably developed from a word for arrogance via a prison examination room, referencing the haughty attitude of jailers."
+  },
+  "gloss": "A supercilious or haughty attitude; arrogance.",
+  "myth": null,
+  "rev": 95587032,
+  "run": "bootstrap-05",
+  "shift": {
+   "from": "a supercilious or haughty attitude; arrogance",
+   "to": "a building or room where dead bodies are kept before their proper burial or cremation"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=morgue&oldid=95587032",
+  "stages": [
+   {
+    "form": "morgue",
+    "lang": "French",
+    "meaning": "not stated",
+    "quote": "Borrowed from French morgue.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The term was borrowed directly from the French word morgue. The familiar modern meaning of a place where dead bodies are kept probably developed from its earlier sense of a supercilious attitude. It likely shifted via a prison examination room, with reference to the haughty posture of jailers.",
+  "tags": [
+   {
+    "quote": "Borrowed from French morgue.",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "The second sense developed from the first, via \"a prison examination room\"",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "morgue"
+ },
+ "mule": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A coin or medal minted with obverse and reverse designs not normally seen on the same piece, either intentionally or in error.",
+   "text": "In coin collecting, a mule is a coin or medal whose two sides do not normally appear together, whether by design or by mistake."
+  },
+  "gloss": "The generally sterile hybrid offspring of a male donkey and a female horse",
+  "myth": null,
+  "rev": 95370019,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=mule&oldid=95370019",
+  "stages": [
+   {
+    "form": "*mukslós",
+    "lang": "Proto-Indo-European",
+    "meaning": "not stated",
+    "quote": "from Proto-Indo-European *mukslós",
+    "relation": "origin"
+   },
+   {
+    "form": "mūlus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "both ultimately from Latin mūlus",
+    "relation": "inherited"
+   },
+   {
+    "form": "mūl",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "Old English mūl, both ultimately from Latin mūlus",
+    "relation": "borrowed"
+   },
+   {
+    "form": "mule",
+    "lang": "Anglo-Norman",
+    "meaning": "she-mule",
+    "quote": "from Anglo-Norman mule (“she-mule”)",
+    "relation": "uncertain"
+   },
+   {
+    "form": "mule",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English mule",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Like the animal itself, this word has mixed parentage: Middle English mule came from both Anglo-Norman mule, a she-mule, and Old English mūl. Both lines lead back ultimately to Latin mūlus, from a Proto-Indo-European root form *mukslós. The name of the animal later stretched to other hybrids, stubborn people and paid drug smugglers.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman mule (“she-mule”)",
+    "tag": "animal"
+   },
+   {
+    "quote": "Inherited from Middle English mule",
+    "tag": "inherited"
+   },
+   {
+    "quote": "from Anglo-Norman mule (“she-mule”) and Old English mūl, both ultimately from Latin mūlus",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "mule"
+ },
+ "myrtle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An evergreen shrub or small tree of the genus Myrtus, native to southern Europe and north Africa.",
+  "myth": null,
+  "rev": 91726505,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=myrtle&oldid=91726505",
+  "stages": [
+   {
+    "form": "μύρτος",
+    "lang": "Ancient Greek",
+    "meaning": "myrtle",
+    "quote": "from Ancient Greek μύρτος (múrtos, “myrtle”)",
+    "relation": "origin"
+   },
+   {
+    "form": "myrtus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from myrtus",
+    "relation": "borrowed"
+   },
+   {
+    "form": "myrtillus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin myrtillus",
+    "relation": "affixed"
+   },
+   {
+    "form": "myrte",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from myrte",
+    "relation": "borrowed"
+   },
+   {
+    "form": "mirtille",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French mirtille, mirtile",
+    "relation": "derived"
+   },
+   {
+    "form": "mirtille",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English mirtille",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The plant name originated in Ancient Greek as múrtos before being borrowed into Latin as myrtus. In Latin, it took the suffix -illus to become myrtillus. It then passed through Old French as myrte and mirtille or mirtile, eventually entering Middle English as mirtille.",
+  "tags": [
+   {
+    "quote": "An evergreen shrub or small tree of the genus Myrtus",
+    "tag": "plant"
+   },
+   {
+    "quote": "from Old French mirtille, mirtile",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "myrtle"
+ },
+ "myth": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1830",
+   "quote": "Attested in English since 1830."
+  },
+  "fun_fact": {
+   "quote": "word, humour, companion, speech, account, rumour, fable",
+   "text": "The Greek source word could also mean humour or companion."
+  },
+  "gloss": "A traditional, often sacred story embodying a belief about the world",
+  "myth": null,
+  "rev": 93709149,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=myth&oldid=93709149",
+  "stages": [
+   {
+    "form": "μῦθος",
+    "lang": "Ancient Greek",
+    "meaning": "word, humour, companion, speech, account, rumour, fable",
+    "quote": "From Ancient Greek μῦθος (mûthos, “word, humour, companion, speech, account, rumour, fable”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Myth comes from Ancient Greek mûthos, a roomy word that covered word, speech, account, rumour and fable. English has had myth since 1830, and mythos is its doublet.",
+  "tags": [
+   {
+    "quote": "From Ancient Greek μῦθος",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of mythos.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "myth"
+ }
+}

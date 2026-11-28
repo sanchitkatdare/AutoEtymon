@@ -1,0 +1,75 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A ruminant mammal with hooves and often antlers, of the family Cervidae, or one of several similar animals from related families of the order Artiodactyla, such as the musk deer or mouse deer.",
+  "myth": null,
+  "shift": {
+   "from": "animal",
+   "to": "deer (ruminant mammal with hooves)"
+  },
+  "stages": [
+   {
+    "form": "*dʰewsóm",
+    "lang": "Proto-Indo-European",
+    "meaning": "living thing",
+    "quote": "from Proto-Indo-European *dʰewsóm (“living thing”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*deuzą",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *deuzą",
+    "relation": "derived"
+   },
+   {
+    "form": "*deuʀ",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *deuʀ",
+    "relation": "inherited"
+   },
+   {
+    "form": "dēor",
+    "lang": "Old English",
+    "meaning": "animal",
+    "quote": "from Old English dēor (“animal”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "der",
+    "lang": "Middle English",
+    "meaning": "animal, deer",
+    "quote": "From Middle English der, deer (“animal, deer”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word deer came from Middle English der or deer, which meant animal or deer. It descends from Old English dēor, which simply meant animal. Further back, it traces to Proto-West Germanic *deuʀ and Proto-Germanic *deuzą, ultimately coming from the Proto-Indo-European root *dʰewsóm, meaning living thing.",
+  "tags": [
+   {
+    "quote": "From Middle English der",
+    "tag": "inherited"
+   },
+   {
+    "quote": "animal, deer",
+    "tag": "animal"
+   },
+   {
+    "quote": "Old English dēor (“animal”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "deer"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From Middle English der, deer (“animal, deer”), from Old English dēor (“animal”), from Proto-West Germanic *deuʀ, from Proto-Germanic *deuzą, from Proto-Indo-European *dʰewsóm (“living thing”), from *dʰéws (“breath”), full-grade derivative of *dʰwes-.\nCognate with Scots deer (“deer”), North Frisian dier (“animal, beast”), West Frisian dier (“animal, beast”), Dutch dier (“animal, beast”), German Low German Deer, Deert (“animal”), German Tier (“animal, beast”), Swedish djur (“animal, beast”), Danish, Norwegian Bokmål, and Norwegian Nynorsk dyr (“animal, beast”), Icelandic dýr (“animal, beast”).\nRelated also to Albanian dash (“ram”) (possibly), Lithuanian daũsos (“upper air; heaven”), Lithuanian dùsti (“to sigh”), Russian душа́ (dušá, “breath, spirit”), Lithuanian dvė̃sti (“to breathe, exhale”), Sanskrit ध्वंसति (dhvaṃsati, “he falls to dust”).\nFor the semantic development compare Latin animālis (“animal”), from anima (“breath, spirit”).",
+  "rev": 95641895,
+  "rev_date": "2026-11-15",
+  "senses": "Noun: deer (countable and uncountable, plural deer or (dated or nonstandard; occasionally used in the sense of more than one species) deers)\n (countable) A ruminant mammal with hooves and often antlers, of the family Cervidae, or one of several similar animals from related families of the order Artiodactyla, such as the musk deer or mouse deer.\nHypernyms: ungulate < mammal < vertebrate < animal < organism < creature\nHyponyms: (taxonomically) cervine, cervid, true deer; barasingha, caribou, elk, moose, muntjac, musk deer, mouse deer; (by age) buck (male), hart (male), doe (female), hind (female), fawn (young), stag (adult male)\nCoordinate terms: (some other ungulates) antelope, goat-antelope, capri",
+  "url": "https://en.wiktionary.org/w/index.php?title=deer&oldid=95641895",
+  "word": "deer"
+ }
+}

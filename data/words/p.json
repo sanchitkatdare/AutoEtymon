@@ -1,0 +1,723 @@
+{
+ "parlor": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The apartment in a monastery or nunnery where the residents are permitted to meet and converse with each other or with visitors from the outside.",
+   "text": "In an archaic sense, a parlor was the room in a monastery or nunnery where residents could converse with each other or with outside visitors."
+  },
+  "gloss": "A living room, or a room for entertaining guests",
+  "myth": null,
+  "rev": 95730490,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=parlor&oldid=95730490",
+  "stages": [
+   {
+    "form": "parler",
+    "lang": "Old French",
+    "meaning": "to speak",
+    "quote": "from the verb parler (“to speak”)",
+    "relation": "origin"
+   },
+   {
+    "form": "parleor",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French parleor, parloir, parleoir, from the verb parler",
+    "relation": "derived"
+   },
+   {
+    "form": "parlour",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English parlour, from Old French parleor",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "A parlor is, at root, a place for talk: the word goes back to the Old French verb parler, to speak. It passed through Old French forms such as parleor into Middle English parlour. Along the way it pushed out the native Old English word sprǣchūs.",
+  "tags": [
+   {
+    "quote": "from Old French parleor, parloir, parleoir",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of parloir.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "parlor"
+ },
+ "passenger": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A young hunting bird that can fly and is taken while it is still in its first year.",
+   "text": "In falconry, a passenger is a young hunting bird that can fly and is taken while still in its first year."
+  },
+  "gloss": "One who travels in a vehicle without operating it or being a crew member",
+  "myth": null,
+  "rev": 95587345,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=passenger&oldid=95587345",
+  "stages": [
+   {
+    "form": "passagier",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "From Old French passagier with intrusive n",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Passenger comes from Old French passagier, but English slipped in an extra n that has no place in the French form. The source calls it an intrusive n and points to messenger for comparison. In an obsolete sense, a passenger was simply a passer-by or wayfarer.",
+  "tags": [
+   {
+    "quote": "From Old French passagier",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "passenger"
+ },
+ "peep": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A brood of chicks (young chickens).",
+   "text": "A peep can also be a whole brood of chicks."
+  },
+  "gloss": "A short, soft, high-pitched sound, as made by a baby bird",
+  "myth": null,
+  "rev": 95870190,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=peep&oldid=95870190",
+  "stages": [
+   {
+    "form": "pepen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English pepen.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Peep comes from Middle English pepen. Dutch and German have similar verbs, such as piepen and pfeifen. All of them are probably onomatopoeic, made to echo the sound they name.",
+  "tags": [
+   {
+    "quote": "all probably onomatopoeic",
+    "tag": "imitative"
+   },
+   {
+    "quote": "From Middle English pepen.",
+    "tag": "inherited"
+   }
+  ],
+  "word": "peep"
+ },
+ "pencil": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "14th century, as a paintbrush",
+   "quote": "A paintbrush. [from 14th c.]"
+  },
+  "fun_fact": {
+   "quote": "A family of geometric objects with a common property, such as the set of lines that pass through a given point in a projective plane.",
+   "text": "In geometry, a pencil is a family of objects sharing a property, such as the lines that pass through one point."
+  },
+  "gloss": "A writing utensil with a graphite shaft, usually clad in wood",
+  "myth": {
+   "claim": "Pencil is related to pen.",
+   "quote": "Not related to pen.",
+   "truth": "The two words are not related. Pencil goes back to Latin pēnicillum, from a word for brush."
+  },
+  "rev": 94584658,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "a paintbrush",
+   "to": "a writing utensil with a graphite shaft"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pencil&oldid=94584658",
+  "stages": [
+   {
+    "form": "pēnis",
+    "lang": "Latin",
+    "meaning": "tail; penis",
+    "quote": "itself a diminutive of pēnis (“tail; penis”)",
+    "relation": "origin"
+   },
+   {
+    "form": "pēniculus",
+    "lang": "Latin",
+    "meaning": "brush",
+    "quote": "diminutive of pēniculus (“brush”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "pēnicillum",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin pēnicillum, diminutive of pēniculus",
+    "relation": "affixed"
+   },
+   {
+    "form": "pincil",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "From Anglo-Norman and Old French pincil",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "A pencil was a paintbrush before it was a writing tool: the brush sense dates from the 14th century, the writing sense from the 16th. The word came through Anglo-Norman and Old French from Latin pēnicillum, a diminutive of a word for brush. That brush word was itself a diminutive of pēnis, meaning tail or penis.",
+  "tags": [
+   {
+    "quote": "itself a diminutive of pēnis (“tail; penis”)",
+    "tag": "body"
+   },
+   {
+    "quote": "From Anglo-Norman and Old French pincil",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "A paintbrush. [from 14th c.]",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "pencil"
+ },
+ "pickle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A cucumber preserved in a solution, usually a brine or a vinegar syrup.",
+  "myth": null,
+  "rev": 93714436,
+  "run": "bootstrap-06",
+  "shift": {
+   "from": "spicy sauce served with meat or fish",
+   "to": "A cucumber preserved in a solution, usually a brine or a vinegar syrup."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pickle&oldid=93714436",
+  "stages": [
+   {
+    "form": "pekel",
+    "lang": "Middle Dutch",
+    "meaning": "brine",
+    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
+    "relation": "origin"
+   },
+   {
+    "form": "pekel",
+    "lang": "Middle Low German",
+    "meaning": "brine",
+    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
+    "relation": "origin"
+   },
+   {
+    "form": "pikel",
+    "lang": "Middle English",
+    "meaning": "spicy sauce served with meat or fish",
+    "quote": "From Middle English pikel",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This word developed from Middle English pikel, which meant a spicy sauce for meat or fish. Middle English borrowed it from Middle Dutch or Middle Low German pekel, meaning brine.",
+  "tags": [
+   {
+    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "spicy sauce served with meat or fish",
+    "tag": "food"
+   }
+  ],
+  "word": "pickle"
+ },
+ "pier": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A raised platform built from the shore out over water, supported on piles; a jetty.",
+  "myth": null,
+  "rev": 95699391,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pier&oldid=95699391",
+  "stages": [
+   {
+    "form": "pere",
+    "lang": "Middle English",
+    "meaning": "bridge pillar, breakwater",
+    "quote": "Inherited from Middle English pere",
+    "relation": "origin"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word is inherited from Middle English pere, which meant a bridge pillar or breakwater. Middle English borrowed the term from either Anglo-Norman pere or Old French *piere.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English pere",
+    "tag": "inherited"
+   },
+   {
+    "quote": "borrowed from either Anglo-Norman pere",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "pier"
+ },
+ "pill": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To blackball (a potential club member).",
+   "text": "In dated UK slang, to pill a potential club member was to blackball them."
+  },
+  "gloss": "A small, usually round or cylindrical object, usually medicinal, made for easy swallowing",
+  "myth": null,
+  "rev": 95838879,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pill&oldid=95838879",
+  "stages": [
+   {
+    "form": "pila",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "probably from Latin pila, pilula",
+    "relation": "origin"
+   },
+   {
+    "form": "pille",
+    "lang": "Middle Low German",
+    "meaning": "not stated",
+    "quote": "a borrowing from Middle Low German pille or Middle Dutch pille",
+    "relation": "uncertain"
+   },
+   {
+    "form": "pille",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English pille (also pillem)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Middle English borrowed pille from either Middle Low German or Middle Dutch, which shared the same form. Behind them probably lies Latin pila or pilula. The later slang verb, to persuade or convince, was generalized from red pill.",
+  "tags": [
+   {
+    "quote": "a borrowing from Middle Low German pille or Middle Dutch pille",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "pill"
+ },
+ "pint": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of pinto and Pinto.",
+   "text": "The word pint is etymologically related to pinto and Pinto."
+  },
+  "gloss": "A unit of volume equal to one eighth of a gallon.",
+  "myth": null,
+  "rev": 95739209,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pint&oldid=95739209",
+  "stages": [
+   {
+    "form": "pingō",
+    "lang": "Latin",
+    "meaning": "paint",
+    "quote": "from Latin pingō (“paint”, verb)",
+    "relation": "origin"
+   },
+   {
+    "form": "picta",
+    "lang": "Latin",
+    "meaning": "painted",
+    "quote": "from Latin picta (“painted”)",
+    "relation": "derived"
+   },
+   {
+    "form": "*pincta",
+    "lang": "Vulgar Latin",
+    "meaning": "a mark used to indicate a level of quantity against a larger measure",
+    "quote": "from Vulgar Latin *pincta (“a mark used to indicate a level of quantity against a larger measure”)",
+    "relation": "derived"
+   },
+   {
+    "form": "pinte",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French pinte",
+    "relation": "derived"
+   },
+   {
+    "form": "pinte",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English pinte",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The term pint reached Middle English via Old French pinte. It is assumed to come from Vulgar Latin *pincta, which referred to a mark denoting a quantity level against a larger measure. This Vulgar Latin term traces back to Latin picta and ultimately pingō, meaning to paint.",
+  "tags": [
+   {
+    "quote": "From Middle English pinte, from Old French pinte",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of pinto and Pinto.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "pint"
+ },
+ "political": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Concerning or relating to politics, the art and process of governing.",
+  "myth": null,
+  "rev": 95856164,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=political&oldid=95856164",
+  "stages": [
+   {
+    "form": "polīticus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "From Latin polīticus",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Political was formed by taking Latin polīticus and adding the English suffix -al. It can also be analyzed as politic combined with -al.",
+  "tags": [
+   {
+    "quote": "From Latin polīticus + English -al.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "political"
+ },
+ "pose": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A common cold, head cold or catarrh (archaic)",
+  "myth": null,
+  "rev": 94567397,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "sneeze, snort",
+   "to": "common cold, head cold; catarrh"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=pose&oldid=94567397",
+  "stages": [
+   {
+    "form": "*bew-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to blow, swell",
+    "quote": "from Proto-Indo-European *bew- (“to blow, swell”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*pus-",
+    "lang": "Proto-Germanic",
+    "meaning": "to blow, breathe hard",
+    "quote": "from *pus- (“to blow, breathe hard”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*pusōną",
+    "lang": "Proto-Germanic",
+    "meaning": "to snort, blow",
+    "quote": "from Proto-Germanic *pusōną, *pusjaną (“to snort, blow”)",
+    "relation": "derived"
+   },
+   {
+    "form": "*pusą",
+    "lang": "Proto-Germanic",
+    "meaning": "sneeze, snort",
+    "quote": "from Proto-Germanic *pusą (“sneeze, snort”)",
+    "relation": "derived"
+   },
+   {
+    "form": "*pos",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *pos,",
+    "relation": "inherited"
+   },
+   {
+    "form": "pos",
+    "lang": "Old English",
+    "meaning": "sneeze, snort",
+    "quote": "from Old English pos, ġepos (“sneeze, snort”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "ġeposu",
+    "lang": "Old English",
+    "meaning": "cold in the head; catarrh",
+    "quote": "from Old English ġeposu pl (“cold in the head; catarrh”",
+    "relation": "derived"
+   },
+   {
+    "form": "pose",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English pose,",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "This archaic pose is something you catch: a head cold. Old English ġeposu, a plural, meant literally \"the sneezes\" or \"the snorts\". Behind it lie Proto-Germanic words for snorting and blowing, and a Proto-Indo-European root meaning \"to blow, swell\".",
+  "tags": [
+   {
+    "quote": "from Proto-West Germanic *pos, from Proto-Germanic *pusą",
+    "tag": "inherited"
+   },
+   {
+    "quote": "cold in the head; catarrh",
+    "tag": "medicine"
+   },
+   {
+    "quote": "literally “(the) sneezes; (the) snorts”",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "pose"
+ },
+ "principal": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Of or relating to a prince; princely.",
+   "text": "In an obsolete Latinate sense, principal could mean princely."
+  },
+  "gloss": "Primary; most important",
+  "myth": null,
+  "rev": 93716462,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=principal&oldid=93716462",
+  "stages": [
+   {
+    "form": "prīncipālis",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin prīncipālis",
+    "relation": "origin"
+   },
+   {
+    "form": "principal",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French principal",
+    "relation": "uncertain"
+   },
+   {
+    "form": "principal",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English principal",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Principal has kept a steady shape on its way into English. Behind it stands Latin prīncipālis, then Old French principal, and Middle English had the word in that very same spelling.",
+  "tags": [
+   {
+    "quote": "From Middle English principal, from Old French principal",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "principal"
+ },
+ "probation": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(archaic) The act of testing; proof.",
+   "text": "Probation could once simply mean proof, a sense now archaic."
+  },
+  "gloss": "A period of holding a position conditionally, subject to removal",
+  "myth": null,
+  "rev": 93716467,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "the act of testing; proof",
+   "to": "a period of holding a position only conditionally"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=probation&oldid=93716467",
+  "stages": [
+   {
+    "form": "probare",
+    "lang": "Latin",
+    "meaning": "to test, examine",
+    "quote": "from probare, past participle probatus (“to test, examine”)",
+    "relation": "origin"
+   },
+   {
+    "form": "probatio",
+    "lang": "Latin",
+    "meaning": "a trying, inspection, examination",
+    "quote": "from Latin probatio (“a trying, inspection, examination”)",
+    "relation": "derived"
+   },
+   {
+    "form": "probacion",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French probacion",
+    "relation": "uncertain"
+   },
+   {
+    "form": "probation",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "from Middle French probation",
+    "relation": "inherited"
+   },
+   {
+    "form": "probacioun",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English probacioun",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Probation is a test at heart. Latin probare meant to test or examine, and from it came probatio, a trying or inspection. The word passed through Old and Middle French into Middle English as probacioun.",
+  "tags": [
+   {
+    "quote": "from Middle French probation",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "The act of testing; proof.",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "probation"
+ },
+ "protective": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Serving or intended to protect.",
+  "myth": null,
+  "rev": 93716738,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=protective&oldid=93716738",
+  "stages": [
+   {
+    "form": "prōtēctīvus",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "Borrowed from Medieval Latin prōtēctīvus.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Protective was borrowed from Medieval Latin prōtēctīvus. By surface analysis, it is formed from protect combined with the suffix -ive.",
+  "tags": [
+   {
+    "quote": "Borrowed from Medieval Latin prōtēctīvus.",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "By surface analysis, protect +‎ -ive.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "protective"
+ },
+ "purple": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Not predominantly red or blue, but having a mixture of Democrat and Republican support.",
+   "text": "In US politics, purple describes a mixture of Democrat and Republican support."
+  },
+  "gloss": "A colour between red and blue",
+  "myth": null,
+  "rev": 95823527,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "Purple-fish; purple dye, shellfish",
+   "to": "A colour between red and blue"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=purple&oldid=95823527",
+  "stages": [
+   {
+    "form": "πορφύρα",
+    "lang": "Ancient Greek",
+    "meaning": "purple-fish",
+    "quote": "from Ancient Greek πορφύρα (porphúra, “purple-fish”), perhaps of Semitic origin",
+    "relation": "origin"
+   },
+   {
+    "form": "purpura",
+    "lang": "Latin",
+    "meaning": "purple dye, shellfish",
+    "quote": "from Latin purpura (“purple dye, shellfish”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "purpure",
+    "lang": "Old English",
+    "meaning": "purple colour",
+    "quote": "taken from Old English purpure (“purple colour”, noun)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "purpul",
+    "lang": "Old English",
+    "meaning": "purple",
+    "quote": "from Old English purpul (“purple”, adjective)",
+    "relation": "derived"
+   },
+   {
+    "form": "purple",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English purple, purpel",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Purple began with a sea creature: Greek porphúra was the \"purple-fish\", a word perhaps of Semitic origin. Latin purpura meant both the dye and the shellfish, and Old English took it up as a colour word. Purple displaced the native words weolocrēad and brūnbasu, and it came to mean imperial power because emperors and kings wore the colour.",
+  "tags": [
+   {
+    "quote": "πορφύρα (porphúra, “purple-fish”)",
+    "tag": "animal"
+   },
+   {
+    "quote": "from Latin purpura (“purple dye, shellfish”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of purpura and purpure.",
+    "tag": "doublet"
+   },
+   {
+    "quote": "from Latin purpura (“purple dye, shellfish”), from Ancient Greek πορφύρα (porphúra, “purple-fish”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "purple"
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "date": "2026-11-28",
+ "deferred": [
+  "bunny",
+  "deer",
+  "distract",
+  "sausage"
+ ],
+ "id": "bootstrap-06",
+ "kind": "bootstrap",
+ "model": "gemini-3.6-flash + gemini-3.5-flash-lite",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 28,
+  "agent_calls": 12,
+  "agent_seconds": 106.5,
+  "cost_usd": 0,
+  "first_pass": 24,
+  "held": 0,
+  "tokens_in": 33074,
+  "tokens_out": 17800,
+  "violations": {
+   "form": 1,
+   "quote": 1,
+   "schema": 3,
+   "status": 1,
+   "unsupported": 2
+  },
+  "words": 32
+ },
+ "total_words": 196,
+ "traces": {
+  "adios": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "assumption": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bark": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "brian": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bunny": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "English stage claims bun is borrowed from Scottish Gaelic bun, but source says 'Probably from Scottish Gaelic bun', which is a guess, and the relation is not stated as borrowed."
+      }
+     ],
+     "stage": "skeptic"
+    }
+   ],
+   "result": "deferred"
+  },
+  "cardiac": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ciao": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "deer": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 192 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "deferred"
+  },
+  "delay": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "distract": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'from trahō (“to pull”)'"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "deferred"
+  },
+  "downright": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "dunno": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "form",
+       "detail": "stages[1]: form \"don't know\" does not occur in its quote"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hatchet": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "income": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "integrity": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "irresistible": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "journal": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "junk": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "kindergarten": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mercy": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pickle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pier": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 130 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pint": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "political": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "protective": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "raid": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "tag person is not justified by the source text mentioning Walter Scott as the reviver of the word"
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rave": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "status",
+       "detail": "unknown cannot claim inherited or borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sausage": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 164 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "deferred"
+  },
+  "steak": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "strain": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "tendency": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "vital": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 9.8,
+   "tokens_in": 2969,
+   "tokens_out": 2687
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.8,
+   "tokens_in": 3267,
+   "tokens_out": 85
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 10.5,
+   "tokens_in": 2091,
+   "tokens_out": 866
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 3.6,
+   "tokens_in": 1454,
+   "tokens_out": 95
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 22.1,
+   "tokens_in": 2379,
+   "tokens_out": 4724
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.1,
+   "tokens_in": 4203,
+   "tokens_out": 135
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 21.9,
+   "tokens_in": 2616,
+   "tokens_out": 3975
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.0,
+   "tokens_in": 5282,
+   "tokens_out": 123
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 12.1,
+   "tokens_in": 1515,
+   "tokens_out": 1332
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.6,
+   "tokens_in": 979,
+   "tokens_out": 20
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "model": "gemini-3.6-flash",
+   "seconds": 21.0,
+   "tokens_in": 3058,
+   "tokens_out": 3637
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 1.0,
+   "tokens_in": 3261,
+   "tokens_out": 121
+  }
+ ]
+}

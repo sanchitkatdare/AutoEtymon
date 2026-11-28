@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A liquid (often thickened) condiment or accompaniment to food.",
+  "myth": null,
+  "shift": {
+   "from": "salted",
+   "to": "A liquid (often thickened) condiment or accompaniment to food."
+  },
+  "stages": [
+   {
+    "form": "salsus",
+    "lang": "Latin",
+    "meaning": "salted",
+    "quote": "from Latin salsus (“salted”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*salsa",
+    "lang": "Vulgar Latin",
+    "meaning": "not stated",
+    "quote": "from Vulgar Latin *salsa, noun use of the feminine of Latin salsus (“salted”)",
+    "relation": "derived"
+   },
+   {
+    "form": "sause",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French sause",
+    "relation": "borrowed"
+   },
+   {
+    "form": "sauce",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English sauce",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Sauce traces back to Latin by way of Old French and Vulgar Latin. The Latin origin is salsus, which meant salted and was the past participle of the verb meaning to salt.",
+  "tags": [
+   {
+    "quote": "A liquid (often thickened) condiment or accompaniment to food.",
+    "tag": "food"
+   },
+   {
+    "quote": "Doublet of salsa.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "sauce"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "From Middle English sauce, from Old French sause, from Vulgar Latin *salsa, noun use of the feminine of Latin salsus (“salted”), past participle of saliō (“to salt”), from sal. Doublet of salsa.\nFor the meaning development compare Ancient Greek ἥδυσμα (hḗdusma) ultimately from Proto-Indo-European *swéh₂dus (whence also English sweet).",
+  "rev": 95670682,
+  "rev_date": "2026-11-17",
+  "senses": "Noun: sauce (countable and uncountable, plural sauces)\nA liquid (often thickened) condiment or accompaniment to food.\napple sauce; mint sauce\n(UK, Australia, New Zealand, India) Tomato sauce (similar to US tomato ketchup), as in:\n[meat] pie and [tomato] sauce\n(slang, usually “the”) Alcohol, booze.\nSynonyms: see Thesaurus:alcoholic beverage\n(slang, usually “the”) Vitality; capability or talent.\nSynonym: juice\n(bodybuilding) Anabolic steroids.\n(art) A soft crayon for use in stump drawing or in shading with the stump.\n(dated) Cheek; impertinence; backtalk; sass.\n(US, obsolete slang, 1800s) Vegetables.\n(obsolete, UK, US, dialect) Any garden vegetables eaten with meat.\nVerb: sauce (third-person singular simple present sauces, present participle saucing, simple past and past participle sauced)\nTo add sauce to; to season.\nTo cause to relish anything, as if with a sauce; to tickle or gratify, as the palate; to please; to stimulate.\nTo make poignant; to give zest, flavour or interest to; to set off; to vary and render attractive.\n(colloquial) To treat with bitter, pert, or tart language; to be impudent or saucy to.\n(slang) To send or hand over.",
+  "url": "https://en.wiktionary.org/w/index.php?title=sauce&oldid=95670682",
+  "word": "sauce"
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "data": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of date.",
+   "text": "Data and date are doublets."
+  },
+  "gloss": "Plural of datum; recorded information used for reasoning, discussion or calculation",
+  "myth": null,
+  "rev": 95709149,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=data&oldid=95709149",
+  "stages": [
+   {
+    "form": "dō",
+    "lang": "Latin",
+    "meaning": "to give",
+    "quote": "neuter past participle of dō (“to give”)",
+    "relation": "origin"
+   },
+   {
+    "form": "datum",
+    "lang": "Latin",
+    "meaning": "that is given",
+    "quote": "nominative plural of datum (“that is given”)",
+    "relation": "derived"
+   },
+   {
+    "form": "data",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Borrowed from Latin data",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Data was borrowed from Latin, where it was the plural of datum, \"that is given\". Datum was itself the neuter past participle of dō, \"to give\".",
+  "tags": [
+   {
+    "quote": "Borrowed from Latin data",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of date.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "data"
+ },
+ "decorate": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To extend a method, etc. by attaching some further code item.",
+   "text": "In programming, to decorate a method is to extend it by attaching some further code item."
+  },
+  "gloss": "To furnish with decorations",
+  "myth": null,
+  "rev": 92748944,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=decorate&oldid=92748944",
+  "stages": [
+   {
+    "form": "decet",
+    "lang": "Latin",
+    "meaning": "adorn, befit",
+    "quote": "from decet (“adorn, befit”)",
+    "relation": "origin"
+   },
+   {
+    "form": "decus",
+    "lang": "Latin",
+    "meaning": "ornament, grace, dignity, honor",
+    "quote": "from decus (“ornament, grace, dignity, honor”",
+    "relation": "derived"
+   },
+   {
+    "form": "decorō",
+    "lang": "Latin",
+    "meaning": "to adorn, distinguish, honor",
+    "quote": "decorō (“to adorn, distinguish, honor”)",
+    "relation": "derived"
+   },
+   {
+    "form": "decorātus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin decorātus, perfect passive participle of decorō",
+    "relation": "derived"
+   },
+   {
+    "form": "decorat",
+    "lang": "Middle English",
+    "meaning": "adorned",
+    "quote": "From Middle English decorat (“adorned”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Decorate has long carried both beauty and honor. Latin decus meant 'ornament, grace, dignity, honor', and from it came decorō, 'to adorn, distinguish, honor'. Its participle decorātus became Middle English decorat, 'adorned', the source of the modern verb.",
+  "tags": [
+   {
+    "quote": "From Middle English decorat (“adorned”), from Latin decorātus",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "decorate"
+ },
+ "deer": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A ruminant mammal with hooves and often antlers, of the family Cervidae, or similar animals.",
+  "myth": null,
+  "rev": 95641895,
+  "run": "bootstrap-07",
+  "shift": {
+   "from": "animal",
+   "to": "deer (specific ruminant mammal)"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=deer&oldid=95641895",
+  "stages": [
+   {
+    "form": "*dʰéws",
+    "lang": "Proto-Indo-European",
+    "meaning": "breath",
+    "quote": "*dʰéws (“breath”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*dʰewsóm",
+    "lang": "Proto-Indo-European",
+    "meaning": "living thing",
+    "quote": "*dʰewsóm (“living thing”)",
+    "relation": "derived"
+   },
+   {
+    "form": "*deuzą",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-Germanic *deuzą",
+    "relation": "inherited"
+   },
+   {
+    "form": "*deuʀ",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-West Germanic *deuʀ",
+    "relation": "inherited"
+   },
+   {
+    "form": "dēor",
+    "lang": "Old English",
+    "meaning": "animal",
+    "quote": "Old English dēor (“animal”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "der",
+    "lang": "Middle English",
+    "meaning": "animal, deer",
+    "quote": "Middle English der, deer (“animal, deer”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word deer traces all the way back to Proto-Indo-European *dʰewsóm, a living thing derived from a root meaning breath. This evolved into Proto-Germanic *deuzą and Proto-West Germanic *deuʀ. In Old English, as dēor, and in Middle English der, the word simply meant animal before shifting to refer specifically to the antlered creature we know today.",
+  "tags": [
+   {
+    "quote": "A ruminant mammal with hooves and often antlers",
+    "tag": "animal"
+   },
+   {
+    "quote": "From Middle English der",
+    "tag": "inherited"
+   },
+   {
+    "quote": "Old English dēor (“animal”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "deer"
+ },
+ "delay": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
+  "myth": null,
+  "rev": 95709177,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=delay&oldid=95709177",
+  "stages": [
+   {
+    "form": "deslaier",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French deslaier",
+    "relation": "origin"
+   },
+   {
+    "form": "delaier",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "borrowed from Anglo-Norman delaier",
+    "relation": "derived"
+   },
+   {
+    "form": "delaien",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English delaien",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word delay came into Middle English as delaien, a borrowing from Anglo-Norman delaier and Old French deslaier. The Old French verb was formed with the prefix des- and laier, meaning to leave. This latter element represents a conflation of two Old Frankish verbs: *lattjan, meaning to delay or hinder, and *laibijan, meaning to leave.",
+  "tags": [
+   {
+    "quote": "borrowed from Anglo-Norman delaier",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of dally.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "delay"
+ },
+ "design": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To assign, appoint (something to someone); to designate. [16th–19th c.]",
+   "text": "From the 16th to the 19th century, to design something to someone could mean to assign or appoint it to them."
+  },
+  "gloss": "To plan and carry out (a picture, work of art, construction etc.)",
+  "myth": null,
+  "rev": 95533677,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=design&oldid=95533677",
+  "stages": [
+   {
+    "form": "signum",
+    "lang": "Latin",
+    "meaning": "mark",
+    "quote": "from signum (“mark”)",
+    "relation": "origin"
+   },
+   {
+    "form": "signō",
+    "lang": "Latin",
+    "meaning": "to mark",
+    "quote": "signō (“to mark”)",
+    "relation": "derived"
+   },
+   {
+    "form": "designō",
+    "lang": "Latin",
+    "meaning": "to mark out, point out, describe, design, contrive",
+    "quote": "from Latin designō (“to mark out, point out, describe, design, contrive”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "designer",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French designer",
+    "relation": "inherited"
+   },
+   {
+    "form": "designen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English designen",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Every design begins with a mark. Latin signum, a mark, gave a verb meaning to mark, and a prefix turned that into designō, to mark out or contrive. Old French and Middle English carried it into modern English, where designate is its doublet.",
+  "tags": [
+   {
+    "quote": "from de- (or dis-) + signō (“to mark”)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "from Old French designer",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of designate.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "design"
+ },
+ "desperation": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Reckless fury.",
+   "text": "Besides hopelessness, desperation can also mean reckless fury."
+  },
+  "gloss": "A state of despair or utter hopelessness",
+  "myth": null,
+  "rev": 95708350,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=desperation&oldid=95708350",
+  "stages": [
+   {
+    "form": "dēspērātiō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "its etymon Latin dēspērātiō, dēspērātiōnis",
+    "relation": "origin"
+   },
+   {
+    "form": "desperation",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "from Middle French desperation",
+    "relation": "borrowed"
+   },
+   {
+    "form": "desperacion",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English desperacion, desperacioun",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Latin dēspērātiō passed into Middle French as desperation, and English drew on both. Middle English writers spelled it many ways, from desperacioun to dispiracioune. Seen from today's English, it looks like desperate plus -ion.",
+  "tags": [
+   {
+    "quote": "from Middle French desperation and its etymon Latin dēspērātiō",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "desperation"
+ },
+ "detector": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A device capable of registering a specific substance or physical phenomenon.",
+  "myth": null,
+  "rev": 95643529,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=detector&oldid=95643529",
+  "stages": [
+   {
+    "form": "dētēctor",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin dētēctor",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Detector was borrowed directly from Latin dētēctor. It is equivalent to detect combined with the agent noun forming suffix -or.",
+  "tags": [
+   {
+    "quote": "Borrowed from Latin dētēctor",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "detector"
+ },
+ "dictionary": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "c. 1480",
+   "quote": "[from c. 1480]"
+  },
+  "fun_fact": {
+   "quote": "(intransitive, rare) To compile a dictionary.",
+   "text": "Dictionary can be a verb, meaning to look something up in a dictionary, to add it to one, or, rarely, to compile one."
+  },
+  "gloss": "A reference work listing words, usually alphabetically, and explaining their meanings",
+  "myth": null,
+  "rev": 93780484,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=dictionary&oldid=93780484",
+  "stages": [
+   {
+    "form": "dīcō",
+    "lang": "Latin",
+    "meaning": "to speak",
+    "quote": "perfect past participle of dīcō (“to speak”)",
+    "relation": "origin"
+   },
+   {
+    "form": "dictus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from dictus, perfect past participle of dīcō",
+    "relation": "derived"
+   },
+   {
+    "form": "dictiō",
+    "lang": "Latin",
+    "meaning": "a speaking",
+    "quote": "from dictiō (“a speaking”)",
+    "relation": "derived"
+   },
+   {
+    "form": "dictiōnārius",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin dictiōnārius, from dictiō",
+    "relation": "affixed"
+   },
+   {
+    "form": "dictiōnārium",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "Medieval Latin dictiōnārium, from Latin dictiōnārius",
+    "relation": "derived"
+   },
+   {
+    "form": "dixionare",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English dixionare, a learned borrowing from Medieval Latin dictiōnārium",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This book of written words has its roots in speech. Latin dīcō, to speak, had the participle dictus, which led to dictiō, a speaking, and on to dictiōnārius. Medieval Latin dictiōnārium then entered Middle English as dixionare, a learned borrowing.",
+  "tags": [
+   {
+    "quote": "a learned borrowing from Medieval Latin dictiōnārium",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "By surface analysis, diction +‎ -ary.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "dictionary"
+ },
+ "dilemma": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1523",
+   "quote": "First attested 1523"
+  },
+  "fun_fact": null,
+  "gloss": "A circumstance in which a choice must be made between two or more alternatives that seem equally undesirable.",
+  "myth": null,
+  "rev": 95032110,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=dilemma&oldid=95032110",
+  "stages": [
+   {
+    "form": "δίλημμα",
+    "lang": "Ancient Greek",
+    "meaning": "ambiguous proposition",
+    "quote": "from Ancient Greek δίλημμα (dílēmma, “ambiguous proposition”)",
+    "relation": "origin"
+   },
+   {
+    "form": "dilemma",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin dilemma",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This word entered the language in Late Latin as dilemma, which was borrowed from Ancient Greek δίλημμα, meaning an ambiguous proposition. The Greek word was formed by combining the prefix δι-, meaning having two of, with λῆμμα, which meant a premise or proposition.",
+  "tags": [
+   {
+    "quote": "from Late Latin dilemma, from Ancient Greek δίλημμα",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from δι- (di-, “having two of”) + λῆμμα (lêmma, “premise, proposition”)",
+    "tag": "compound"
+   }
+  ],
+  "word": "dilemma"
+ },
+ "discharge": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To send away (a creditor) satisfied by payment",
+   "text": "To discharge a creditor could mean sending them away satisfied by payment."
+  },
+  "gloss": "To accomplish or complete, as an obligation",
+  "myth": null,
+  "rev": 95508119,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "to unload",
+   "to": "to accomplish or complete, as an obligation"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=discharge&oldid=95508119",
+  "stages": [
+   {
+    "form": "discarricāre",
+    "lang": "Late Latin",
+    "meaning": "unload",
+    "quote": "from Late Latin discarricāre (“unload”)",
+    "relation": "origin"
+   },
+   {
+    "form": "deschargier",
+    "lang": "Old French",
+    "meaning": "to unload",
+    "quote": "from Old French deschargier (“to unload”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "dischargen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English dischargen",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Discharging began as unloading. Late Latin discarricāre had that meaning, and so did its Old French descendant deschargier, which led to Middle English dischargen. On the surface, the modern word splits neatly into dis- and charge.",
+  "tags": [
+   {
+    "quote": "from Old French deschargier (“to unload”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from Late Latin discarricāre (“unload”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "discharge"
+ },
+ "discreet": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of discrete.",
+   "text": "The adjective discreet is a doublet of the word discrete."
+  },
+  "gloss": "Respectful of privacy or secrecy; exercising caution in order to avoid causing embarrassment; quiet; diplomatic.",
+  "myth": null,
+  "rev": 91475918,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=discreet&oldid=91475918",
+  "stages": [
+   {
+    "form": "discernere",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "discernere",
+    "relation": "origin"
+   },
+   {
+    "form": "discrētus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin discrētus, from past participle of discernere",
+    "relation": "derived"
+   },
+   {
+    "form": "discret",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French discret",
+    "relation": "borrowed"
+   },
+   {
+    "form": "discrete",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English discrete",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Discreet arrived in Middle English as discrete via Old French discret. The French form developed from Latin discrētus, which was the past participle of discernere.",
+  "tags": [
+   {
+    "quote": "From Middle English discrete, from Old French discret",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of discrete.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "discreet"
+ },
+ "distract": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To divert the attention of.",
+  "myth": null,
+  "rev": 95586276,
+  "run": "bootstrap-07",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=distract&oldid=95586276",
+  "stages": [
+   {
+    "form": "trahō",
+    "lang": "Latin",
+    "meaning": "to pull",
+    "quote": "trahō (“to pull”)",
+    "relation": "origin"
+   },
+   {
+    "form": "distrahō",
+    "lang": "Latin",
+    "meaning": "to pull apart",
+    "quote": "distrahō (“to pull apart”)",
+    "relation": "compound"
+   },
+   {
+    "form": "distractus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin distractus",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "The word distract comes directly from Latin distractus, which is the past participle of distrahō. This verb meant to pull apart. It is built from the prefix dis- together with trahō, meaning to pull.",
+  "tags": [
+   {
+    "quote": "Borrowed from Latin distractus",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "distract"
+ },
+ "distraction": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "It's true that the Copernican Systeme introduceth distraction in the universe of Aristotle.",
+   "text": "A 1662 text on Galileo's dialogue says the Copernican system introduces \"distraction\" into Aristotle's universe, in the sense of disorder."
+  },
+  "gloss": "Something that distracts",
+  "myth": null,
+  "rev": 95586274,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=distraction&oldid=95586274",
+  "stages": [
+   {
+    "form": "distractio",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin distractio",
+    "relation": "origin"
+   },
+   {
+    "form": "distraction",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "Borrowed from Middle French distraction",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "English borrowed distraction from Middle French, which had it from Latin distractio. It also lines up neatly with English parts, being equivalent to distract plus -ion.",
+  "tags": [
+   {
+    "quote": "Borrowed from Middle French distraction",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "distraction"
+ },
+ "downright": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Completely, wholly.",
+  "myth": null,
+  "rev": 92132872,
+  "run": "bootstrap-06",
+  "shift": {
+   "from": "Straight down; perpendicularly.",
+   "to": "Completely, wholly."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=downright&oldid=92132872",
+  "stages": [
+   {
+    "form": "dounright",
+    "lang": "Middle English",
+    "meaning": "right down, straight down; face down; vertically; used for emphasis: outright, downright",
+    "quote": "derived from Middle English dounright, dounriȝt",
+    "relation": "origin"
+   }
+  ],
+  "status": "disputed",
+  "story": "The adverb comes from Middle English dounright. It was derived either as an aphetic form of adounright or directly by combining the adverb doun with right. Its ultimate roots lead to Proto-West Germanic *dūnā, *dūnu (and possibly Proto-Indo-European *dʰewh₂-) along with Proto-Indo-European *h₃reǵ-.",
+  "tags": [
+   {
+    "quote": "down (adverb) +‎ right (adjective)",
+    "tag": "compound"
+   }
+  ],
+  "word": "downright"
+ },
+ "dumpster": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To humiliatingly destroy, utterly demolish (an opponent).",
+   "text": "As a slang verb, to dumpster an opponent is to demolish them utterly."
+  },
+  "gloss": "A large trash receptacle designed to be hoisted and emptied by a garbage truck",
+  "myth": null,
+  "rev": 93594180,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=dumpster&oldid=93594180",
+  "stages": [
+   {
+    "form": "dump +‎ Dempster",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "blend of dump +‎ Dempster",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Dumpster began as a brand name, a blend of dump and Dempster, and became a generic word. The three trademarks involved have since expired or been cancelled. On the surface, it can also be read as dump plus the ending -ster.",
+  "tags": [
+   {
+    "quote": "from blend of dump +‎ Dempster",
+    "tag": "blend"
+   },
+   {
+    "quote": "Genericized brand name",
+    "tag": "trade"
+   }
+  ],
+  "word": "dumpster"
+ },
+ "dunno": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An utterance of the word dunno.",
+  "myth": null,
+  "rev": 91808710,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=dunno&oldid=91808710",
+  "stages": [
+   {
+    "form": "do not know",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "reduction of do not know",
+    "relation": "origin"
+   },
+   {
+    "form": "don't know",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "informal pronunciation of don't know",
+    "relation": "clipping"
+   }
+  ],
+  "status": "attested",
+  "story": "This word originated as a written form reflecting an informal pronunciation of don't know. That phrase itself represents a reduction of do not know or does not know.",
+  "tags": [
+   {
+    "quote": "reduction of do not know or does not know.",
+    "tag": "clipping"
+   }
+  ],
+  "word": "dunno"
+ }
+}

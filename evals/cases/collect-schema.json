@@ -1,0 +1,78 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To gather together; amass.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*leǵ-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to gather, collect",
+    "quote": "ultimately from Proto-Indo-European *leǵ- (“to gather, collect”)",
+    "relation": "origin"
+   },
+   {
+    "form": "colligere",
+    "lang": "Latin",
+    "meaning": "to gather together, collect, consider, conclude, infer",
+    "quote": "from colligere, conligere (“to gather together, collect, consider, conclude, infer”)",
+    "relation": "derived"
+   },
+   {
+    "form": "collectus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "feminine of collectus, past participle of colligere",
+    "relation": "derived"
+   },
+   {
+    "form": "collecta",
+    "lang": "Latin",
+    "meaning": "a collection of money, in Late Latin a meeting, assemblage, in Medieval Latin a tax, also an assembly for prayer, a prayer",
+    "quote": "from Latin collecta",
+    "relation": "derived"
+   },
+   {
+    "form": "collectare",
+    "lang": "Medieval Latin",
+    "meaning": "to collect money",
+    "quote": "from Medieval Latin collectare (“to collect money”)",
+    "relation": "derived"
+   },
+   {
+    "form": "collecter",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French collecter",
+    "relation": "inherited"
+   },
+   {
+    "form": "collecten",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English collecten, a borrowing from Old French collecter",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This word traces all the way back to the Proto-Indo-European root *leǵ-, which meant to gather or collect. It passed into Latin as colligere by combining com- and legere, forming the past participle collectus. The term became a noun and verb in Medieval Latin, entered Old French as collecter, and was eventually borrowed into Middle English as collecten.",
+  "tags": [
+   {
+    "quote": "a borrowing from Old French collecter",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "collect"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From Middle English collecten, a borrowing from Old French collecter, from Medieval Latin collectare (“to collect money”), from Latin collecta (“a collection of money, in Late Latin a meeting, assemblage, in Medieval Latin a tax, also an assembly for prayer, a prayer”), feminine of collectus, past participle of colligere, conligere (“to gather together, collect, consider, conclude, infer”), from com- (“together”) + legere (“to gather”), ultimately from Proto-Indo-European *leǵ- (“to gather, collect”).",
+  "rev": 95586072,
+  "rev_date": "2026-11-12",
+  "senses": "Verb: collect (third-person singular simple present collects, present participle collecting, simple past and past participle collected)\n(transitive) To gather together; amass.\n \n(transitive) To get; particularly, get from someone.\n(transitive) To accumulate (a number of similar or related objects), particularly for a hobby or recreation.\n(transitive) To pick up or fetch [someone, in a vehicle]\n(transitive, now rare) To form a conclusion; to deduce, infer. (Compare gather, get.)\n(intransitive, often with on or against) To collect payments.\n(intransitive) To come together in a group or mass.\n(transitive) To infer; to conclude.\n(transitive, of a vehicle or driver) To collide with or crash into (anoth\nAdjective: collect (not comparable)\nTo be paid for by the recipient, as a telephone call or a shipment.\nAdverb: collect (not comparable)\nWith payment due from the recipient.",
+  "url": "https://en.wiktionary.org/w/index.php?title=collect&oldid=95586072",
+  "word": "collect"
+ }
+}

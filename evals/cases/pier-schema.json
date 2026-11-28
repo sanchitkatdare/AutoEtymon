@@ -1,0 +1,54 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A raised platform built from the shore out over water, supported on piles; used to secure, or provide access to shipping; a jetty.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "pere",
+    "lang": "Anglo-Norman",
+    "meaning": "stone",
+    "quote": "borrowed from either Anglo-Norman pere",
+    "relation": "origin"
+   },
+   {
+    "form": "*piere",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "or Old French *piere",
+    "relation": "origin"
+   },
+   {
+    "form": "pere",
+    "lang": "Middle English",
+    "meaning": "bridge pillar, breakwater",
+    "quote": "Inherited from Middle English pere",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word is inherited from Middle English pere, which signified a bridge pillar or breakwater. Middle English borrowed it from either Anglo-Norman pere (from Latin petra) or Old French *piere (from either Late Latin *petricus or pēra).",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English pere",
+    "tag": "inherited"
+   },
+   {
+    "quote": "borrowed from either Anglo-Norman pere",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "pier"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "Inherited from Middle English pere (“bridge pillar, breakwater”), borrowed from either Anglo-Norman pere (“stone”, from Latin petra) or Old French *piere (Old Northern French pire, from either Late Latin *petricus or pēra \"satchel\"); compare Medieval Latin pira.",
+  "rev": 95699391,
+  "rev_date": "2026-11-18",
+  "senses": "Noun: pier (plural piers)\nA raised platform built from the shore out over water, supported on piles; used to secure, or provide access to shipping; a jetty.\nA similar structure, especially at a seaside resort, used to provide entertainment.\nA structure supporting the junction between two spans of a bridge.\n (architecture) A rectangular pillar, or similar structure, that supports an arch, wall or roof, or the hinges of a gate.\nCoordinate term: pile\n(aviation) A long corridor-like building with multiple gates extending from an airport terminal.",
+  "url": "https://en.wiktionary.org/w/index.php?title=pier&oldid=95699391",
+  "word": "pier"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "active": {
+  "judge": "gemini-3.8-flash",
+  "writer": "gemini-3.6-flash"
+ },
+ "auditions": {
+  "judge": {
+   "gemini-3.8-flash": {
+    "caught": 26,
+    "claims": 50,
+    "date": "2026-11-28",
+    "detail": "26 of 26 false claims caught, 0 false alarms",
+    "false_alarms": 0,
+    "passed": true,
+    "prompt": "b984ba90ee40",
+    "score": 1.0,
+    "unsupported": 26
+   }
+  },
+  "writer": {
+   "gemini-3.6-flash": {
+    "date": "2026-11-28",
+    "detail": "4 of 6 entries passed the Guard",
+    "passed": true,
+    "prompt": "61f8c6fa1e7e",
+    "score": 0.667
+   },
+   "gemini-3.8-flash": {
+    "date": "2026-11-28",
+    "detail": "1 of 6 entries passed the Guard",
+    "passed": false,
+    "prompt": "61f8c6fa1e7e",
+    "score": 0.167
+   }
+  }
+ },
+ "checked": "2026-11-28",
+ "events": [
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-2.5-flash-lite is free"
+  },
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-3.1-flash-lite is free"
+  },
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-3.5-flash-lite is free"
+  },
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-3.6-flash is free"
+  },
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-3.8-flash is free"
+  },
+  {
+   "date": "2026-11-28T18:16",
+   "kind": "found",
+   "text": "gemini-4-hydrogen is free"
+  },
+  {
+   "date": "2026-11-28T18:17",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: status 503"
+  },
+  {
+   "date": "2026-11-28T18:20",
+   "kind": "audition",
+   "text": "gemini-3.8-flash as writer: failed, 1 of 6 entries passed the Guard"
+  },
+  {
+   "date": "2026-11-28T18:20",
+   "kind": "audition",
+   "text": "gemini-3.6-flash as writer: passed, 4 of 6 entries passed the Guard"
+  },
+  {
+   "date": "2026-11-28T18:20",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as judge: status 503"
+  },
+  {
+   "date": "2026-11-28T18:24",
+   "kind": "audition",
+   "text": "gemini-3.8-flash as judge: passed, 26 of 26 false claims caught, 0 false alarms"
+  },
+  {
+   "date": "2026-11-28T18:24",
+   "kind": "switch",
+   "text": "writer: none to gemini-3.6-flash"
+  },
+  {
+   "date": "2026-11-28T18:24",
+   "kind": "switch",
+   "text": "judge: none to gemini-3.8-flash"
+  }
+ ],
+ "free": {
+  "gemini-2.5-flash-lite": {
+   "shutdown": null
+  },
+  "gemini-3.1-flash-lite": {
+   "shutdown": "2027-05-07"
+  },
+  "gemini-3.5-flash-lite": {
+   "shutdown": null
+  },
+  "gemini-3.6-flash": {
+   "shutdown": null
+  },
+  "gemini-3.8-flash": {
+   "shutdown": null
+  },
+  "gemini-4-hydrogen": {
+   "shutdown": null
+  }
+ }
+}

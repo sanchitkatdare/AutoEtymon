@@ -1,0 +1,50 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To divert the attention of.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "trahō",
+    "lang": "Latin",
+    "meaning": "to pull",
+    "quote": "from trahō (“to pull”)",
+    "relation": "origin"
+   },
+   {
+    "form": "distrahō",
+    "lang": "Latin",
+    "meaning": "to pull apart",
+    "quote": "from distrahō (“to pull apart”), from dis- + trahō (“to pull”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "distractus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin distractus",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "The English word distract was borrowed from Latin distractus. This is a form of distrahō, which means to pull apart. The Latin verb itself is a compound formed from the prefix dis- and trahō, meaning to pull.",
+  "tags": [
+   {
+    "quote": "Borrowed from Latin distractus",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "distract"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "Borrowed from Latin distractus, from distrahō (“to pull apart”), from dis- + trahō (“to pull”).",
+  "rev": 95586276,
+  "rev_date": "2026-11-12",
+  "senses": "Verb: distract (third-person singular simple present distracts, present participle distracting, simple past and past participle distracted)\n(transitive) To divert the attention of.\nSynonym: sidetrack\n(transitive) To divert (attention).\n(transitive) To make crazy or insane; to drive to distraction.\nAdjective: distract (not comparable) (obsolete)\nDrawn asunder; separated.\nInsane, mad.",
+  "url": "https://en.wiktionary.org/w/index.php?title=distract&oldid=95586276",
+  "word": "distract"
+ }
+}

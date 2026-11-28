@@ -1,0 +1,617 @@
+{
+ "economy": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "possibly 1440",
+   "quote": "found in a work possibly composed in 1440"
+  },
+  "fun_fact": {
+   "quote": "The first recorded sense of the word economy, found in a work possibly composed in 1440, is “the management of economic affairs”, in this case, of a monastery.",
+   "text": "The earliest recorded sense of economy in English appears in a text possibly written in 1440, referring specifically to managing the economic affairs of a monastery."
+  },
+  "gloss": "Effective management of a community or system, or especially its resources.",
+  "myth": null,
+  "rev": 95499941,
+  "run": "bootstrap-04",
+  "shift": {
+   "from": "management of a household, administration",
+   "to": "Effective management of a community or system, or especially its resources."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=economy&oldid=95499941",
+  "stages": [
+   {
+    "form": "οἰκονομία",
+    "lang": "Ancient Greek",
+    "meaning": "management of a household, administration",
+    "quote": "from Ancient Greek οἰκονομία (oikonomía, “management of a household, administration”)",
+    "relation": "origin"
+   },
+   {
+    "form": "oeconomia",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin oeconomia",
+    "relation": "borrowed"
+   },
+   {
+    "form": "yconomie",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "via Old French yconomie",
+    "relation": "borrowed"
+   },
+   {
+    "form": "yconomye",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English yconomye",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The root of economy is the Ancient Greek word oikonomía, which meant the management of a household or administration. It traveled into Latin as oeconomia and then passed through Medieval Latin or Old French to enter Middle English as yconomye.",
+  "tags": [
+   {
+    "quote": "borrowed via Old French yconomie",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "economy"
+ },
+ "elephant": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "which replaced Old English elpend (“elephant”)",
+   "text": "Old English had its own word for the animal, elpend, which was replaced by olifant before elephant replaced that in turn."
+  },
+  "gloss": "A large mammal with a trunk, native to Africa and Asia",
+  "myth": null,
+  "rev": 95861733,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=elephant&oldid=95861733",
+  "stages": [
+   {
+    "form": "ἐλέφᾱς",
+    "lang": "Ancient Greek",
+    "meaning": "not stated",
+    "quote": "from Ancient Greek ἐλέφᾱς (eléphās)",
+    "relation": "origin"
+   },
+   {
+    "form": "elephantus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin elephantus",
+    "relation": "borrowed"
+   },
+   {
+    "form": "elefant",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French elefant, elefan, olifant",
+    "relation": "inherited"
+   },
+   {
+    "form": "elefant",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English elefant, elefaunt",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "The elephant's name lumbered from Ancient Greek into Latin and on through French to Middle English. Before Greek, it is believed to come from an Afroasiatic form, such as a Proto-Berber word for elephant or an Egyptian word for elephant and ivory. Along the way, Middle French reshaped the word to look more Latin.",
+  "tags": [
+   {
+    "quote": "Proto-Berber *eḷu (“elephant”)",
+    "tag": "animal"
+   },
+   {
+    "quote": "from Old French elefant",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "elephant"
+ },
+ "engage": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To interact socially.",
+  "myth": null,
+  "rev": 95855589,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=engage&oldid=95855589",
+  "stages": [
+   {
+    "form": "*wedʰ-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to pledge, redeem a pledge; guarantee, bail",
+    "quote": "*wedʰ- (“to pledge, redeem a pledge; guarantee, bail”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*wadją",
+    "lang": "Proto-Germanic",
+    "meaning": "pledge, guarantee",
+    "quote": "*wadją (“pledge, guarantee”), from Proto-Indo-European *wedʰ-",
+    "relation": "inherited"
+   },
+   {
+    "form": "*wadi",
+    "lang": "Frankish",
+    "meaning": "pledge",
+    "quote": "Frankish *wadi (“pledge”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "gage",
+    "lang": "Old French",
+    "meaning": "pledge",
+    "quote": "gage (“pledge”), from Frankish *wadi",
+    "relation": "borrowed"
+   },
+   {
+    "form": "engagier",
+    "lang": "Old French",
+    "meaning": "to pledge, engage",
+    "quote": "engagier (“to pledge, engage”), from Old French en- (“in, under”) + gage (“pledge”)",
+    "relation": "compound"
+   },
+   {
+    "form": "engagen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English engagen, from Old French engagier",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Engage came into Middle English as engagen from Old French engagier, which meant to pledge or engage. The Old French term combined the prefix en- with gage, meaning pledge. The root gage stems from Frankish *wadi, ultimately descending from the Proto-Indo-European root *wedʰ-, which meant to pledge, redeem a pledge, guarantee, or bail.",
+  "tags": [
+   {
+    "quote": "From Middle English engagen, from Old French engagier",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "engage"
+ },
+ "engine": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "14th century",
+   "quote": "A large construction used in warfare, such as a battering ram, catapult etc. [from 14th c.]"
+  },
+  "fun_fact": {
+   "quote": "(transitive, obsolete) To assault with an engine.",
+   "text": "To engine once meant to attack with an engine, a sense now obsolete."
+  },
+  "gloss": "A complex mechanical device that converts energy into useful motion or physical effects",
+  "myth": null,
+  "rev": 95798166,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "innate quality, genius, an invention",
+   "to": "a device that converts energy into useful motion"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=engine&oldid=95798166",
+  "stages": [
+   {
+    "form": "ingenium",
+    "lang": "Latin",
+    "meaning": "innate or natural quality, nature, genius, an invention, (Late Latin) a war-engine, battering-ram",
+    "quote": "from Latin ingenium (“innate or natural quality, nature, genius, a genius, an invention, (in Late Latin) a war-engine, battering-ram”)",
+    "relation": "origin"
+   },
+   {
+    "form": "engin",
+    "lang": "Old French",
+    "meaning": "skill, cleverness, war machine",
+    "quote": "Old French engin (“skill, cleverness, war machine”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "engine",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman engine",
+    "relation": "inherited"
+   },
+   {
+    "form": "engyn",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English engyn",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The engine began in the mind. Latin ingenium meant an inborn quality, nature or genius, and also an invention, and in Late Latin it could be a battering-ram. Old French engin kept both sides, meaning skill and cleverness as well as a war machine, and the word came through Anglo-Norman into Middle English.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman engine",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "a war-engine, battering-ram",
+    "tag": "war"
+   },
+   {
+    "quote": "innate or natural quality, nature, genius",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "engine"
+ },
+ "entertain": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Sense of answering a phone call in Malaysian English is influenced by Malay layan “to serve, to attend to or engage with something”.",
+   "text": "In Malaysian English you can entertain a phone call, a sense influenced by Malay layan, \"to serve, to attend to\"."
+  },
+  "gloss": "To amuse someone; to engage the attention of agreeably",
+  "myth": null,
+  "rev": 93692258,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "To keep in one's service; to maintain",
+   "to": "To amuse; to engage the attention of agreeably"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=entertain&oldid=93692258",
+  "stages": [
+   {
+    "form": "inter + teneō",
+    "lang": "Latin",
+    "meaning": "hold, keep (teneō)",
+    "quote": "from Latin inter + teneō (“hold, keep”)",
+    "relation": "origin"
+   },
+   {
+    "form": "entretenir",
+    "lang": "Old French",
+    "meaning": "among + to hold",
+    "quote": "from Old French entretenir, from entre (“among”) + tenir (“to hold”)",
+    "relation": "compound"
+   },
+   {
+    "form": "entretenir",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "from Middle French entretenir",
+    "relation": "inherited"
+   },
+   {
+    "form": "entertenen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English entertenen",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Entertain was assembled in Old French from entre, \"among\", and tenir, \"to hold\", both going back to Latin. It reached Middle English by way of Middle French entretenir. Obsolete uses stay close to the holding idea: to entertain someone could mean to keep them in one's service.",
+  "tags": [
+   {
+    "quote": "From Middle English entertenen, from Middle French entretenir",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from entre (“among”) + tenir (“to hold”)",
+    "tag": "compound"
+   },
+   {
+    "quote": "To take or keep in one's service; to maintain; to support; to harbour; to keep.",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "entertain"
+ },
+ "entry": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A passageway between terraced houses that provides a means of entering a back garden or yard.",
+   "text": "In the Midlands, an entry can be a passageway between terraced houses leading to a back garden or yard."
+  },
+  "gloss": "The act of entering",
+  "myth": null,
+  "rev": 92325256,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=entry&oldid=92325256",
+  "stages": [
+   {
+    "form": "intrō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "From Latin intrō",
+    "relation": "origin"
+   },
+   {
+    "form": "entree",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French entree (feminine past participle of the verb entrer",
+    "relation": "derived"
+   },
+   {
+    "form": "entre",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English entre, from",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Entry came in from Old French entree, the feminine past participle of the verb entrer. Middle English took it as entre, and the trail leads back to Latin intrō. English has two other words that are its doublets: entrada and entrée.",
+  "tags": [
+   {
+    "quote": "from Old French entree",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of entrada and entrée.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "entry"
+ },
+ "error": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(airzjan, “to lead astray”)",
+   "text": "Gothic has a related verb, airzjan, meaning \"to lead astray\"."
+  },
+  "gloss": "A mistake; the state or condition of being wrong",
+  "myth": null,
+  "rev": 95837540,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "wandering about",
+   "to": "a mistake or the state of being wrong"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=error&oldid=95837540",
+  "stages": [
+   {
+    "form": "errō",
+    "lang": "Latin",
+    "meaning": "to wander, to err",
+    "quote": "derived from the verb errō (“to wander, to err”)",
+    "relation": "origin"
+   },
+   {
+    "form": "error",
+    "lang": "Latin",
+    "meaning": "wandering about",
+    "quote": "from Latin error (“wandering about”, noun)",
+    "relation": "derived"
+   },
+   {
+    "form": "error",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "borrowed from Old French error",
+    "relation": "derived"
+   },
+   {
+    "form": "errour",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman errour",
+    "relation": "borrowed"
+   },
+   {
+    "form": "errour",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English errour",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "To be in error was once to stray: Latin error meant \"wandering about\", from errō, \"to wander, to err\". The word moved through Old French and Anglo-Norman into Middle English as errour. There it displaced the native Old English dwield.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman errour, borrowed from Old French error",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from Latin error (“wandering about”, noun)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "error"
+ },
+ "ethical": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "An ethical drug, one only dispensed on the prescription of a physician.",
+   "text": "An ethical drug is one dispensed only on a physician's prescription."
+  },
+  "gloss": "Relating to the accepted principles of right and wrong",
+  "myth": null,
+  "rev": 94554570,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=ethical&oldid=94554570",
+  "stages": [
+   {
+    "form": "ἦθος",
+    "lang": "Ancient Greek",
+    "meaning": "character, moral nature",
+    "quote": "ἦθος (êthos, “character, moral nature”)",
+    "relation": "origin"
+   },
+   {
+    "form": "ἠθικός",
+    "lang": "Ancient Greek",
+    "meaning": "of or for morals, moral, expressing character",
+    "quote": "Ancient Greek ἠθικός (ēthikós, “of or for morals, moral, expressing character”)",
+    "relation": "derived"
+   },
+   {
+    "form": "ethicus",
+    "lang": "Late Latin",
+    "meaning": "moral, ethical",
+    "quote": "Late Latin ethicus (“moral, ethical”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Behind ethical stands the Greek word êthos, meaning character or moral nature. From it came the adjective ēthikós, which Late Latin took up as ethicus. English formed ethical from ethic and the ending -al.",
+  "tags": [
+   {
+    "quote": "From ethic +‎ -al",
+    "tag": "affixed"
+   },
+   {
+    "quote": "from Late Latin ethicus (“moral, ethical”), from Ancient Greek",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "ethical"
+ },
+ "exit": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(figuratively) death; income, revenue”",
+   "text": "Latin exitus could also mean death, or even income and revenue."
+  },
+  "gloss": "An act of going out or leaving; a way out",
+  "myth": null,
+  "rev": 95465948,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=exit&oldid=95465948",
+  "stages": [
+   {
+    "form": "exeō",
+    "lang": "Latin",
+    "meaning": "to depart, exit; to avoid, evade; (figuratively) to escape; of time: to expire, run out",
+    "quote": "from exeō (“to depart, exit; to avoid, evade; (figuratively) to escape; of time: to expire, run out”)",
+    "relation": "origin"
+   },
+   {
+    "form": "exitus",
+    "lang": "Latin",
+    "meaning": "departure, going out; way by which one may go out, egress",
+    "quote": "from Latin exitus (“departure, going out; way by which one may go out, egress;",
+    "relation": "affixed"
+   },
+   {
+    "form": "exit",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English exit",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Exit came through Middle English from Latin exitus, a word for a departure or a way out. Behind it stands the verb exeō, to depart, built from ex- (out, away) and eō (to go), with a suffix that turned the verb into an action noun. English had the noun first, and the verb was made from it.",
+  "tags": [
+   {
+    "quote": "From Middle English exit, from Latin exitus",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "+ -tus (suffix forming action nouns from verbs)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "Doublet of ejido and exitus.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "exit"
+ },
+ "expression": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The action of expressing thoughts, ideas, feelings, etc.",
+  "myth": null,
+  "rev": 94554848,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=expression&oldid=94554848",
+  "stages": [
+   {
+    "form": "expressiō",
+    "lang": "Late Latin",
+    "meaning": "a pressing out",
+    "quote": "from Late Latin expressiō, expressiōnem (“a pressing out”)",
+    "relation": "origin"
+   },
+   {
+    "form": "expression",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "Borrowed from Middle French expression",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This word was borrowed into English from Middle French expression. The Middle French term was derived from Late Latin expressiō, which carried the literal meaning of a pressing out. Morphologically, it aligns with express and the suffix -ion.",
+  "tags": [
+   {
+    "quote": "Borrowed from Middle French expression, from Late Latin expressiō",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Morphologically express +‎ -ion.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "expression"
+ },
+ "extraordinary": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of extraordinaire.",
+   "text": "Extraordinary has a doublet in English: extraordinaire."
+  },
+  "gloss": "Out of the ordinary; exceptional; unusual",
+  "myth": null,
+  "rev": 95586434,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=extraordinary&oldid=95586434",
+  "stages": [
+   {
+    "form": "extrā ōrdinem",
+    "lang": "Latin",
+    "meaning": "outside the order",
+    "quote": "from the phrase extrā ōrdinem (“outside the order”)",
+    "relation": "origin"
+   },
+   {
+    "form": "extrāōrdinārius",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Derived from Latin extrāōrdinārius, from the phrase",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Something extraordinary stands outside the usual order, and the Latin says so directly. The phrase extrā ōrdinem, \"outside the order\", gave the adjective extrāōrdinārius, the source of the English word. On the surface it also splits neatly into extra- and ordinary.",
+  "tags": [
+   {
+    "quote": "Derived from Latin extrāōrdinārius",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of extraordinaire.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "extraordinary"
+ }
+}

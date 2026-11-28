@@ -1,0 +1,59 @@
+{
+ "oven": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A chamber used for baking or heating.",
+  "myth": null,
+  "rev": 95872147,
+  "run": "bootstrap-04",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=oven&oldid=95872147",
+  "stages": [
+   {
+    "form": "*aukʷ-",
+    "lang": "Proto-Indo-European",
+    "meaning": "cooking pot",
+    "quote": "Proto-Indo-European *aukʷ- (“cooking pot”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*uhnaz",
+    "lang": "Proto-Germanic",
+    "meaning": "oven",
+    "quote": "Proto-Germanic *uhnaz",
+    "relation": "inherited"
+   },
+   {
+    "form": "*ofn",
+    "lang": "Proto-West Germanic",
+    "meaning": "oven",
+    "quote": "Proto-West Germanic *ofn (“oven”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "ofn",
+    "lang": "Old English",
+    "meaning": "oven",
+    "quote": "Old English ofn (“oven”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "oven",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English oven",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Oven probably comes from a Proto-Indo-European word meaning cooking pot. It passed into Proto-Germanic, Proto-West Germanic, and Old English ofn before reaching Middle English as oven.",
+  "tags": [
+   {
+    "quote": "From Middle English oven",
+    "tag": "inherited"
+   }
+  ],
+  "word": "oven"
+ }
+}

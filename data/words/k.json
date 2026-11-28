@@ -1,0 +1,134 @@
+{
+ "keeper": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "At Eton College, a student who is the captain of a sport or an activity such as drama.",
+   "text": "At Eton College, a keeper is a student who captains a sport or an activity such as drama."
+  },
+  "gloss": "One who keeps or retains something",
+  "myth": null,
+  "rev": 93863225,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=keeper&oldid=93863225",
+  "stages": [
+   {
+    "form": "kepere",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English kepere",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Keeper comes from Middle English kepere. Its build is still plain on the surface: keep with the ending -er.",
+  "tags": [
+   {
+    "quote": "From Middle English kepere",
+    "tag": "inherited"
+   },
+   {
+    "quote": "By surface analysis, keep +‎ -er.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "keeper"
+ },
+ "kindergarten": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1852",
+   "quote": "[from 1852]"
+  },
+  "fun_fact": {
+   "quote": "literally “garden of children”",
+   "text": "The German word Kindergarten literally translates to 'garden of children'."
+  },
+  "gloss": "An educational institution for young children.",
+  "myth": null,
+  "rev": 95360595,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=kindergarten&oldid=95360595",
+  "stages": [
+   {
+    "form": "Kindergarten",
+    "lang": "German",
+    "meaning": "kindergarten",
+    "quote": "borrowing from German Kindergarten (“kindergarten”, literally “garden of children”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Kindergarten is an unadapted borrowing from the German word Kindergarten, which literally means garden of children. It was coined in 1840 by the German pedagogue Friedrich Fröbel.",
+  "tags": [
+   {
+    "quote": "Unadapted borrowing from German Kindergarten",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "coined by German pedagogue Friedrich Fröbel in 1840.",
+    "tag": "coined"
+   },
+   {
+    "quote": "coined by German pedagogue Friedrich Fröbel in 1840.",
+    "tag": "person"
+   }
+  ],
+  "word": "kindergarten"
+ },
+ "knight": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A chess piece, often in the shape of a horse's head, that is moved two squares in one direction and one at right angles",
+   "text": "The chess knight, often shaped like a horse's head, moves two squares in one direction and one at right angles."
+  },
+  "gloss": "A minor nobleman with an honourable military rank, or a person given a knighthood",
+  "myth": null,
+  "rev": 93703749,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "boy; servant, knight",
+   "to": "a minor nobleman of military rank, or a person given a knighthood"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=knight&oldid=93703749",
+  "stages": [
+   {
+    "form": "*kneht",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *kneht",
+    "relation": "origin"
+   },
+   {
+    "form": "cniht",
+    "lang": "Old English",
+    "meaning": "boy; servant, knight",
+    "quote": "from Old English cniht (“boy; servant, knight”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "knight, knyght, kniht",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English knight, knyght, kniht",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The knight has humble beginnings: Old English cniht could mean a boy or a servant as well as a knight. The word came from Proto-West Germanic *kneht and appears in Middle English as knight, knyght and kniht. Later senses cover the mounted warrior, the holder of a knighthood and the brave, chivalrous man of literature.",
+  "tags": [
+   {
+    "quote": "from Old English cniht (“boy; servant, knight”), from Proto-West Germanic *kneht",
+    "tag": "inherited"
+   },
+   {
+    "quote": "Old English cniht (“boy; servant, knight”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "knight"
+ }
+}

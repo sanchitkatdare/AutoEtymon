@@ -1,0 +1,806 @@
+{
+ "rabbit": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "rabbits were introduced from France in the late Middle Ages, likely after the Norman Invasion",
+   "text": "Rabbits were introduced from France in the late Middle Ages, as hares were the only native leporids in Britain."
+  },
+  "gloss": "A mammal of most genera of the family Leporidae, with long ears, long hind legs and a short, fluffy tail.",
+  "myth": null,
+  "rev": 95425229,
+  "run": "bootstrap-05",
+  "shift": {
+   "from": "young rabbit",
+   "to": "general term for the animal"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rabbit&oldid=95425229",
+  "stages": [
+   {
+    "form": "robbe",
+    "lang": "Middle Dutch",
+    "meaning": "rabbit, seal",
+    "quote": "Middle Dutch or West Flemish robbe (“rabbit, seal”)",
+    "relation": "origin"
+   },
+   {
+    "form": "rabotte",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French rabotte",
+    "relation": "derived"
+   },
+   {
+    "form": "rabettus",
+    "lang": "Anglo-Latin",
+    "meaning": "not stated",
+    "quote": "Anglo-Latin rabettus",
+    "relation": "derived"
+   },
+   {
+    "form": "rabet",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English rabet",
+    "relation": "inherited"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word comes via Middle English rabet from Anglo-Latin rabettus and Old French rabotte. This probably derives as a diminutive from Middle Dutch or West Flemish robbe ('rabbit, seal'), which is of uncertain origin. Until the 19th century, rabbit referred strictly to a young rabbit before replacing cony as the general term.",
+  "tags": [
+   {
+    "quote": "A mammal of most genera of the family Leporidae",
+    "tag": "animal"
+   },
+   {
+    "quote": "Meant \"young rabbit\" until the 19th c., when it came to replace the original general term cony",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "rabbit"
+ },
+ "raid": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The use for a swift police operation appears in the later 19th century and may perhaps have been influenced by French razzia (similar in both original meaning and sound).",
+   "text": "The use of raid for a swift police operation may have been influenced by the French word razzia."
+  },
+  "gloss": "A quick hostile or predatory incursion or invasion in a battle.",
+  "myth": null,
+  "rev": 95806677,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=raid&oldid=95806677",
+  "stages": [
+   {
+    "form": "rād",
+    "lang": "Old English",
+    "meaning": "a riding, an expedition on horseback, road",
+    "quote": "Old English rād (“a riding, an expedition on horseback, road”)",
+    "relation": "origin"
+   },
+   {
+    "form": "rade",
+    "lang": "Northern Middle English",
+    "meaning": "not stated",
+    "quote": "Northern Middle English rade",
+    "relation": "inherited"
+   },
+   {
+    "form": "raid",
+    "lang": "Scots",
+    "meaning": "not stated",
+    "quote": "Scots raid",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Raid comes from Scots raid, which developed from Northern Middle English rade and Old English rād, meaning a riding or an expedition on horseback. Though these earlier senses fell into disuse in Early Modern English, the northern form raid was revived by Walter Scott in the early 19th century. Use of the word for a swift police operation emerged in the later 19th century, perhaps influenced by French razzia.",
+  "tags": [
+   {
+    "quote": "From Scots raid",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from Northern Middle English rade, from Old English rād",
+    "tag": "inherited"
+   },
+   {
+    "quote": "whence also the inherited English road (“way, street”).",
+    "tag": "doublet"
+   }
+  ],
+  "word": "raid"
+ },
+ "rainbow": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "In Texas hold 'em or Omaha hold 'em, a flop that contains three different suits.",
+   "text": "In poker slang, a rainbow is a flop whose three cards are of different suits."
+  },
+  "gloss": "A multicoloured arch in the sky, made by light refracting in raindrops",
+  "myth": null,
+  "rev": 95842164,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rainbow&oldid=95842164",
+  "stages": [
+   {
+    "form": "*regnabugô",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *regnabugô, from *regną (“rain”) + *bugô (“bow”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*regnabogō",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *regnabogō",
+    "relation": "inherited"
+   },
+   {
+    "form": "reġnboga",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English reġnboga",
+    "relation": "inherited"
+   },
+   {
+    "form": "reynbowe",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English reynbowe",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "A rainbow is just what it says: a bow made of rain. The pairing was already in place in Proto-Germanic, which joined words for rain and bow into *regnabugô. English inherited the compound through Old English reġnboga and Middle English reynbowe.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English reynbowe",
+    "tag": "inherited"
+   },
+   {
+    "quote": "from *regną (“rain”) + *bugô (“bow”)",
+    "tag": "compound"
+   },
+   {
+    "quote": "*regną (“rain”)",
+    "tag": "nature"
+   }
+  ],
+  "word": "rainbow"
+ },
+ "raising": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The operation or work of setting up the frame of a building.",
+   "text": "In the US, a raising can be the work of setting up the frame of a building."
+  },
+  "gloss": "Elevation",
+  "myth": null,
+  "rev": 92341470,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=raising&oldid=92341470",
+  "stages": [
+   {
+    "form": "reysynge",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English reysynge",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Raising is a straightforward inheritance from Middle English reysynge. Its parts are still easy to see: it is equivalent to raise with the ending -ing.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English reysynge",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to raise +‎ -ing",
+    "tag": "affixed"
+   }
+  ],
+  "word": "raising"
+ },
+ "ranch": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1808",
+   "quote": "Recorded since 1808, farm sense since 1831."
+  },
+  "fun_fact": {
+   "quote": "Cognate with English rank.",
+   "text": "Ranch is a cognate of English rank."
+  },
+  "gloss": "A large plot of land used for raising cattle, sheep or other livestock",
+  "myth": null,
+  "rev": 93970209,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "group of people who eat together",
+   "to": "a large plot of land used for raising livestock"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=ranch&oldid=93970209",
+  "stages": [
+   {
+    "form": "rancho",
+    "lang": "American Spanish",
+    "meaning": "small farm, group of farm huts",
+    "quote": "From American Spanish rancho (“small farm, group of farm huts”)",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Ranch came into English from American Spanish rancho, a small farm or group of farm huts. In Spanish the word originally meant a group of people who eat together. English has recorded it since 1808, with the farm sense following in 1831.",
+  "tags": [
+   {
+    "quote": "From American Spanish rancho",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "in Spanish originally “group of people who eat together.",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "ranch"
+ },
+ "rational": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "a number that can be expressed as the quotient of two integers.",
+   "text": "In mathematics, a rational is a number that can be expressed as the quotient of two integers."
+  },
+  "gloss": "Capable of reasoning",
+  "myth": null,
+  "rev": 95587683,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rational&oldid=95587683",
+  "stages": [
+   {
+    "form": "ratio",
+    "lang": "Latin",
+    "meaning": "reason; calculation",
+    "quote": "from ratio (“reason; calculation”)",
+    "relation": "origin"
+   },
+   {
+    "form": "rationalis",
+    "lang": "Latin",
+    "meaning": "of or belonging to reason, rational, reasonable; having a ratio",
+    "quote": "Latin rationalis (“of or belonging to reason, rational, reasonable; having a ratio”)",
+    "relation": "derived"
+   },
+   {
+    "form": "rationel",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "From Old French rationel, rational, from Latin rationalis",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Latin ratio could mean either reason or calculation. Its adjective rationalis kept both sides, describing things that belonged to reason or that had a ratio. English took the word from Old French, where it was spelled rationel or rational.",
+  "tags": [
+   {
+    "quote": "From Old French rationel, rational, from Latin rationalis",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "rational"
+ },
+ "rave": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An enthusiastic review (such as of a play).",
+  "myth": null,
+  "rev": 95879374,
+  "run": "bootstrap-06",
+  "shift": {
+   "from": "to rave; talk like a madman",
+   "to": "An enthusiastic review (such as of a play)."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rave&oldid=95879374",
+  "stages": [
+   {
+    "form": "raver",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French raver",
+    "relation": "origin"
+   },
+   {
+    "form": "raven",
+    "lang": "Middle English",
+    "meaning": "to rave; talk like a madman",
+    "quote": "From Middle English raven",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word comes from Middle English raven, which meant to rave or talk like a madman. It was borrowed from Old French raver, a variant of resver, which is of uncertain origin.",
+  "tags": [
+   {
+    "quote": "from Old French raver",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "to rave; talk like a madman",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "rave"
+ },
+ "recommendation": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "An act of recommending.",
+  "myth": null,
+  "rev": 94569272,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=recommendation&oldid=94569272",
+  "stages": [
+   {
+    "form": "recommendatio",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "Medieval Latin recommendatio",
+    "relation": "origin"
+   },
+   {
+    "form": "recomendacion",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "Anglo-Norman recomendacion",
+    "relation": "borrowed"
+   },
+   {
+    "form": "recommendacioun",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English recommendacioun",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Recommendation entered English through Middle English recommendacioun. This came from Anglo-Norman recomendacion, which originated from Medieval Latin recommendatio. By modern surface analysis, it is built from recommend plus -ation.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman recomendacion, from Medieval Latin recommendatio",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "recommend +‎ -ation",
+    "tag": "affixed"
+   }
+  ],
+  "word": "recommendation"
+ },
+ "rehearsal": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Practising something that is to be performed before an audience",
+  "myth": null,
+  "rev": 93518033,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rehearsal&oldid=93518033",
+  "stages": [
+   {
+    "form": "rehersen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "from rehersen and apparently partly Middle French rehercel",
+    "relation": "origin"
+   },
+   {
+    "form": "rehercel, rehersail, rehersall",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English rehercel, rehersail, rehersall, from rehersen",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Rehearsal was already in Middle English as rehercel, rehersail or rehersall, built from the verb rehersen. Middle French apparently lent a hand too, with its own rehercel. Looked at today, the word splits neatly into rehearse plus -al.",
+  "tags": [
+   {
+    "quote": "By surface analysis, rehearse +‎ -al.",
+    "tag": "affixed"
+   },
+   {
+    "quote": "apparently partly Middle French rehercel",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "rehearsal"
+ },
+ "relative": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A type of adjective that inflects like a relative clause, rather than a true adjective, in certain Bantu languages.",
+   "text": "In linguistics, a relative can be a type of adjective in certain Bantu languages that inflects like a relative clause."
+  },
+  "gloss": "Connected to or depending on something else; comparative",
+  "myth": null,
+  "rev": 95643978,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=relative&oldid=95643978",
+  "stages": [
+   {
+    "form": "referō",
+    "lang": "Latin",
+    "meaning": "to carry back, to ascribe",
+    "quote": "referō (“to carry back, to ascribe”)",
+    "relation": "origin"
+   },
+   {
+    "form": "relātus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin relātus, perfect passive participle of referō",
+    "relation": "derived"
+   },
+   {
+    "form": "relātīvus",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin relātīvus",
+    "relation": "derived"
+   },
+   {
+    "form": "relatif",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French relatif",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Behind relative lies the Latin verb referō, \"to carry back, to ascribe\", built from re- (\"again\") and ferō (\"to bear or carry\"). Its participle relātus led to Late Latin relātīvus, which passed through Middle French relatif into English. As a noun, the word also names someone in the same family.",
+  "tags": [
+   {
+    "quote": "From Middle French relatif, from Late Latin relātīvus",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from re- (“again”) + ferō (“to bear or carry”)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "relative"
+ },
+ "represent": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To present again or anew; to present by means of something standing in the place of.",
+  "myth": null,
+  "rev": 95837985,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=represent&oldid=95837985",
+  "stages": [
+   {
+    "form": "repraesentō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin repraesentō",
+    "relation": "origin"
+   },
+   {
+    "form": "représenter",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French représenter",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "This word comes from Old French représenter, which originates from Latin repraesentō. It ultimately displaced the native Old English verb spelian.",
+  "tags": [
+   {
+    "quote": "From Old French représenter",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "represent"
+ },
+ "resemblance": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The quality or state of resembling.",
+  "myth": null,
+  "rev": 95873573,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=resemblance&oldid=95873573",
+  "stages": [
+   {
+    "form": "resemblance",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman resemblance",
+    "relation": "origin"
+   },
+   {
+    "form": "resemblaunce",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English resemblaunce",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "This word was inherited from Middle English resemblaunce, which comes from Anglo-Norman resemblance. Morphologically, it is formed by combining the English verb resemble with the suffix -ance.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English resemblaunce",
+    "tag": "inherited"
+   },
+   {
+    "quote": "Morphologically resemble +‎ -ance.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "resemblance"
+ },
+ "reserve": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(transitive, obsolete) To make an exception of; to except.",
+   "text": "In an obsolete sense, to reserve something was to make an exception of it."
+  },
+  "gloss": "To keep back; to retain",
+  "myth": null,
+  "rev": 95587740,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=reserve&oldid=95587740",
+  "stages": [
+   {
+    "form": "reservō",
+    "lang": "Latin",
+    "meaning": "to reserve, retain",
+    "quote": "from Latin reservō (“to reserve, retain”)",
+    "relation": "origin"
+   },
+   {
+    "form": "reserver",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "From Old French reserver, from Latin reservō",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Reserve comes from Old French reserver, which in turn comes from Latin reservō, \"to reserve, retain\". The old Latin sense is still easy to hear: to reserve something is to keep it back.",
+  "tags": [
+   {
+    "quote": "From Old French reserver, from Latin reservō",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "reserve"
+ },
+ "retrieve": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "c. 1410",
+   "quote": "Recorded in Middle English c. 1410 as retreve"
+  },
+  "fun_fact": null,
+  "gloss": "To regain or get back something.",
+  "myth": null,
+  "rev": 93719256,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=retrieve&oldid=93719256",
+  "stages": [
+   {
+    "form": "*tropāre",
+    "lang": "Vulgar Latin",
+    "meaning": "to compose",
+    "quote": "probably from Vulgar Latin *tropāre (“to compose”)",
+    "relation": "origin"
+   },
+   {
+    "form": "retrover",
+    "lang": "Old French",
+    "meaning": "to find again",
+    "quote": "Old French retrover (“to find again”, modern retrouver)",
+    "relation": "inherited"
+   },
+   {
+    "form": "retruev-",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "from Middle French retruev-, stem of Old French retrover",
+    "relation": "derived"
+   },
+   {
+    "form": "retreve",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Recorded in Middle English c. 1410 as retreve",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Recorded in Middle English around 1410 as retreve, this word changed to retrive in the sixteenth century before reaching its modern form around 1650. It derives from Middle French retruev-, the stem of Old French retrover meaning to find again. That Old French term probably came from Vulgar Latin *tropāre, which meant to compose.",
+  "tags": [
+   {
+    "quote": "from Middle French retruev-, stem of Old French retrover",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "retrieve"
+ },
+ "ribbon": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(slang, dated, in the plural) Reins for a horse.",
+   "text": "In dated slang, a horse's reins were called ribbons."
+  },
+  "gloss": "A long, narrow strip of material used for decoration or gift wrapping",
+  "myth": null,
+  "rev": 94570063,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=ribbon&oldid=94570063",
+  "stages": [
+   {
+    "form": "riban",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French riban, ruban",
+    "relation": "origin"
+   },
+   {
+    "form": "riban",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English riban, ryban, ryband",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Ribbon comes from Middle English riban, ryban or ryband, which came from Old French riban or ruban. Beyond that its origin is uncertain, though it is likely from a Germanic compound whose second element is cognate with English band. The word displaced the native Old English þwǣle, \"strip, ribbon\".",
+  "tags": [
+   {
+    "quote": "from Old French riban, ruban",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "ribbon"
+ },
+ "riddle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A verbal puzzle, mystery, or other problem of an intellectual nature.",
+  "myth": null,
+  "rev": 93538137,
+  "run": "bootstrap-04",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=riddle&oldid=93538137",
+  "stages": [
+   {
+    "form": "*rādislī",
+    "lang": "Proto-West Germanic",
+    "meaning": "counsel, conjecture",
+    "quote": "from Proto-West Germanic *rādislī (“counsel, conjecture”)",
+    "relation": "origin"
+   },
+   {
+    "form": "rǣdels",
+    "lang": "Old English",
+    "meaning": "counsel, opinion, imagination, riddle",
+    "quote": "from Old English rǣdels",
+    "relation": "inherited"
+   },
+   {
+    "form": "redel",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English redel",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word riddle originates from Proto-West Germanic *rādislī, which meant counsel or conjecture. It developed into Old English rǣdels or rǣdelse, signifying counsel, opinion, imagination, or riddle, before becoming redel or redels in Middle English.",
+  "tags": [
+   {
+    "quote": "From Middle English redel",
+    "tag": "inherited"
+   }
+  ],
+  "word": "riddle"
+ },
+ "rifle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A strip of wood covered with emery or a similar material, used for sharpening scythes.",
+   "text": "A rifle can also be a strip of wood covered with emery or a similar material, used for sharpening scythes."
+  },
+  "gloss": "A firearm fired from the shoulder, with a long, rifled barrel",
+  "myth": null,
+  "rev": 93719475,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "to rob, plunder, search through",
+   "to": "a firearm with a grooved barrel"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=rifle&oldid=93719475",
+  "stages": [
+   {
+    "form": "*rīfaną",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "frequentative of Proto-Germanic *rīfaną",
+    "relation": "origin"
+   },
+   {
+    "form": "riffilōn",
+    "lang": "Old High German",
+    "meaning": "not stated",
+    "quote": "from Old High German riffilōn",
+    "relation": "derived"
+   },
+   {
+    "form": "rifler",
+    "lang": "Old French",
+    "meaning": "to lightly scratch, scrape off, plunder",
+    "quote": "from Old French rifler (“to lightly scratch, scrape off, plunder”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "riflen",
+    "lang": "Middle English",
+    "meaning": "to rob, plunder, search through",
+    "quote": "From Middle English riflen (“to rob, plunder, search through”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The gun's name began as a shortening of \"rifled gun\", after the spiral grooves inside its barrel. Behind it is Middle English riflen, to rob or search through, from an Old French verb meaning to scratch lightly, scrape off or plunder. That verb came from Old High German riffilōn, a frequentative of Proto-Germanic *rīfaną.",
+  "tags": [
+   {
+    "quote": "Originally short for “rifled gun”",
+    "tag": "clipping"
+   },
+   {
+    "quote": "from Old French rifler",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Originally short for “rifled gun”, referring to the spiral grooves inside the barrel.",
+    "tag": "war"
+   },
+   {
+    "quote": "Originally short for “rifled gun”, referring to the spiral grooves inside the barrel. From Middle English riflen (“to rob, plunder, search through”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "rifle"
+ }
+}

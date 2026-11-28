@@ -1,0 +1,96 @@
+{
+ "journal": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A diary or daily record of a person, organization, vessel etc.; daybook.",
+  "myth": null,
+  "rev": 95863056,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=journal&oldid=95863056",
+  "stages": [
+   {
+    "form": "diurnus",
+    "lang": "Latin",
+    "meaning": "of the day",
+    "quote": "from diurnus (“of the day”)",
+    "relation": "origin"
+   },
+   {
+    "form": "diurnālis",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin diurnālis",
+    "relation": "derived"
+   },
+   {
+    "form": "jornel",
+    "lang": "Old French",
+    "meaning": "day",
+    "quote": "from Old French jornel (“day”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "jurnal",
+    "lang": "Anglo-Norman",
+    "meaning": "daily",
+    "quote": "from Anglo-Norman jurnal (“daily”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "journal",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English journal",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Journal came into Middle English from Anglo-Norman jurnal, meaning daily. This derived from Old French jornel, which came from Latin diurnālis and diurnus, meaning of the day.",
+  "tags": [
+   {
+    "quote": "From Middle English journal, from Anglo-Norman jurnal",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of diurnal  and the journal from French.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "journal"
+ },
+ "junk": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Miscellaneous items of little value, especially discarded or unwanted items.",
+  "myth": {
+   "claim": "junk comes from Old French jonc or Latin iuncus",
+   "quote": "however, the Oxford English Dictionary finds \"no evidence of connexion\".",
+   "truth": "there is no evidence of a connection to those words"
+  },
+  "rev": 95865581,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=junk&oldid=95865581",
+  "stages": [
+   {
+    "form": "junk",
+    "lang": "Middle English",
+    "meaning": "an old cable or rope",
+    "quote": "from Middle English junk, jounke, jonk, joynk (“an old cable or rope”, nautical term)",
+    "relation": "origin"
+   }
+  ],
+  "status": "unknown",
+  "story": "The word junk originally referred to old refuse from boats and ships, such as an old cable or rope cut up for caulking in Middle English. Its earlier origin is uncertain, though it is perhaps related to words like join or joint. While it is often compared to Old French jonc and Latin iuncus, the Oxford English Dictionary notes there is no evidence of a connection.",
+  "tags": [
+   {
+    "quote": "old refuse from boats and ships",
+    "tag": "sea"
+   }
+  ],
+  "word": "junk"
+ }
+}

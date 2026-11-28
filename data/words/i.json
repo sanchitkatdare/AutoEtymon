@@ -1,0 +1,391 @@
+{
+ "immature": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "16th century",
+   "quote": "Occurring before the proper time; untimely, premature (especially of death). [from 16th c.]"
+  },
+  "fun_fact": {
+   "quote": "Childish in behavior; juvenile. [from 20th c.]",
+   "text": "The sense \"childish in behavior\" dates only from the 20th century."
+  },
+  "gloss": "Not fully formed or developed; childish in behavior",
+  "myth": null,
+  "rev": 93415281,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "Occurring before the proper time; untimely, especially of death",
+   "to": "Not fully developed; later, childish in behavior"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=immature&oldid=93415281",
+  "stages": [
+   {
+    "form": "immature",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French immature.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "English took immature from Middle French, where it had the same form. It partially displaced unripe, a word from Old English. On the surface, it divides into the negative im- and mature.",
+  "tags": [
+   {
+    "quote": "From Middle French immature.",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Childish in behavior; juvenile. [from 20th c.]",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "immature"
+ },
+ "impress": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To affect (someone) strongly and often favourably; to inspire admiration from (someone).",
+  "myth": null,
+  "rev": 93701196,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=impress&oldid=93701196",
+  "stages": [
+   {
+    "form": "premere",
+    "lang": "Latin",
+    "meaning": "to press",
+    "quote": "premere (“to press”)",
+    "relation": "origin"
+   },
+   {
+    "form": "imprimere",
+    "lang": "Latin",
+    "meaning": "to press into or upon, stick, stamp, or dig into",
+    "quote": "imprimere (“to press into or upon, stick, stamp, or dig into”), from in (“in, upon”) + premere (“to press”)",
+    "relation": "compound"
+   },
+   {
+    "form": "impressus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "impressus, perfect passive participle of imprimere",
+    "relation": "derived"
+   },
+   {
+    "form": "impressen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English impressen, from Latin impressus",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The English verb traces back to Middle English impressen. This was derived from Latin impressus, the perfect passive participle of imprimere, meaning to press into or upon, stick, stamp, or dig into. That Latin verb was built from the prefix in- combined with premere, which meant to press.",
+  "tags": [
+   {
+    "quote": "From Middle English impressen, from Latin impressus",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "impress"
+ },
+ "income": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Money one earns by working or by capitalising on the work of others.",
+  "myth": null,
+  "rev": 95586737,
+  "run": "bootstrap-06",
+  "shift": {
+   "from": "A coming in; arrival; entrance; introduction.",
+   "to": "Money one earns by working or by capitalising on the work of others."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=income&oldid=95586737",
+  "stages": [
+   {
+    "form": "incyme",
+    "lang": "Old English",
+    "meaning": "an in-coming, entrance",
+    "quote": "Old English incyme",
+    "relation": "origin"
+   },
+   {
+    "form": "income",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English income",
+    "relation": "inherited"
+   }
+  ],
+  "status": "disputed",
+  "story": "This word comes from Middle English income. It perhaps continues an altered form of Old English incyme, meaning an in-coming or entrance, and is equivalent to the combination of in- and come.",
+  "tags": [
+   {
+    "quote": "equivalent to in- +‎ come",
+    "tag": "compound"
+   }
+  ],
+  "word": "income"
+ },
+ "inherit": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To receive a characteristic from one's ancestors by genetic transmission.",
+   "text": "In biology, you can inherit a characteristic from your ancestors by genetic transmission."
+  },
+  "gloss": "To receive property or a title by legal succession or bequest",
+  "myth": null,
+  "rev": 92415659,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "make heir",
+   "to": "to receive by legal succession or bequest"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=inherit&oldid=92415659",
+  "stages": [
+   {
+    "form": "inhereditare",
+    "lang": "Late Latin",
+    "meaning": "make heir",
+    "quote": "Late Latin inhereditare (“make heir”)",
+    "relation": "origin"
+   },
+   {
+    "form": "enheriter",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French enheriter, from Late Latin inhereditare",
+    "relation": "inherited"
+   },
+   {
+    "form": "enheriten",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English enheriten, from Old French enheriter",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Inherit began with Late Latin inhereditare, which meant to make someone an heir. Old French had it as enheriter and Middle English as enheriten. Along the way it pushed out a native Old English word, ierfan.",
+  "tags": [
+   {
+    "quote": "from Old French enheriter, from Late Latin inhereditare",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Late Latin inhereditare (“make heir”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "inherit"
+ },
+ "instance": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A case offered as an exemplification or a precedent; an illustrative example.",
+  "myth": null,
+  "rev": 95434690,
+  "run": "bootstrap-04",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=instance&oldid=95434690",
+  "stages": [
+   {
+    "form": "īnstantia",
+    "lang": "Latin",
+    "meaning": "a being near, presence, also perseverance, earnestness, importunity, urgency",
+    "quote": "from Latin īnstantia (“a being near, presence, also perseverance, earnestness, importunity, urgency”)",
+    "relation": "origin"
+   },
+   {
+    "form": "instance",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "borrowed from Middle French instance",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "English borrowed instance from Middle French, which acquired it from the Latin word īnstantia. In Latin, the term carried meanings such as presence, perseverance, earnestness, importunity, and urgency.",
+  "tags": [
+   {
+    "quote": "Borrowed from Middle French instance",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "instance"
+ },
+ "integrity": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Steadfast adherence to a strict moral or ethical code.",
+  "myth": null,
+  "rev": 95859509,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=integrity&oldid=95859509",
+  "stages": [
+   {
+    "form": "integer",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from integer",
+    "relation": "origin"
+   },
+   {
+    "form": "integritās",
+    "lang": "Latin",
+    "meaning": "soundness, integrity",
+    "quote": "from Latin integritās (“soundness, integrity”)",
+    "relation": "derived"
+   },
+   {
+    "form": "intégrité",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "Borrowed from Middle French intégrité",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Integrity was borrowed into English from Middle French intégrité. This comes from Latin integritās, meaning soundness or integrity, which stems from integer.",
+  "tags": [
+   {
+    "quote": "Borrowed from Middle French intégrité",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of entirety.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "integrity"
+ },
+ "intelligence": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The capacity of mind to understand, learn and apply knowledge",
+  "myth": null,
+  "rev": 93751773,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=intelligence&oldid=93751773",
+  "stages": [
+   {
+    "form": "intelligentia",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin intelligentia, which is most likely from inter- (“between”) +‎ legere",
+    "relation": "origin"
+   },
+   {
+    "form": "intelligence",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French intelligence",
+    "relation": "uncertain"
+   },
+   {
+    "form": "intelligence",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English intelligence",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Intelligence came through Middle English from Old French, and goes back to Latin intelligentia. The Latin word is most likely built from inter-, \"between\", and legere, \"to choose, pick out, read\". It has a doublet: intelligentsia.",
+  "tags": [
+   {
+    "quote": "from Old French intelligence, from Latin intelligentia",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of intelligentsia",
+    "tag": "doublet"
+   }
+  ],
+  "word": "intelligence"
+ },
+ "intention": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete) Tension; straining, stretching.",
+   "text": "An obsolete sense of intention was physical: tension, straining or stretching."
+  },
+  "gloss": "A course of action that a person intends to follow",
+  "myth": null,
+  "rev": 93702121,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=intention&oldid=93702121",
+  "stages": [
+   {
+    "form": "intentiō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin intentiō, intentiōnem",
+    "relation": "origin"
+   },
+   {
+    "form": "entencion",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French entencion",
+    "relation": "derived"
+   },
+   {
+    "form": "entencioun",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English entencioun, intention",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Intention goes back to Latin intentiō, by way of Old French entencion. Middle English had it as both entencioun and intention. In modern terms it is equivalent to intent plus -ion.",
+  "tags": [
+   {
+    "quote": "from Old French entencion, from Latin intentiō",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "intention"
+ },
+ "irresistible": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Impossible to resist.",
+  "myth": null,
+  "rev": 93522109,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=irresistible&oldid=93522109",
+  "stages": [
+   {
+    "form": "irresistibilis",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "Learned borrowing from Medieval Latin irresistibilis",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Irresistible came into English as a learned borrowing from Medieval Latin irresistibilis. It is formed from the prefix ir- combined with resistible.",
+  "tags": [
+   {
+    "quote": "Learned borrowing from Medieval Latin irresistibilis",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "irresistible"
+ }
+}

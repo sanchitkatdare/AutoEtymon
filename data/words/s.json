@@ -1,0 +1,1177 @@
+{
+ "sacred": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Characterized by solemn religious ceremony or religious use, especially, in a positive sense; consecrated, made holy.",
+  "myth": null,
+  "rev": 93720171,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sacred&oldid=93720171",
+  "stages": [
+   {
+    "form": "sacren",
+    "lang": "Middle English",
+    "meaning": "to make holy, hallow",
+    "quote": "past participle of sacren, sakeren (“to make holy, hallow”)",
+    "relation": "origin"
+   },
+   {
+    "form": "sacred",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English sacred, isacred, past participle of sacren, sakeren",
+    "relation": "affixed"
+   }
+  ],
+  "status": "attested",
+  "story": "Sacred came into English as a Middle English past participle, sacred or isacred, formed from the verb sacren or sakeren, meaning to make holy or hallow. It is created from sacre combined with the suffix -ed.",
+  "tags": [
+   {
+    "quote": "Characterized by solemn religious ceremony or religious use",
+    "tag": "religion"
+   },
+   {
+    "quote": "equivalent to sacre +‎ -ed.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "sacred"
+ },
+ "sauce": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A liquid (often thickened) condiment or accompaniment to food.",
+  "myth": null,
+  "rev": 95670682,
+  "run": "bootstrap-04",
+  "shift": {
+   "from": "salted",
+   "to": "A liquid (often thickened) condiment or accompaniment to food."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sauce&oldid=95670682",
+  "stages": [
+   {
+    "form": "salsus",
+    "lang": "Latin",
+    "meaning": "salted",
+    "quote": "Latin salsus (“salted”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*salsa",
+    "lang": "Vulgar Latin",
+    "meaning": "not stated",
+    "quote": "Vulgar Latin *salsa",
+    "relation": "derived"
+   },
+   {
+    "form": "sause",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French sause",
+    "relation": "borrowed"
+   },
+   {
+    "form": "sauce",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English sauce",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Sauce traces back to Latin salsus, meaning salted, which came from the verb to salt and ultimately from sal. It entered Vulgar Latin as a feminine noun form before passing into Old French as sause and then Middle English.",
+  "tags": [
+   {
+    "quote": "A liquid (often thickened) condiment or accompaniment to food.",
+    "tag": "food"
+   },
+   {
+    "quote": "Doublet of salsa.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "sauce"
+ },
+ "sausage": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Displaced native Old English mearh.",
+   "text": "Sausage displaced the native Old English word mearh."
+  },
+  "gloss": "A food made of ground meat and seasoning packed in casing.",
+  "myth": null,
+  "rev": 95479312,
+  "run": "bootstrap-07",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sausage&oldid=95479312",
+  "stages": [
+   {
+    "form": "sal",
+    "lang": "Latin",
+    "meaning": "salt",
+    "quote": "sal (“salt”)",
+    "relation": "origin"
+   },
+   {
+    "form": "salsus",
+    "lang": "Latin",
+    "meaning": "salted",
+    "quote": "salsus (“salted”)",
+    "relation": "derived"
+   },
+   {
+    "form": "salsīcius",
+    "lang": "Late Latin",
+    "meaning": "seasoned with salt",
+    "quote": "salsīcius (“seasoned with salt”)",
+    "relation": "derived"
+   },
+   {
+    "form": "salsīcia",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "Late Latin salsīcia",
+    "relation": "derived"
+   },
+   {
+    "form": "sausiche",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "Anglo-Norman sausiche",
+    "relation": "borrowed"
+   },
+   {
+    "form": "sawsiche",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "late Middle English sawsiche",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The food term sausage came into late Middle English as sawsiche via Anglo-Norman sausiche. This descended from Late Latin salsīcia, a feminine form of salsīcius, meaning seasoned with salt. Ultimately, it goes back to Latin salsus, which means salted, and sal, meaning salt.",
+  "tags": [
+   {
+    "quote": "A food made of ground meat",
+    "tag": "food"
+   },
+   {
+    "quote": "From late Middle English sawsiche, from Anglo-Norman sausiche",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of saucisse.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "sausage"
+ },
+ "scoop": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To win the entire pot in a hand in which the pot was split.",
+   "text": "In poker slang, to scoop is to win the entire pot in a hand where the pot was split."
+  },
+  "gloss": "A cup-shaped or bowl-shaped tool, usually with a handle, for lifting loose or soft material",
+  "myth": null,
+  "rev": 95634086,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=scoop&oldid=95634086",
+  "stages": [
+   {
+    "form": "*(s)kep-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to cut, to scrape, to hack",
+    "quote": "from Proto-Indo-European *(s)kep- (“to cut, to scrape, to hack”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*skuppǭ, *skuppijǭ",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *skuppǭ, *skuppijǭ",
+    "relation": "inherited"
+   },
+   {
+    "form": "scoep, scuep, schope, schoepe",
+    "lang": "Middle Dutch",
+    "meaning": "bucket for bailing water",
+    "quote": "Middle Dutch scoep, scuep, schope, schoepe (“bucket for bailing water”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "scope, schoupe",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English scope, schoupe, a borrowing from Middle Dutch",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Middle English borrowed scope or schoupe from Middle Dutch, where one set of forms meant a bucket for bailing water and another meant a scoop or shovel. Behind them stand Proto-Germanic forms and a Proto-Indo-European root meaning to cut, scrape or hack. The word is related to English shovel.",
+  "tags": [
+   {
+    "quote": "a borrowing from Middle Dutch",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "scoop"
+ },
+ "shepherd": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A person who tends sheep, especially a grazing flock.",
+  "myth": null,
+  "rev": 95642091,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=shepherd&oldid=95642091",
+  "stages": [
+   {
+    "form": "sċēaphierde",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English sċēaphierde",
+    "relation": "origin"
+   },
+   {
+    "form": "schepherde",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English schepherde",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "This word develops from Middle English schepherde, which originates from Old English sċēaphierde. It is formed as a compound of the Old English words sċēap, meaning sheep, and hierde, meaning herdsman.",
+  "tags": [
+   {
+    "quote": "From Middle English schepherde",
+    "tag": "inherited"
+   },
+   {
+    "quote": "a compound of sċēap (“sheep”) and hierde (“herdsman”)",
+    "tag": "compound"
+   },
+   {
+    "quote": "a compound of sċēap (“sheep”) and hierde (“herdsman”)",
+    "tag": "animal"
+   }
+  ],
+  "word": "shepherd"
+ },
+ "shine": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To emit light, so as to glow.",
+  "myth": null,
+  "rev": 93907155,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=shine&oldid=93907155",
+  "stages": [
+   {
+    "form": "*skīnaną",
+    "lang": "Proto-Germanic",
+    "meaning": "to shine",
+    "quote": "from Proto-Germanic *skīnaną (“to shine”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*skīnan",
+    "lang": "Proto-West Germanic",
+    "meaning": "to shine",
+    "quote": "from Proto-West Germanic *skīnan (“to shine”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "sċīnan",
+    "lang": "Old English",
+    "meaning": "to shine, flash; be resplendent",
+    "quote": "from Old English sċīnan (“to shine, flash; be resplendent”; preterite sċān, past participle sċinen)",
+    "relation": "inherited"
+   },
+   {
+    "form": "schynen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English schynen, schinen",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes from Middle English schynen or schinen, which traces back to Old English sċīnan, meaning to shine, flash, or be resplendent. That form descended from Proto-West Germanic *skīnan, which in turn developed from the Proto-Germanic verb *skīnaną.",
+  "tags": [
+   {
+    "quote": "From Middle English schynen, schinen (preterite schon, past participle schynen), from Old English sċīnan",
+    "tag": "inherited"
+   }
+  ],
+  "word": "shine"
+ },
+ "shuttle": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1338 (loom tool)",
+   "quote": "The name for a loom weaving instrument, recorded from 1338"
+  },
+  "fun_fact": {
+   "quote": "extension to \"passenger trains\" in 1895, aircraft in 1942, and spacecraft in 1969",
+   "text": "The name spread to passenger trains in 1895, aircraft in 1942 and spacecraft in 1969."
+  },
+  "gloss": "A loom tool that carries the woof back and forth between the warp threads",
+  "myth": null,
+  "rev": 94571780,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "missile; projectile; spear",
+   "to": "a loom tool shot across the threads, later a back-and-forth transport"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=shuttle&oldid=94571780",
+  "stages": [
+   {
+    "form": "*skutilaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *skutilaz",
+    "relation": "origin"
+   },
+   {
+    "form": "sċytel, sċutel",
+    "lang": "Old English",
+    "meaning": "dart, arrow",
+    "quote": "from Old English sċytel, sċutel (“dart, arrow”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "shutel",
+    "lang": "Middle English",
+    "meaning": "missile; projectile; spear",
+    "quote": "Middle English shutel, schetil, shotil, shetel, schootyll, shutyll, schytle, scytyl (“missile; projectile; spear”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Two words merged to make shuttle: one meant a bar or bolt, the other a missile or spear, from an Old English word for a dart or arrow. The weaving tool got its name from the sense of being shot across the threads. Its back-and-forth motion then inspired the names of passenger trains, aircraft and spacecraft.",
+  "tags": [
+   {
+    "quote": "from Old English sċytel, sċutel (“dart, arrow”), from Proto-Germanic *skutilaz",
+    "tag": "inherited"
+   },
+   {
+    "quote": "The name for a loom weaving instrument, recorded from 1338, is from a sense of being \"shot\" across the threads.",
+    "tag": "craft"
+   },
+   {
+    "quote": "The back-and-forth imagery inspired the extension to \"passenger trains\" in 1895, aircraft in 1942, and spacecraft in 1969",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "shuttle"
+ },
+ "sleaze": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Low moral standards.",
+  "myth": null,
+  "rev": 93576541,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sleaze&oldid=93576541",
+  "stages": [
+   {
+    "form": "sleazy",
+    "lang": "English",
+    "meaning": "thinness and low quality of cloth",
+    "quote": "sleazy, originally used to describe the thinness and low quality of cloth",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Sleaze is a back-formation from the adjective sleazy. Originally, sleazy was used to describe the thinness and low quality of cloth.",
+  "tags": [
+   {
+    "quote": "Back-formation from sleazy",
+    "tag": "back-formation"
+   }
+  ],
+  "word": "sleaze"
+ },
+ "slide": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A surface of ice, snow, butter, etc. on which someone can slide for amusement or as a practical joke.",
+   "text": "A slide can be a surface of butter, for sliding on for amusement or as a practical joke."
+  },
+  "gloss": "To move in continuous contact with a surface",
+  "myth": null,
+  "rev": 94485025,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=slide&oldid=94485025",
+  "stages": [
+   {
+    "form": "*h₃sleydʰ-",
+    "lang": "Proto-Indo-European",
+    "meaning": "slippery",
+    "quote": "from *h₃sleydʰ- (“slippery”) + *-eti",
+    "relation": "origin"
+   },
+   {
+    "form": "*h₃sléydʰeti",
+    "lang": "Proto-Indo-European",
+    "meaning": "not stated",
+    "quote": "from Proto-Indo-European *h₃sléydʰeti",
+    "relation": "affixed"
+   },
+   {
+    "form": "*slīdaną",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *slīdaną",
+    "relation": "inherited"
+   },
+   {
+    "form": "*slīdan",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *slīdan,",
+    "relation": "inherited"
+   },
+   {
+    "form": "slīdan",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English slīdan,",
+    "relation": "inherited"
+   },
+   {
+    "form": "sliden",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English sliden",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Slide has slipped down an unbroken family line, from a Proto-Indo-European root meaning \"slippery\" through Germanic to Old English slīdan. Its Old High German cognate slītan, \"to slide\", gave German schlittern. A Vedic Sanskrit cognate, srédhati, means \"to err, blunder\".",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English sliden",
+    "tag": "inherited"
+   }
+  ],
+  "word": "slide"
+ },
+ "snitch": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(slang, UK) A nose.",
+   "text": "In UK slang, a snitch can also be a nose."
+  },
+  "gloss": "To inform on someone, especially in betrayal of others",
+  "myth": null,
+  "rev": 93723372,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=snitch&oldid=93723372",
+  "stages": [],
+  "status": "disputed",
+  "story": "The origin of snitch is uncertain. It may be an alteration of Middle English snacche, a trap or snare, and snacchen, to seize prey, the source of modern snatch. Alternatively, it may come from a dialectal variant of sneak, which goes back to an Old English verb meaning to creep or crawl.",
+  "tags": [],
+  "word": "snitch"
+ },
+ "soak": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A low-lying depression that fills with water after rain.",
+   "text": "In Australia, a soak is a low-lying depression that fills with water after rain."
+  },
+  "gloss": "To be saturated with liquid by being immersed in it",
+  "myth": null,
+  "rev": 95587905,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=soak&oldid=95587905",
+  "stages": [
+   {
+    "form": "*sūkaną",
+    "lang": "Proto-Germanic",
+    "meaning": "to suck",
+    "quote": "causative of Proto-Germanic *sūkaną (“to suck”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*sukōną",
+    "lang": "Proto-Germanic",
+    "meaning": "to soak",
+    "quote": "from Proto-Germanic *sukōną (“to soak”)",
+    "relation": "derived"
+   },
+   {
+    "form": "socian",
+    "lang": "Old English",
+    "meaning": "to soak, steep",
+    "quote": "from Old English socian (“to soak, steep”",
+    "relation": "inherited"
+   },
+   {
+    "form": "soken",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English soken",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "To soak something is, at root, to make it suck. Old English socian literally meant \"to cause to suck (up)\", and it goes back to a Proto-Germanic verb formed as the causative of *sūkaną, \"to suck\". A Middle Dutch cognate kept that meaning, \"to cause to suck\".",
+  "tags": [
+   {
+    "quote": "From Middle English soken, from Old English socian",
+    "tag": "inherited"
+   }
+  ],
+  "word": "soak"
+ },
+ "software": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1958, John W. Tukey",
+   "quote": "Coined by John Tukey in 1958."
+  },
+  "fun_fact": {
+   "quote": "The human beings involved in warfare, as opposed to hardware",
+   "text": "In military use, software can mean the human beings involved in warfare, as opposed to hardware."
+  },
+  "gloss": "Encoded computer instructions, usually modifiable",
+  "myth": null,
+  "rev": 95568386,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=software&oldid=95568386",
+  "stages": [
+   {
+    "form": "soft",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "Computing sense from soft +‎ -ware",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Software in the computing sense was coined by John Tukey in 1958, joining soft to -ware as a counterpart to hardware, the computer itself. The word already had an earlier life, naming tangible products with a soft texture. That use may have faded from common usage before the computing sense was created.",
+  "tags": [
+   {
+    "quote": "Coined by John Tukey in 1958.",
+    "tag": "coined"
+   },
+   {
+    "quote": "soft +‎ -ware",
+    "tag": "affixed"
+   }
+  ],
+  "word": "software"
+ },
+ "sorrow": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Old Irish serg (“sickness”), Tocharian B sark (“sickness”)",
+   "text": "Relatives of sorrow in Old Irish and Tocharian B mean sickness."
+  },
+  "gloss": "Unhappiness, woe",
+  "myth": {
+   "claim": "Sorrow looks and means so much like sorry and sore that they must be related.",
+   "quote": "Despite the similarity in form and meaning, not historically related to sorry and sore.",
+   "truth": "Despite the similarity in form and meaning, sorrow is not historically related to sorry or sore."
+  },
+  "rev": 93723739,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sorrow&oldid=93723739",
+  "stages": [
+   {
+    "form": "*swergʰ-",
+    "lang": "Proto-Indo-European",
+    "meaning": "watch over, worry; be ill, suffer",
+    "quote": "from Proto-Indo-European *swergʰ- (“watch over, worry; be ill, suffer”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*surgō",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *surgō",
+    "relation": "inherited"
+   },
+   {
+    "form": "*sorgu",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *sorgu",
+    "relation": "inherited"
+   },
+   {
+    "form": "sorg, sorh",
+    "lang": "Old English",
+    "meaning": "care, anxiety, sorrow, grief",
+    "quote": "from Old English sorg, sorh (“care, anxiety, sorrow, grief”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "sorwe, sorow, sorewe",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English sorwe, sorow, sorewe",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Sorrow goes back to a Proto-Indo-European root meaning to watch over or worry, and also to be ill or suffer. It came down through Proto-Germanic and Proto-West Germanic to Old English sorg, which covered care and anxiety as well as grief. Middle English then had it as sorwe, sorow or sorewe.",
+  "tags": [
+   {
+    "quote": "From Middle English sorwe, sorow, sorewe, from Old English sorg, sorh",
+    "tag": "inherited"
+   }
+  ],
+  "word": "sorrow"
+ },
+ "spaghetti": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "To cause (someone or something) to become, or appear to become, longer and thinner; to stretch.",
+   "text": "Spaghetti is also a verb: to spaghetti something can mean to stretch it longer and thinner, or to make it tangled."
+  },
+  "gloss": "A type of pasta made in long thin strings",
+  "myth": null,
+  "rev": 95637081,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=spaghetti&oldid=95637081",
+  "stages": [
+   {
+    "form": "σφάκος",
+    "lang": "Ancient Greek",
+    "meaning": "apple sage (Salvia pomifera)",
+    "quote": "probably from Ancient Greek σφάκος (sphákos, “apple sage (Salvia pomifera)”)",
+    "relation": "origin"
+   },
+   {
+    "form": "spagus",
+    "lang": "Latin",
+    "meaning": "twine",
+    "quote": "derived from Latin spagus (“twine”)",
+    "relation": "uncertain"
+   },
+   {
+    "form": "spago",
+    "lang": "Italian",
+    "meaning": "cord, string, twine; thread",
+    "quote": "from spago (“cord, string, twine; thread”)",
+    "relation": "derived"
+   },
+   {
+    "form": "spaghetto",
+    "lang": "Italian",
+    "meaning": "strand of spaghetti",
+    "quote": "spaghetto (“strand of spaghetti”), from spago (“cord, string, twine; thread”) + -etto (diminutive suffix)",
+    "relation": "affixed"
+   },
+   {
+    "form": "spaghetti",
+    "lang": "Italian",
+    "meaning": "not stated",
+    "quote": "borrowed from Italian spaghetti, the plural of spaghetto",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Spaghetti is an Italian plural: one strand is a spaghetto, built from spago, meaning cord, string or twine, and a diminutive suffix. Spago comes from Latin spagus, twine. Beyond that, the trail leads probably to an Ancient Greek word for apple sage, itself probably from Pre-Greek.",
+  "tags": [
+   {
+    "quote": "The noun is borrowed from Italian spaghetti",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "spaghetto (“strand of spaghetti”)",
+    "tag": "food"
+   }
+  ],
+  "word": "spaghetti"
+ },
+ "squad": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A collective noun for a group of squid.",
+   "text": "Squad is also an informal collective noun for a group of squid."
+  },
+  "gloss": "A group of people organized for some common purpose, usually about ten members",
+  "myth": null,
+  "rev": 93724441,
+  "run": "bootstrap-02",
+  "shift": {
+   "from": "square",
+   "to": "a group of people organized for some common purpose"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=squad&oldid=93724441",
+  "stages": [
+   {
+    "form": "squadra",
+    "lang": "Italian",
+    "meaning": "square",
+    "quote": "Italian squadra (“square”)",
+    "relation": "origin"
+   },
+   {
+    "form": "escouade",
+    "lang": "French",
+    "meaning": "not stated",
+    "quote": "From French escouade, from Italian squadra",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "A squad is, at root, a square. English took the word from French escouade, which came from Italian squadra, meaning \"square\". That makes squad and square a pair of doublets, joined by squadra itself.",
+  "tags": [
+   {
+    "quote": "From French escouade, from Italian squadra",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of squadra and square.",
+    "tag": "doublet"
+   },
+   {
+    "quote": "Italian squadra (“square”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "squad"
+ },
+ "status": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "plural statuses or status or (hypercorrect) stati",
+   "text": "The plural can be statuses or simply status, while stati is labelled hypercorrect."
+  },
+  "gloss": "A person's condition, position or standing relative to others",
+  "myth": null,
+  "rev": 95869572,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=status&oldid=95869572",
+  "stages": [
+   {
+    "form": "status",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "A learned borrowing from Latin status.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Status is a learned borrowing, taken from Latin with its spelling unchanged. English has the same word in two other guises, its doublets state and estate. Its arrival displaced a native Old English word, hād, meaning rank or status.",
+  "tags": [
+   {
+    "quote": "A learned borrowing from Latin status.",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "A doublet of state and estate.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "status"
+ },
+ "steak": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The modern pronunciation shows an irregular change of Early Modern English /ɛː/ to /eɪ/ in the standard language (present also in break); contrast this with the development of other words such as speak and wreak.",
+   "text": "The modern pronunciation of steak reflects an irregular vowel change from Early Modern English /ɛː/ to /eɪ/, similar to break but unlike speak or wreak."
+  },
+  "gloss": "A slice of beef or other meat broiled or cut for broiling.",
+  "myth": null,
+  "rev": 95853432,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=steak&oldid=95853432",
+  "stages": [
+   {
+    "form": "steik",
+    "lang": "Old Norse",
+    "meaning": "roast; meat roasted on a stick",
+    "quote": "from Old Norse steik (“roast; meat roasted on a stick”)",
+    "relation": "origin"
+   },
+   {
+    "form": "steike",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English steike",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The noun steak entered English through Middle English steike, which was borrowed from Old Norse steik, meaning roast or meat roasted on a stick. Modern standard English exhibits an irregular pronunciation shift from Early Modern English /ɛː/ to /eɪ/ in this word.",
+  "tags": [
+   {
+    "quote": "From Middle English steike, from Old Norse steik",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Beefsteak: a slice of beef, broiled or cut for broiling.",
+    "tag": "food"
+   }
+  ],
+  "word": "steak"
+ },
+ "steer": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A helmsman; a pilot.",
+   "text": "A steer was once a person: the obsolete noun could mean a helmsman or pilot."
+  },
+  "gloss": "To guide the course of a vessel, vehicle or aircraft",
+  "myth": null,
+  "rev": 95681657,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=steer&oldid=95681657",
+  "stages": [
+   {
+    "form": "*stiurijaną",
+    "lang": "Proto-Germanic",
+    "meaning": "to steer",
+    "quote": "from Proto-Germanic *stiurijaną (“to steer”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*stiurijan",
+    "lang": "Proto-West Germanic",
+    "meaning": "to steer",
+    "quote": "from Proto-West Germanic *stiurijan (“to steer”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "stēoran",
+    "lang": "Old English",
+    "meaning": "to steer; guide a vessel",
+    "quote": "from Old English stēoran, stīeran, stȳran (“to steer; guide a vessel”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "steeren",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Inherited from Middle English steeren, steren",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Steer has held a steady course since Proto-Germanic *stiurijaną, which already meant \"to steer\". In Old English, stēoran also covered guiding a vessel. The related noun took its own route, through a Middle English word for a rudder.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English steeren",
+    "tag": "inherited"
+   },
+   {
+    "quote": "to steer; guide a vessel",
+    "tag": "sea"
+   }
+  ],
+  "word": "steer"
+ },
+ "straighten": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(transitive, slang) To bribe or corrupt.",
+   "text": "In slang, to straighten someone can mean quite the crooked thing: to bribe or corrupt them."
+  },
+  "gloss": "To make or become straight",
+  "myth": null,
+  "rev": 93517078,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=straighten&oldid=93517078",
+  "stages": [
+   {
+    "form": "straight",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "From straight +‎ -en.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Straighten is a tidy piece of word-building: straight with the ending -en attached. Scots has a comparable verb, strauchten, with the same meaning.",
+  "tags": [
+   {
+    "quote": "From straight +‎ -en.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "straighten"
+ },
+ "strain": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Race; lineage, pedigree.",
+  "myth": null,
+  "rev": 95743976,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=strain&oldid=95743976",
+  "stages": [
+   {
+    "form": "*strew-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to spread, strew",
+    "quote": "from Proto-Indo-European *strew- (“to spread, strew”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*streuną",
+    "lang": "Proto-Germanic",
+    "meaning": "heap, treasure, profit, gain",
+    "quote": "from Proto-Germanic *streuną (“heap, treasure, profit, gain”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*streun",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *streun",
+    "relation": "inherited"
+   },
+   {
+    "form": "strēon",
+    "lang": "Old English",
+    "meaning": "gain, wealth",
+    "quote": "from Old English strēon, ġestrēon (“gain, wealth”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "streen",
+    "lang": "Middle English",
+    "meaning": "race, stock, generation",
+    "quote": "From Middle English streen, strene, streon, istreon (“race, stock, generation”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Strain comes from Middle English streen, meaning race, stock, or generation. This developed from Old English strēon or ġestrēon, meaning gain or wealth, which descended through Proto-West Germanic *streun and Proto-Germanic *streuną. It ultimately traces back to Proto-Indo-European *strew-, meaning to spread or strew.",
+  "tags": [
+   {
+    "quote": "From Middle English streen",
+    "tag": "inherited"
+   }
+  ],
+  "word": "strain"
+ },
+ "strongly": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "comparative stronglier or more strongly",
+   "text": "Its comparative can be \"stronglier\" as well as \"more strongly\"."
+  },
+  "gloss": "In a strong or powerful manner",
+  "myth": null,
+  "rev": 94573251,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=strongly&oldid=94573251",
+  "stages": [
+   {
+    "form": "stranglīċe",
+    "lang": "Old English",
+    "meaning": "strongly",
+    "quote": "from Old English stranglīċe (“strongly”)",
+    "relation": "origin"
+   },
+   {
+    "form": "strongly",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English strongly",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Strongly goes back to Old English stranglīċe, which already meant \"strongly\". Middle English had it in the same spelling we use now. Its makeup is easy to see: strong plus -ly.",
+  "tags": [
+   {
+    "quote": "From Middle English strongly, from Old English stranglīċe",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to strong +‎ -ly",
+    "tag": "affixed"
+   }
+  ],
+  "word": "strongly"
+ },
+ "substitute": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Displaced native Old English spala (“a substitute”) and spelian (“to substitute”).",
+   "text": "The arrival of this Latin-derived word displaced native Old English terms such as spala, which meant a substitute."
+  },
+  "gloss": "To use in place of something else, with the same function.",
+  "myth": null,
+  "rev": 93998383,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=substitute&oldid=93998383",
+  "stages": [
+   {
+    "form": "substituō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "substituō, from sub- (“under; beneath”) + statuō (“to put up; establish”)",
+    "relation": "origin"
+   },
+   {
+    "form": "substitutus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin substitutus, past participle of substituō",
+    "relation": "derived"
+   },
+   {
+    "form": "substituten",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English substituten, from Latin substitutus",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes from Middle English substituten, which traces back to Latin substitutus, the past participle of substituō. The Latin verb is formed from sub-, meaning under or beneath, and statuō, which means to put up or establish. It eventually displaced native Old English words like spala and spelian.",
+  "tags": [
+   {
+    "quote": "From Middle English substituten, from Latin substitutus",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from sub- (“under; beneath”) + statuō (“to put up; establish”)",
+    "tag": "compound"
+   }
+  ],
+  "word": "substitute"
+ },
+ "sucker": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "late 14th century",
+   "quote": "especially a suckling animal, young mammal before it is weaned. [from late 14th century]"
+  },
+  "fun_fact": {
+   "quote": "An undesired stem growing out of the roots or lower trunk of a shrub or tree, especially from the rootstock of a grafted plant or tree. [from 1570s]",
+   "text": "Gardeners have used sucker for an unwanted stem from a plant's roots or lower trunk since the 1570s."
+  },
+  "gloss": "A person or animal that sucks, especially an unweaned young mammal",
+  "myth": null,
+  "rev": 93746163,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sucker&oldid=93746163",
+  "stages": [
+   {
+    "form": "souker, sokere, sukkere, soukere",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English souker, sokere, sukkere, soukere",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Sucker is just what it looks like: the equivalent of the verb suck plus the ending -er. It comes from Middle English, where it was spelled souker, sokere, sukkere or soukere. From the late 14th century it named a person or animal that sucks, especially a young mammal not yet weaned.",
+  "tags": [
+   {
+    "quote": "From Middle English souker, sokere, sukkere, soukere",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to suck (verb) +‎ -er",
+    "tag": "affixed"
+   }
+  ],
+  "word": "sucker"
+ },
+ "sworn": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Given or declared under oath.",
+  "myth": null,
+  "rev": 90301999,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sworn&oldid=90301999",
+  "stages": [
+   {
+    "form": "*swaranaz",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *swaranaz",
+    "relation": "origin"
+   },
+   {
+    "form": "*swaran",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *swaran",
+    "relation": "inherited"
+   },
+   {
+    "form": "sworen",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English sworen",
+    "relation": "inherited"
+   },
+   {
+    "form": "sworen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English sworen",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "This word comes from Middle English sworen or isworen, derived from Old English sworen or ġesworen. These are forms of Proto-West Germanic *swaran or *giswaran, which ultimately trace back to Proto-Germanic *swaranaz, the past participle of Proto-Germanic *swarjaną, meaning to swear.",
+  "tags": [
+   {
+    "quote": "From Middle English sworen, isworen, from Old English sworen",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to swear +‎ -en.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "sworn"
+ }
+}

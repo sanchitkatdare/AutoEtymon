@@ -1,0 +1,558 @@
+{
+ "tease": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To separate the fibres of (a fibrous material).",
+  "myth": null,
+  "rev": 94574304,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=tease&oldid=94574304",
+  "stages": [
+   {
+    "form": "*taisijan",
+    "lang": "Proto-West Germanic",
+    "meaning": "to separate, tug, shred",
+    "quote": "from Proto-West Germanic *taisijan (“to separate, tug, shred”)",
+    "relation": "origin"
+   },
+   {
+    "form": "tǣsan",
+    "lang": "Old English",
+    "meaning": "to tease",
+    "quote": "from Old English tǣsan (“to tease”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "tesen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English tesen",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The term comes from Middle English tesen, which traces back to Old English tǣsan, meaning to tease. This comes from Proto-West Germanic *taisijan, which originally had the sense of separating, tugging, or shredding.",
+  "tags": [
+   {
+    "quote": "From Middle English tesen, from Old English tǣsan (“to tease”)",
+    "tag": "inherited"
+   }
+  ],
+  "word": "tease"
+ },
+ "tendency": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A likelihood of behaving in a particular way or going in a particular direction.",
+  "myth": null,
+  "rev": 95806596,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=tendency&oldid=95806596",
+  "stages": [
+   {
+    "form": "tendō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "present participle of tendō",
+    "relation": "origin"
+   },
+   {
+    "form": "tendēns",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from tendēns, present participle of tendō",
+    "relation": "derived"
+   },
+   {
+    "form": "tendentia",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "From Medieval Latin tendentia",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "The English word tendency derives from Medieval Latin tendentia. This noun was formed from tendēns, which served as the present participle of the verb tendō.",
+  "tags": [
+   {
+    "quote": "From Medieval Latin tendentia",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "tendency"
+ },
+ "tender": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The inner flight muscle (pectoralis minor) of poultry.",
+   "text": "As a noun, tender can name the inner flight muscle of poultry."
+  },
+  "gloss": "Easily bruised or injured; not firm or hard; delicate",
+  "myth": null,
+  "rev": 95608384,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=tender&oldid=95608384",
+  "stages": [
+   {
+    "form": "tener",
+    "lang": "Latin",
+    "meaning": "soft, delicate",
+    "quote": "from Latin tener, tenerum (“soft, delicate”)",
+    "relation": "origin"
+   },
+   {
+    "form": "tendre",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French tendre",
+    "relation": "derived"
+   },
+   {
+    "form": "tendre",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman tendre",
+    "relation": "derived"
+   },
+   {
+    "form": "tender",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English tender, tendere",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Tender goes back to Latin tener, meaning \"soft, delicate\". It came by way of Old French and Anglo-Norman tendre into Middle English, where it was written tender or tendere.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman tendre, Old French tendre, from Latin tener",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "tender"
+ },
+ "therefore": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Consequently, by or in consequence of that or this cause; referring to something previously stated.",
+  "myth": null,
+  "rev": 95748851,
+  "run": "bootstrap-04",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=therefore&oldid=95748851",
+  "stages": [
+   {
+    "form": "therfore",
+    "lang": "Middle English",
+    "meaning": "for that (reason)",
+    "quote": "From Middle English therfore, therfor, tharfore, thorfore; synchronically a univerbation of there (pronominal adverb) +‎ for, literally “for that (reason)”.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "This word originated in Middle English as a univerbation of there and for, meaning literally for that reason. Its spelling was later altered due to a reanalysis of the word as there plus fore, which literally meant forward from that or thence.",
+  "tags": [
+   {
+    "quote": "The spelling has been changed due to a reanalysis as there + fore (literally “forward from that; thence”).",
+    "tag": "folk-etymology"
+   }
+  ],
+  "word": "therefore"
+ },
+ "thou": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "you (Northern England)",
+   "text": "Among its Middle English forms was you, used in Northern England."
+  },
+  "gloss": "Archaic or dialectal singular form of \"you\"",
+  "myth": null,
+  "rev": 95738828,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=thou&oldid=95738828",
+  "stages": [
+   {
+    "form": "*túh₂",
+    "lang": "Proto-Indo-European",
+    "meaning": "you, thou",
+    "quote": "from Proto-Indo-European *túh₂ (“you, thou”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*þū",
+    "lang": "Proto-Germanic",
+    "meaning": "you (singular), thou",
+    "quote": "from Proto-Germanic *þū (“you (singular), thou”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "*þū",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *þū",
+    "relation": "inherited"
+   },
+   {
+    "form": "þū",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English þū",
+    "relation": "inherited"
+   },
+   {
+    "form": "thou",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English thou, tho, thogh",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Thou descends in an unbroken line from Proto-Indo-European *túh₂, which meant you or thou. It became *þū in Proto-Germanic and stayed þū into Old English. Middle English then spelled it in a crowd of ways, from thogh and towe to þeou.",
+  "tags": [
+   {
+    "quote": "from Old English þū, from Proto-West Germanic *þū, from Proto-Germanic *þū",
+    "tag": "inherited"
+   }
+  ],
+  "word": "thou"
+ },
+ "tiger": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete) A jaguar.",
+   "text": "Tiger was once also used for the jaguar, a sense now obsolete."
+  },
+  "gloss": "A large predatory mammal of the cat family, native to Asia",
+  "myth": null,
+  "rev": 95747257,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=tiger&oldid=95747257",
+  "stages": [
+   {
+    "form": "*(s)teyg-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to pierce, prick, be sharp",
+    "quote": "Ultimately from Proto-Indo-European *(s)teyg- (“to pierce, prick, be sharp”)",
+    "relation": "origin"
+   },
+   {
+    "form": "τίγρις (tígris)",
+    "lang": "Ancient Greek",
+    "meaning": "not stated",
+    "quote": "from Ancient Greek τίγρις (tígris), from Iranian",
+    "relation": "borrowed"
+   },
+   {
+    "form": "tigris",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "both from Latin tigris, from Ancient Greek",
+    "relation": "borrowed"
+   },
+   {
+    "form": "tigras",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "in part from Old English tigras (pl.)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "tigre",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "in part from Anglo-Norman tigre, both from Latin",
+    "relation": "inherited"
+   },
+   {
+    "form": "tygre",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English tygre",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Tiger reached Middle English by two roads, partly from Old English tigras and partly from Anglo-Norman tigre, both from Latin tigris. Latin had it from Greek, and Greek from Iranian, where Avestan offers comparable words for arrow and pointed. The ultimate source is a Proto-Indo-European root meaning to pierce, prick or be sharp.",
+  "tags": [
+   {
+    "quote": "from Ancient Greek τίγρις (tígris), from Iranian",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Panthera tigris, a large predatory mammal of the cat family",
+    "tag": "animal"
+   }
+  ],
+  "word": "tiger"
+ },
+ "title": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Doublet of tilde, titer/titre, titlo, tittle, and titulus.",
+   "text": "Title is a doublet of tilde, tittle and titer."
+  },
+  "gloss": "The name of a book, film, painting or other work",
+  "myth": null,
+  "rev": 95588124,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=title&oldid=95588124",
+  "stages": [
+   {
+    "form": "titulus",
+    "lang": "Latin",
+    "meaning": "title, inscription",
+    "quote": "from Latin titulus (“title, inscription”)",
+    "relation": "origin"
+   },
+   {
+    "form": "titul",
+    "lang": "Old English",
+    "meaning": "title, heading, superscription",
+    "quote": "from Old English titul (“title, heading, superscription”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "title",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English title, titel",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Title starts with Latin titulus, a title or inscription. Old English had it as titul, used for a title, heading or superscription, and Middle English wrote it title or titel.",
+  "tags": [
+   {
+    "quote": "from Latin titulus (“title, inscription”)",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of tilde, titer/titre, titlo, tittle, and titulus.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "title"
+ },
+ "topic": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "An external local application or remedy, such as a plaster, a blister, etc.",
+   "text": "In an obsolete medical sense, a topic was a remedy applied to the outside of the body, such as a plaster."
+  },
+  "gloss": "A subject or theme; a general area of interest",
+  "myth": null,
+  "rev": 95588119,
+  "run": "bootstrap-01",
+  "shift": {
+   "from": "a place",
+   "to": "a subject or theme"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=topic&oldid=95588119",
+  "stages": [
+   {
+    "form": "τόπος",
+    "lang": "Ancient Greek",
+    "meaning": "a place",
+    "quote": "from τόπος (tópos, “a place”)",
+    "relation": "origin"
+   },
+   {
+    "form": "τοπικός",
+    "lang": "Ancient Greek",
+    "meaning": "pertaining to a place, local, pertaining to a common place, or topic, topical",
+    "quote": "from Ancient Greek τοπικός (topikós, “pertaining to a place, local, pertaining to a common place, or topic, topical”)",
+    "relation": "derived"
+   },
+   {
+    "form": "topica",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "From Latin topica",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "A topic is, at root, a place. Greek tópos, a place, gave topikós, used for what was local but also for what pertained to a common place or topic. Latin topica carried the word on toward English.",
+  "tags": [
+   {
+    "quote": "From Latin topica, from Ancient Greek τοπικός",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from τόπος (tópos, “a place”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "topic"
+ },
+ "trace": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "A small amount of rain, not enough to be measured.",
+   "text": "In meteorology, a trace is a small amount of rain that is not enough to be measured."
+  },
+  "gloss": "A mark left as a sign of passage of a person or animal",
+  "myth": null,
+  "rev": 95455187,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=trace&oldid=95455187",
+  "stages": [
+   {
+    "form": "trace",
+    "lang": "Old French",
+    "meaning": "an outline, track, trace",
+    "quote": "Old French trace (“an outline, track, trace”)",
+    "relation": "origin"
+   },
+   {
+    "form": "trace, traas",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English trace, traas",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Trace followed a short path into English. Old French trace meant \"an outline, track, trace\" and was itself formed from a verb. Middle English had it as both trace and traas.",
+  "tags": [
+   {
+    "quote": "From Middle English trace, traas, from Old French trace",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "trace"
+ },
+ "tragedy": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A drama in which the main character is brought to ruin",
+  "myth": null,
+  "rev": 93780434,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=tragedy&oldid=93780434",
+  "stages": [
+   {
+    "form": "τράγος",
+    "lang": "Ancient Greek",
+    "meaning": "male goat",
+    "quote": "from τράγος (trágos, “male goat”)",
+    "relation": "origin"
+   },
+   {
+    "form": "τραγῳδία",
+    "lang": "Ancient Greek",
+    "meaning": "epic play, tragedy",
+    "quote": "from the Ancient Greek τραγῳδία (tragōidía, “epic play, tragedy”)",
+    "relation": "compound"
+   },
+   {
+    "form": "tragoedia",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from the Latin tragoedia,",
+    "relation": "borrowed"
+   },
+   {
+    "form": "tragedie",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from the Old French tragedie,",
+    "relation": "borrowed"
+   },
+   {
+    "form": "tragedie",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From the Middle English tragedie,",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Take tragedy apart in Ancient Greek and you find a male goat, trágos, and a song, ōidḗ. Why a goat is uncertain: it is possibly a reference to the goat-satyrs of Dorian plays, or, according to Beekes, possibly to a goat given as a prize. The word came to English through Latin and Old French.",
+  "tags": [
+   {
+    "quote": "from the Old French tragedie, from the Latin tragoedia",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from τράγος (trágos, “male goat”) + ᾠδή (ōidḗ, “song”)",
+    "tag": "compound"
+   },
+   {
+    "quote": "τράγος (trágos, “male goat”)",
+    "tag": "animal"
+   }
+  ],
+  "word": "tragedy"
+ },
+ "traitor": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The general Old English word denoting \"traitor\" was lǣwa or lǣwend.",
+   "text": "The general Old English word for a traitor was lǣwa or lǣwend."
+  },
+  "gloss": "Someone who violates an allegiance and betrays their country",
+  "myth": null,
+  "rev": 95799419,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=traitor&oldid=95799419",
+  "stages": [
+   {
+    "form": "trāditor",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin trāditor",
+    "relation": "origin"
+   },
+   {
+    "form": "traïtor",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French traïtor",
+    "relation": "uncertain"
+   },
+   {
+    "form": "traitor",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English traitor, traitour, traytour",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Traitor runs from Latin trāditor through Old French traïtor into Middle English. It displaced the native word swike, from Old English swica, along with proditour and traditour, two rivals borrowed directly from Latin.",
+  "tags": [
+   {
+    "quote": "From Middle English traitor, traitour, traytour, from Old French traïtor",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of traditor and treason.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "traitor"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A food made of ground meat (or meat substitute) and seasoning, packed in a section of the animal's intestine, or in a similarly cylindrical shaped synthetic casing.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "sal",
+    "lang": "Latin",
+    "meaning": "salt",
+    "quote": "from sal (“salt”)",
+    "relation": "origin"
+   },
+   {
+    "form": "salsus",
+    "lang": "Latin",
+    "meaning": "salted",
+    "quote": "from Latin salsus (“salted”)",
+    "relation": "derived"
+   },
+   {
+    "form": "salsīcius",
+    "lang": "Late Latin",
+    "meaning": "seasoned with salt",
+    "quote": "derivative of Latin salsus (“salted”)",
+    "relation": "derived"
+   },
+   {
+    "form": "salsīcia",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin salsīcia",
+    "relation": "derived"
+   },
+   {
+    "form": "sausiche",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman sausiche",
+    "relation": "derived"
+   },
+   {
+    "form": "sawsiche",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From late Middle English sawsiche",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word sausage developed from late Middle English sawsiche, borrowed from Anglo-Norman sausiche. It derives from Late Latin salsīcia, a feminine form of salsīcius, meaning seasoned with salt. That adjective stems from Latin salsus, which means salted, ultimately coming from sal, the Latin word for salt.",
+  "tags": [
+   {
+    "quote": "A food made of ground meat",
+    "tag": "food"
+   },
+   {
+    "quote": "from Anglo-Norman sausiche",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of saucisse.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "sausage"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From late Middle English sawsiche, from Anglo-Norman sausiche (compare Norman saûciche), from Late Latin salsīcia (compare Spanish salchicha, Italian salsiccia, Sicilian sausizza), feminine of salsīcius (“seasoned with salt”), derivative of Latin salsus (“salted”), from sal (“salt”). More at salt. Doublet of saucisse. Displaced native Old English mearh.",
+  "rev": 95479312,
+  "rev_date": "2026-11-10",
+  "senses": "Noun: sausage (countable and uncountable, plural sausages)\nA food made of ground meat (or meat substitute) and seasoning, packed in a section of the animal's intestine, or in a similarly cylindrical shaped synthetic casing.\nAn individual item of this food.\nA sausage-shaped thing.\n(vulgar slang) A penis.\n(informal) A term of endearment.\n1991, Rich Pelley, \"Tilt\" (video game review) in Your Sinclair (issue 62, page 52)\n(military, archaic) A saucisse.\nA dachshund; sausage dog.\n(rhyming slang) Ellipsis of sausage roll (“the dole; unemployment”).\nVerb: sausage (third-person singular simple present sausages, present participle sausaging, simple past and past participle sausaged)\n(transitive) To squeeze (something) tightly into in a rolled or sausage-like form.\n(transitive) To squeeze (someone or something) into something tightly fitting.\n(transitive, with on) To fit snugly into.\n(transitive) To make into sausage.\n(transitive) To make sausage-like, especially to give the appearance of barely fitting into the casing or skin.\n(engineering) To form a sausage-like shape, with a non-uniform cross section.",
+  "url": "https://en.wiktionary.org/w/index.php?title=sausage&oldid=95479312",
+  "word": "sausage"
+ }
+}

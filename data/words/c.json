@@ -1,0 +1,716 @@
+{
+ "cardiac": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Pertaining to the heart.",
+  "myth": null,
+  "rev": 93778519,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=cardiac&oldid=93778519",
+  "stages": [
+   {
+    "form": "καρδία",
+    "lang": "Ancient Greek",
+    "meaning": "heart",
+    "quote": "from καρδία (kardía, “heart”)",
+    "relation": "origin"
+   },
+   {
+    "form": "καρδιακός",
+    "lang": "Ancient Greek",
+    "meaning": "relating to the heart",
+    "quote": "from Ancient Greek καρδιακός (kardiakós, “relating to the heart”)",
+    "relation": "derived"
+   },
+   {
+    "form": "cardiacus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin cardiacus",
+    "relation": "borrowed"
+   },
+   {
+    "form": "cardiaque",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French cardiaque / cardiacque",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Cardiac developed in English from Middle French cardiaque or cardiacque. Its lineage traces further back to Latin cardiacus and Ancient Greek καρδιακός, an adjective formed from καρδία, meaning heart.",
+  "tags": [
+   {
+    "quote": "From Middle French cardiaque / cardiacque",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Pertaining to the heart.",
+    "tag": "body"
+   },
+   {
+    "quote": "(biology, medicine) Pertaining to the heart.",
+    "tag": "medicine"
+   }
+  ],
+  "word": "cardiac"
+ },
+ "challenging": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Difficult, hard to do.",
+  "myth": null,
+  "rev": 93683981,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=challenging&oldid=93683981",
+  "stages": [
+   {
+    "form": "chalengynge",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English chalengynge",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The term stems from Middle English chalengynge. Morphologically, it is formed by attaching the suffix -ing to the base word challenge.",
+  "tags": [
+   {
+    "quote": "From Middle English chalengynge",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to challenge +‎ -ing.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "challenging"
+ },
+ "chew": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "also Latin gingīva (“gums”)",
+   "text": "Chew is related to Latin gingīva, the word for the gums."
+  },
+  "gloss": "To crush with the teeth by repeated closing and opening of the jaws",
+  "myth": null,
+  "rev": 95641675,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=chew&oldid=95641675",
+  "stages": [
+   {
+    "form": "*ǵyewh₁-",
+    "lang": "Proto-Indo-European",
+    "meaning": "not stated",
+    "quote": "from Proto-Indo-European *ǵyewh₁-",
+    "relation": "origin"
+   },
+   {
+    "form": "*kewwaną",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-Germanic *kewwaną",
+    "relation": "inherited"
+   },
+   {
+    "form": "*keuwan",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *keuwan",
+    "relation": "inherited"
+   },
+   {
+    "form": "ċēowan",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "from Old English ċēowan",
+    "relation": "inherited"
+   },
+   {
+    "form": "chewen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English chewen",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Chew comes down in a long line from Proto-Indo-European *ǵyewh₁-. It passed through Proto-Germanic and Proto-West Germanic to become Old English ċēowan, then Middle English chewen. Its relatives range from German kauen to Pashto žovạl, meaning to bite or gnaw.",
+  "tags": [
+   {
+    "quote": "From Middle English chewen, from Old English ċēowan, from Proto-West Germanic *keuwan",
+    "tag": "inherited"
+   }
+  ],
+  "word": "chew"
+ },
+ "ciao": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Hello, hi.",
+  "myth": {
+   "claim": "ciao is related to Vietnamese chào",
+   "quote": "Not related to Vietnamese chào (“hello, goodbye”).",
+   "truth": "it is not related to Vietnamese chào"
+  },
+  "rev": 95858199,
+  "run": "bootstrap-06",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=ciao&oldid=95858199",
+  "stages": [
+   {
+    "form": "*slověninъ",
+    "lang": "Proto-Slavic",
+    "meaning": "not stated",
+    "quote": "from Proto-Slavic *slověninъ",
+    "relation": "origin"
+   },
+   {
+    "form": "Sclavus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin Sclavus",
+    "relation": "derived"
+   },
+   {
+    "form": "sclavus",
+    "lang": "Medieval Latin",
+    "meaning": "Slav, slave",
+    "quote": "from Medieval Latin sclavus (“Slav, slave”)",
+    "relation": "derived"
+   },
+   {
+    "form": "s-ciao / s-ciavo",
+    "lang": "Venetan",
+    "meaning": "servant, slave",
+    "quote": "from Venetan s-ciao / s-ciavo (“servant, slave”)",
+    "relation": "derived"
+   },
+   {
+    "form": "ciao",
+    "lang": "Venetan",
+    "meaning": "hello, goodbye, your (humble) servant",
+    "quote": "from Venetan ciao (“hello, goodbye, your (humble) servant”)",
+    "relation": "derived"
+   },
+   {
+    "form": "ciao",
+    "lang": "Italian",
+    "meaning": "hello, goodbye",
+    "quote": "Borrowed from Italian ciao (“hello, goodbye”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "This greeting was borrowed from Italian ciao, which traces back to Venetan ciao meaning hello, goodbye, or your humble servant. That word developed from Venetan s-ciao or s-ciavo, meaning servant or slave, which comes from Medieval Latin sclavus. The source clarifies that it is not related to Vietnamese chào.",
+  "tags": [
+   {
+    "quote": "Borrowed from Italian ciao",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of Slav and slave.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "ciao"
+ },
+ "clamp": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A brace, band, or clasp for strengthening or holding things that are apart together.",
+  "myth": null,
+  "rev": 93684919,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=clamp&oldid=93684919",
+  "stages": [
+   {
+    "form": "*klampō",
+    "lang": "Proto-Germanic",
+    "meaning": "clamp, clasp, cramp",
+    "quote": "from Proto-Germanic *klampō (“clamp, clasp, cramp”)",
+    "relation": "origin"
+   },
+   {
+    "form": "clamp",
+    "lang": "Middle Dutch",
+    "meaning": "a clamp, hook",
+    "quote": "From Middle Dutch clamp, klampe (“a clamp, hook”)",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word clamp derives from Middle Dutch clamp or klampe, which meant a clamp or hook. This traces back to Proto-Germanic *klampō, meaning clamp, clasp, or cramp, which is related to Proto-West Germanic *klammjan.",
+  "tags": [
+   {
+    "quote": "From Middle Dutch clamp, klampe (“a clamp, hook”)",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "clamp"
+ },
+ "clause": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A group of words that contains a subject and a verb.",
+  "myth": null,
+  "rev": 95672158,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=clause&oldid=95672158",
+  "stages": [
+   {
+    "form": "claudere",
+    "lang": "Latin",
+    "meaning": "to shut, close",
+    "quote": "claudere (“to shut, close”)",
+    "relation": "origin"
+   },
+   {
+    "form": "clausus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin clausus",
+    "relation": "derived"
+   },
+   {
+    "form": "clausa",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "Medieval Latin clausa",
+    "relation": "derived"
+   },
+   {
+    "form": "clause",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "Old French clause",
+    "relation": "borrowed"
+   },
+   {
+    "form": "clause",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English clause",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Clause comes from Middle English clause or claus, borrowed from Old French clause. It originates from Medieval Latin clausa, derived from Latin clausus, which is the past participle of claudere, meaning to shut or close.",
+  "tags": [
+   {
+    "quote": "See close, its doublet.",
+    "tag": "doublet"
+   }
+  ],
+  "word": "clause"
+ },
+ "communicate": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "16th century",
+   "quote": "[from 16th c.]"
+  },
+  "fun_fact": {
+   "quote": "To receive the bread and wine at a celebration of the Eucharist",
+   "text": "In Christianity, to communicate can mean to receive the bread and wine at the Eucharist."
+  },
+  "gloss": "To impart or transmit information or knowledge to someone; to make known",
+  "myth": null,
+  "rev": 93685801,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=communicate&oldid=93685801",
+  "stages": [
+   {
+    "form": "commūnis",
+    "lang": "Latin",
+    "meaning": "common",
+    "quote": "from commūnis (“common”) +‎ -icō",
+    "relation": "origin"
+   },
+   {
+    "form": "commūnicō",
+    "lang": "Latin",
+    "meaning": "share, impart; make common",
+    "quote": "commūnicō (“share, impart; make common”)",
+    "relation": "affixed"
+   }
+  ],
+  "status": "attested",
+  "story": "To communicate is, at its root, to make something common. English adapted the word from the past participial stem of Latin commūnicō, meaning to share, impart or make common, and added the verb ending -ate. The Latin verb was itself built on commūnis, meaning common.",
+  "tags": [
+   {
+    "quote": "Adapted borrowing of Latin",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "-ate (verb-forming suffix)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "communicate"
+ },
+ "conclusion": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete) An experiment",
+   "text": "In an obsolete sense, a conclusion could be an experiment."
+  },
+  "gloss": "The end, finish, close or last part of something",
+  "myth": null,
+  "rev": 91352575,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=conclusion&oldid=91352575",
+  "stages": [
+   {
+    "form": "*kleh₂u-",
+    "lang": "Proto-Indo-European",
+    "meaning": "key, hook, nail",
+    "quote": "ultimately from Proto-Indo-European *kleh₂u- (“key, hook, nail”)",
+    "relation": "origin"
+   },
+   {
+    "form": "claudō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from con- +‎ claudō",
+    "relation": "derived"
+   },
+   {
+    "form": "conclūdere",
+    "lang": "Latin",
+    "meaning": "to conclude",
+    "quote": "conclūdere (“to conclude”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "conclūsiō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from Latin conclūsiō",
+    "relation": "derived"
+   },
+   {
+    "form": "conclusion",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "borrowed from Old French conclusion",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "Behind every conclusion lies an ancient bit of hardware: a Proto-Indo-European root meaning key, hook or nail. It is the ultimate source of Latin claudō, which joined con- to make conclūdere, to conclude. The noun conclūsiō then passed through Old French into Middle English.",
+  "tags": [
+   {
+    "quote": "borrowed from Old French conclusion",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from con- +‎ claudō",
+    "tag": "affixed"
+   }
+  ],
+  "word": "conclusion"
+ },
+ "confident": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete, derogatory) Forward, impudent.",
+   "text": "Calling someone confident could once be an insult: an obsolete, derogatory sense meant forward or impudent."
+  },
+  "gloss": "Very sure of something; self-assured",
+  "myth": null,
+  "rev": 93686068,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=confident&oldid=93686068",
+  "stages": [
+   {
+    "form": "confidere",
+    "lang": "Latin",
+    "meaning": "to trust fully, confide",
+    "quote": "present participle of confidere (“to trust fully, confide”)",
+    "relation": "origin"
+   },
+   {
+    "form": "confidens",
+    "lang": "Latin",
+    "meaning": "confident, i.e. self-confident, in a good or bad sense, bold, daring, audacious, impudent",
+    "quote": "from Latin confidens (“confident, i.e. self-confident, in a good or bad sense, bold, daring, audacious, impudent”)",
+    "relation": "derived"
+   },
+   {
+    "form": "confident",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "From Middle French confident, from Latin",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Confident came through Middle French from Latin confidens, the present participle of confidere, to trust fully. The Latin word described self-confidence in a good or bad sense, running from bold and daring to audacious and impudent.",
+  "tags": [
+   {
+    "quote": "From Middle French confident",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "confident"
+ },
+ "confirm": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(Singlish, Manglish) For sure, definitely.",
+   "text": "In Singlish and Manglish, confirm can be an adverb meaning \"for sure\" or \"definitely\"."
+  },
+  "gloss": "To strengthen; to make firm or resolute",
+  "myth": null,
+  "rev": 93686125,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=confirm&oldid=93686125",
+  "stages": [
+   {
+    "form": "firmus",
+    "lang": "Latin",
+    "meaning": "firm",
+    "quote": "from firmus (“firm”)",
+    "relation": "origin"
+   },
+   {
+    "form": "firmāre",
+    "lang": "Latin",
+    "meaning": "to make firm",
+    "quote": "firmāre (“to make firm”)",
+    "relation": "derived"
+   },
+   {
+    "form": "cōnfirmāre",
+    "lang": "Latin",
+    "meaning": "to make firm, strengthen, establish",
+    "quote": "from Latin cōnfirmāre (“to make firm, strengthen, establish”)",
+    "relation": "affixed"
+   },
+   {
+    "form": "confermer",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French confermer",
+    "relation": "inherited"
+   },
+   {
+    "form": "confirmen",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English confirmen, confermen",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "To confirm something is, at root, to firm it up. Latin joined con-, meaning together, to a verb meaning to make firm, itself built on firmus. The result passed through Old French into Middle English.",
+  "tags": [
+   {
+    "quote": "from con- (“together”) + firmāre (“to make firm”)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "from Old French confermer",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "confirm"
+ },
+ "constable": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "An elected head of a parish (also known as a connétable)",
+   "text": "In the Channel Islands, a constable is the elected head of a parish, also called a connétable."
+  },
+  "gloss": "A holder of the lowest rank in most Commonwealth police forces",
+  "myth": null,
+  "rev": 94754702,
+  "run": "bootstrap-03",
+  "shift": {
+   "from": "officer of the stables",
+   "to": "police officer of the lowest rank"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=constable&oldid=94754702",
+  "stages": [
+   {
+    "form": "comes stabulī",
+    "lang": "Latin",
+    "meaning": "officer of the stables",
+    "quote": "from Latin comes stabulī (“officer of the stables”)",
+    "relation": "origin"
+   },
+   {
+    "form": "conestable",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French conestable, from Latin",
+    "relation": "inherited"
+   },
+   {
+    "form": "constable, cunstable, constabil, connestable, cunestable",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English constable, cunstable, constabil, connestable, cunestable",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The constable began in the stables: Latin comes stabulī meant officer of the stables. The title became Old French conestable and then entered Middle English in several spellings. In the Middle Ages it could name an officer of a noble court, usually a senior army commander, while today it marks the lowest rank in most Commonwealth police forces.",
+  "tags": [
+   {
+    "quote": "from Old French conestable",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "Doublet of connétable.",
+    "tag": "doublet"
+   },
+   {
+    "quote": "from Latin comes stabulī (“officer of the stables”)",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "constable"
+ },
+ "cottage": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Slang sense “public toilet” from 19th century, due to resemblance.",
+   "text": "From the 19th century, cottage was also slang for a public toilet, because of the resemblance."
+  },
+  "gloss": "A small house",
+  "myth": null,
+  "rev": 92755241,
+  "run": "bootstrap-03",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=cottage&oldid=92755241",
+  "stages": [
+   {
+    "form": "*kota",
+    "lang": "Proto-Finno-Ugric/Proto-Uralic",
+    "meaning": "hut, tent",
+    "quote": "possibly borrowed from Proto-Finno-Ugric/Proto-Uralic *kota (“hut, tent”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*kutą",
+    "lang": "Proto-Germanic",
+    "meaning": "shed",
+    "quote": "from Proto-Germanic *kutą, *kuta- (“shed”), probably of non-Indo-European origin",
+    "relation": "uncertain"
+   },
+   {
+    "form": "kot",
+    "lang": "Old Norse",
+    "meaning": "not stated",
+    "quote": "from Old Norse kot",
+    "relation": "inherited"
+   },
+   {
+    "form": "cot",
+    "lang": "Old Northern French",
+    "meaning": "cottage, hut",
+    "quote": "from Old Northern French cot, cote (“cottage, hut”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "cotage",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman cotage and Medieval Latin cotagium",
+    "relation": "affixed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Cottage joins Old Northern French cot, a hut, with -age, here meaning surrounding property. The hut came from Old Norse kot, from a Proto-Germanic word for a shed that is probably not Indo-European. It was possibly borrowed from a Proto-Finno-Ugric or Proto-Uralic word for a hut or tent, though the source also suggests comparing Dutch and English hut.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman cotage and Medieval Latin cotagium",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "cot, cote (“cottage, hut”) + -age (“surrounding property”)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "cottage"
+ },
+ "culture": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "The arts, customs, lifestyles, background, and habits that characterize humankind, or a particular society or nation.",
+  "myth": null,
+  "rev": 95870682,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=culture&oldid=95870682",
+  "stages": [
+   {
+    "form": "*kʷel-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to move; to turn (around)",
+    "quote": "*kʷel- (“to move; to turn (around)”)",
+    "relation": "origin"
+   },
+   {
+    "form": "colō",
+    "lang": "Latin",
+    "meaning": "till, cultivate, to grow, worship",
+    "quote": "colō (“till, cultivate, to grow, worship”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "cultus",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "cultus, perfect passive participle of colō",
+    "relation": "derived"
+   },
+   {
+    "form": "cultūra",
+    "lang": "Latin",
+    "meaning": "cultivation; culture",
+    "quote": "cultūra (“cultivation; culture”), from cultus",
+    "relation": "derived"
+   },
+   {
+    "form": "culture",
+    "lang": "Middle French",
+    "meaning": "cultivation; culture",
+    "quote": "Middle French culture (“cultivation; culture”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Culture comes from Middle French culture, meaning cultivation or culture. This traces to Latin cultūra, which comes from cultus, the perfect passive participle of colō (till, cultivate, grow, worship). The Latin verb ultimate derives from Proto-Indo-European *kʷel-, meaning to move or to turn around.",
+  "tags": [
+   {
+    "quote": "From Middle French culture",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "culture"
+ }
+}

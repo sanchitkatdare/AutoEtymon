@@ -1,0 +1,290 @@
+{
+ "witty": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Clever; amusingly ingenious.",
+  "myth": null,
+  "rev": 92401126,
+  "run": "bootstrap-05",
+  "shift": {
+   "from": "Wise, having good judgement",
+   "to": "Clever; amusingly ingenious"
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=witty&oldid=92401126",
+  "stages": [
+   {
+    "form": "*witagaz",
+    "lang": "Proto-Germanic",
+    "meaning": "knowing, wise, clever",
+    "quote": "from Proto-Germanic *witagaz, *wītagaz (“knowing, wise, clever”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*witīg",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *witīg, *witag",
+    "relation": "inherited"
+   },
+   {
+    "form": "wittiġ",
+    "lang": "Old English",
+    "meaning": "clever, wise",
+    "quote": "from Old English wittiġ, witiġ, ġewittiġ (“clever, wise”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "witty",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English witty, witti",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word witty traces back to the Proto-Germanic adjective *witagaz or *wītagaz, meaning knowing, wise, or clever. It was inherited by Old English as wittiġ or witiġ, and passed into Middle English before developing into modern English witty.",
+  "tags": [
+   {
+    "quote": "From Middle English witty, witti, from Old English wittiġ",
+    "tag": "inherited"
+   },
+   {
+    "quote": "(obsolete) Wise, having good judgement.",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "witty"
+ },
+ "wooden": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1530s",
+   "quote": "Dates from 1530s"
+  },
+  "fun_fact": {
+   "quote": "As if made of wood; moving awkwardly, or speaking with dull lack of emotion.",
+   "text": "Wooden can also describe a person who moves awkwardly or speaks with dull lack of emotion."
+  },
+  "gloss": "Made of wood",
+  "myth": null,
+  "rev": 95739346,
+  "run": "bootstrap-02",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=wooden&oldid=95739346",
+  "stages": [
+   {
+    "form": "wood",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "From wood +‎ -en.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "English built this one plainly, by adding the ending -en to wood. Dating from the 1530s, it gradually pushed aside an older word, treen, which meant \"made from a tree\" and went back to Old English triewen.",
+  "tags": [
+   {
+    "quote": "From wood +‎ -en.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "wooden"
+ },
+ "world": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": {
+   "quote": "from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”)",
+   "text": "The Proto-Germanic root for world literally translates to age or era of man."
+  },
+  "gloss": "The subjective human experience, regarded collectively; human collective existence.",
+  "myth": null,
+  "rev": 95801343,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=world&oldid=95801343",
+  "stages": [
+   {
+    "form": "*weraldiz",
+    "lang": "Proto-Germanic",
+    "meaning": "lifetime, human existence, world",
+    "quote": "from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*weraldi",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "from Proto-West Germanic *weraldi",
+    "relation": "inherited"
+   },
+   {
+    "form": "weorold",
+    "lang": "Old English",
+    "meaning": "world",
+    "quote": "from Old English weorold (“world”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "world",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English world",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes from Middle English world, from Old English weorold. It derives from Proto-West Germanic *weraldi, from Proto-Germanic *weraldiz, which literally meant age or era of man. It combined elements equivalent to wer (man) and eld (age), eventually eclipsing the Middle English word mounde.",
+  "tags": [
+   {
+    "quote": "From Middle English world, from Old English weorold",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to wer (“man”) +‎ eld (“age”).",
+    "tag": "compound"
+   }
+  ],
+  "word": "world"
+ },
+ "worthless": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Having no worth or use; without value.",
+  "myth": null,
+  "rev": 92056096,
+  "run": "bootstrap-05",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=worthless&oldid=92056096",
+  "stages": [
+   {
+    "form": "weorþlēas",
+    "lang": "Old English",
+    "meaning": "worthless",
+    "quote": "from Old English weorþlēas (“worthless”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*worthles",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English *worthles",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes from Middle English *worthles, which was inherited from Old English weorþlēas. It is a compound formed from the components worth and -less.",
+  "tags": [
+   {
+    "quote": "From Middle English *worthles, from Old English weorþlēas",
+    "tag": "inherited"
+   },
+   {
+    "quote": "equivalent to worth +‎ -less.",
+    "tag": "affixed"
+   }
+  ],
+  "word": "worthless"
+ },
+ "wretched": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Characterized by or feeling deep affliction or distress; very miserable.",
+  "myth": null,
+  "rev": 93595715,
+  "run": "bootstrap-04",
+  "shift": {
+   "from": "an exile, outcast",
+   "to": "Characterized by or feeling deep affliction or distress; very miserable."
+  },
+  "source_url": "https://en.wiktionary.org/w/index.php?title=wretched&oldid=93595715",
+  "stages": [
+   {
+    "form": "*wreg-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to follow, track; to hunt",
+    "quote": "Proto-Indo-European *wreg- (“to follow, track; to hunt”)",
+    "relation": "origin"
+   },
+   {
+    "form": "wreċċa",
+    "lang": "Old English",
+    "meaning": "an exile, outcast",
+    "quote": "Old English wreċċa (“an exile, outcast”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecc",
+    "lang": "Late Old English",
+    "meaning": "not stated",
+    "quote": "Late Old English wrecc",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecche",
+    "lang": "Middle English",
+    "meaning": "miserable, unfortunate, unhappy",
+    "quote": "wrecche",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecched",
+    "lang": "Middle English",
+    "meaning": "miserable, unfortunate, unhappy",
+    "quote": "Middle English wrecched",
+    "relation": "affixed"
+   }
+  ],
+  "status": "attested",
+  "story": "This word traces back to a Proto-Indo-European root meaning to follow, track, or hunt. In Old English, it yielded wreċċa, an exile or outcast. That gave rise to the Middle English base word wrecche, which was combined with the adjective suffix -ed.",
+  "tags": [
+   {
+    "quote": "suffix forming adjectives",
+    "tag": "affixed"
+   }
+  ],
+  "word": "wretched"
+ },
+ "wuss": {
+  "added": "2026-11-28",
+  "first_use": {
+   "label": "1976-1981, US college slang",
+   "quote": "1976–1981 in US college slang."
+  },
+  "fun_fact": {
+   "quote": "John's a wuss.",
+   "text": "A 1976 Campus Slang typescript from the University of North Carolina at Chapel Hill includes the line \"John's a wuss.\""
+  },
+  "gloss": "A weak, ineffectual, cowardly, or timid person",
+  "myth": null,
+  "rev": 94595655,
+  "run": "bootstrap-01",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=wuss&oldid=94595655",
+  "stages": [
+   {
+    "form": "wussy",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "Perhaps abbreviated from wussy, or blend of wimp and puss.",
+    "relation": "origin"
+   }
+  ],
+  "status": "disputed",
+  "story": "Wuss came out of US college slang between 1976 and 1981. It is perhaps a shortening of the earlier wussy, or else a blend of wimp and puss.",
+  "tags": [
+   {
+    "quote": "Perhaps abbreviated from wussy",
+    "tag": "clipping"
+   },
+   {
+    "quote": "blend of wimp and puss",
+    "tag": "blend"
+   }
+  ],
+  "word": "wuss"
+ }
+}
