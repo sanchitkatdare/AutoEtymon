@@ -485,6 +485,37 @@
   ],
   "word": "relative"
  },
+ "reporter": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Someone or something that reports.",
+  "myth": null,
+  "rev": 95563716,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=reporter&oldid=95563716",
+  "stages": [
+   {
+    "form": "reporteur",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French reporteur",
+    "relation": "origin"
+   },
+   {
+    "form": "reportour",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English reportour",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The term derives from Middle English reportour, coming from Old French reporteur. It is equivalent to report combined with the suffix -er.",
+  "tags": [],
+  "word": "reporter"
+ },
  "represent": {
   "added": "2026-11-28",
   "first_use": null,

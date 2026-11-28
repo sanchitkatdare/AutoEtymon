@@ -427,6 +427,58 @@
   ],
   "word": "error"
  },
+ "eternal": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Lasting forever; unending.",
+  "myth": null,
+  "rev": 95709109,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=eternal&oldid=95709109",
+  "stages": [
+   {
+    "form": "aevum",
+    "lang": "Latin",
+    "meaning": "age",
+    "quote": "from aevum (“age”)",
+    "relation": "origin"
+   },
+   {
+    "form": "aeternus",
+    "lang": "Latin",
+    "meaning": "eternal",
+    "quote": "from Latin aeternus (“eternal”)",
+    "relation": "derived"
+   },
+   {
+    "form": "aeternālis",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin aeternālis",
+    "relation": "derived"
+   },
+   {
+    "form": "eternal",
+    "lang": "Old French",
+    "meaning": "not stated",
+    "quote": "from Old French eternal",
+    "relation": "borrowed"
+   },
+   {
+    "form": "eternal",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English eternal",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word entered Middle English from Old French eternal. This originated from Late Latin aeternalis, which came from Latin aeternus, meaning eternal. The root of aeternus is aevum, meaning age.",
+  "tags": [],
+  "word": "eternal"
+ },
  "ethical": {
   "added": "2026-11-28",
   "first_use": null,

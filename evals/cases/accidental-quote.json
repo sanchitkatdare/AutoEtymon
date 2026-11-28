@@ -1,0 +1,45 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Pertaining to accident and not essence; thus, inessential; incidental; secondary.",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "accidēntālis",
+    "lang": "Late Latin",
+    "meaning": "not stated",
+    "quote": "from Late Latin accidēntālis",
+    "relation": "origin"
+   },
+   {
+    "form": "accidental",
+    "lang": "Middle French",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman accidentel, Middle French accidentel, accidental",
+    "relation": "borrowed"
+   },
+   {
+    "form": "accidental",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English accidental",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes via Middle English accidental from Anglo-Norman accidentel, Middle French accidentel, and accidental. Their ultimate source is Late Latin accidentalis, which corresponds to accident combined with the suffix -al.",
+  "tags": [],
+  "word": "accidental"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "From Middle English accidental, from Anglo-Norman accidentel, Middle French accidentel, accidental, and their source, Late Latin accidēntālis; corresponding to accident +‎ -al.",
+  "rev": 93127425,
+  "rev_date": "2026-09-30",
+  "senses": "Adjective: accidental (comparative more accidental, superlative most accidental)\n Pertaining to accident and not essence; thus, inessential; incidental; secondary. [from 14th c.]\nHyponym: instantial\n(philosophy) Nonessential to something's inherent nature (especially in Aristotelian thought). [from 14th c.]\n (music) Adjusted by one or two semitones, in temporary departure from the key signature. [from 16th c.]\n Occurring sometimes, by chance; occasional. [from 16th c.]\n Happening by chance, or unexpectedly; taking place not according to the usual course of things; by accident, unintentional. [from 16th c.]\n (geometry) Being a double point with two distinct tangent planes in 4-dimensional projective spa\nNoun: accidental (plural accidentals)\nA property which is not essential; a nonessential; anything happening accidentally.\n(painting, plural only) Those fortuitous effects produced by luminous rays falling on certain objects so that some parts stand forth in abnormal brightness and other parts are cast into a deep shadow.\n(music) A sharp, flat, or natural, occurring not at the commencement of a piece of music as the signature, but before a particular note.\nPart of a text that has a mainly structural purpose, such as spelling, punctuation, or capitalization.\nCoordinate term: substantive",
+  "url": "https://en.wiktionary.org/w/index.php?title=accidental&oldid=93127425",
+  "word": "accidental"
+ }
+}

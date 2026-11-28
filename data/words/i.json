@@ -1,4 +1,42 @@
 {
+ "identify": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "To establish the identity of someone or something.",
+  "myth": null,
+  "rev": 95865354,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=identify&oldid=95865354",
+  "stages": [
+   {
+    "form": "identicus",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "from Medieval Latin identicus",
+    "relation": "origin"
+   },
+   {
+    "form": "faciō",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin faciō",
+    "relation": "compound"
+   },
+   {
+    "form": "identifier",
+    "lang": "French",
+    "meaning": "not stated",
+    "quote": "From French identifier",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The English verb derives from French identifier. The French term combines Medieval Latin identicus and Latin facio.",
+  "tags": [],
+  "word": "identify"
+ },
  "immature": {
   "added": "2026-11-28",
   "first_use": {

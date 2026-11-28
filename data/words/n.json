@@ -1,0 +1,61 @@
+{
+ "needle": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A long, thin, sharp implement usually for piercing as in sewing, embroidery, acupuncture, tattooing",
+  "myth": null,
+  "rev": 95707451,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=needle&oldid=95707451",
+  "stages": [
+   {
+    "form": "*(s)neh₁-",
+    "lang": "Proto-Indo-European",
+    "meaning": "to spin, twist",
+    "quote": "Proto-Indo-European *(s)neh₁- (“to spin, twist”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*neh₁-tleh₂",
+    "lang": "pre-Germanic",
+    "meaning": "not stated",
+    "quote": "pre-Germanic *neh₁-tleh₂",
+    "relation": "derived"
+   },
+   {
+    "form": "*nēþlō",
+    "lang": "Proto-Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-Germanic *nēþlō",
+    "relation": "derived"
+   },
+   {
+    "form": "*nāþlu",
+    "lang": "Proto-West Germanic",
+    "meaning": "not stated",
+    "quote": "Proto-West Germanic *nāþlu",
+    "relation": "inherited"
+   },
+   {
+    "form": "nǣdl",
+    "lang": "Old English",
+    "meaning": "not stated",
+    "quote": "Old English nǣdl",
+    "relation": "inherited"
+   },
+   {
+    "form": "nedle",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "Middle English nedle",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word traces through Middle English nedle and Old English nǣdl. Going further back, it descends from Proto-West Germanic *nāþlu and Proto-Germanic *nēþlō, originating from pre-Germanic *neh₁-tleh₂. Ultimately, it goes back to the Proto-Indo-European root *(s)neh₁-, meaning to spin or twist.",
+  "tags": [],
+  "word": "needle"
+ }
+}

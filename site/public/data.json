@@ -25,16 +25,25 @@
   "date": 1,
   "form": 1,
   "lang": 2,
-  "quote": 5,
-  "schema": 7,
+  "quote": 6,
+  "schema": 8,
   "status": 3
  },
  "lessons": [],
- "proposals": [],
+ "proposals": [
+  {
+   "cause": "Exceeding the gloss length limit and introducing minor alterations when copying quotes.",
+   "expected_effect": "All glosses will meet length constraints and quotes will match the source text exactly.",
+   "failures_seen": 2,
+   "lesson": "Ensure glosses remain strictly under the character limit and quotes are copied verbatim from the source text.",
+   "run": "2026-W48-2",
+   "status": "pending"
+  }
+ ],
  "registry": {
   "active": {
    "judge": "gemini-3.8-flash",
-   "writer": "gemini-3.6-flash"
+   "writer": "gemini-3.5-flash-lite"
   },
   "auditions": {
    "judge": {
@@ -51,6 +60,13 @@
     }
    },
    "writer": {
+    "gemini-3.5-flash-lite": {
+     "date": "2026-11-28",
+     "detail": "5 of 6 entries passed the Guard",
+     "passed": true,
+     "prompt": "61f8c6fa1e7e",
+     "score": 0.833
+    },
     "gemini-3.6-flash": {
      "date": "2026-11-28",
      "detail": "4 of 6 entries passed the Guard",
@@ -143,6 +159,31 @@
     "date": "2026-11-28T18:29",
     "kind": "skipped",
     "text": "gemini-4-hydrogen as judge: status 503"
+   },
+   {
+    "date": "2026-11-28T18:32",
+    "kind": "skipped",
+    "text": "gemini-4-hydrogen as writer: free quota used up"
+   },
+   {
+    "date": "2026-11-28T18:32",
+    "kind": "skipped",
+    "text": "gemini-3.6-flash as writer: free quota used up"
+   },
+   {
+    "date": "2026-11-28T18:33",
+    "kind": "audition",
+    "text": "gemini-3.5-flash-lite as writer: passed, 5 of 6 entries passed the Guard"
+   },
+   {
+    "date": "2026-11-28T18:33",
+    "kind": "skipped",
+    "text": "gemini-4-hydrogen as judge: status 503"
+   },
+   {
+    "date": "2026-11-28T18:34",
+    "kind": "switch",
+    "text": "writer: gemini-3.6-flash to gemini-3.5-flash-lite"
    }
   ],
   "free": {
@@ -684,6 +725,152 @@
    ],
    "started": "2026-11-28T18:28:22",
    "total_words": 200
+  },
+  {
+   "date": "2026-11-28",
+   "held": [],
+   "id": "2026-W48-2",
+   "kind": "weekly",
+   "model": "gemini-3.5-flash-lite + gemini-3.8-flash",
+   "problems": [],
+   "promoted": true,
+   "score": {
+    "accepted": 7,
+    "agent_calls": 4,
+    "agent_seconds": 454.7,
+    "cost_usd": 0,
+    "first_pass": 5,
+    "held": 0,
+    "tokens_in": 8915,
+    "tokens_out": 3701,
+    "violations": {
+     "quote": 1,
+     "schema": 1
+    },
+    "words": 7
+   },
+   "spans": [
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [
+      429
+     ],
+     "model": "gemini-4-hydrogen",
+     "ok": false,
+     "retries": 0,
+     "seconds": 0.3,
+     "start": 1795908766.6,
+     "tokens_in": 0,
+     "tokens_out": 0
+    },
+    {
+     "agent": "ping",
+     "cost_usd": 0,
+     "errors": [
+      429
+     ],
+     "model": "gemini-3.6-flash",
+     "ok": false,
+     "retries": 0,
+     "seconds": 6.9,
+     "start": 1795908766.8,
+     "tokens_in": 0,
+     "tokens_out": 0
+    },
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "retries": 0,
+     "seconds": 18.4,
+     "start": 1795908773.8,
+     "tokens_in": 2386,
+     "tokens_out": 2478
+    },
+    {
+     "agent": "skeptic",
+     "cost_usd": 0,
+     "errors": [
+      503,
+      503
+     ],
+     "model": "gemini-4-hydrogen",
+     "ok": false,
+     "retries": 1,
+     "seconds": 15.6,
+     "start": 1795908792.2,
+     "tokens_in": 0,
+     "tokens_out": 0
+    },
+    {
+     "agent": "ping",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.8-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 75.7,
+     "start": 1795908807.8,
+     "tokens_in": 10,
+     "tokens_out": 6
+    },
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "retries": 0,
+     "seconds": 13.1,
+     "start": 1795908918.9,
+     "tokens_in": 2492,
+     "tokens_out": 2602
+    },
+    {
+     "agent": "skeptic",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.8-flash",
+     "ok": true,
+     "retries": 0,
+     "seconds": 138.2,
+     "start": 1795908932.0,
+     "tokens_in": 2665,
+     "tokens_out": 149
+    },
+    {
+     "agent": "etymologist",
+     "cost_usd": 0,
+     "errors": [],
+     "model": "gemini-3.5-flash-lite",
+     "ok": true,
+     "retries": 0,
+     "seconds": 2.7,
+     "start": 1795909070.2,
+     "tokens_in": 2150,
+     "tokens_out": 882
+    },
+    {
+     "agent": "skeptic",
+     "cost_usd": 0,
+     "errors": [
+      503,
+      503
+     ],
+     "model": "gemini-3.8-flash",
+     "ok": true,
+     "retries": 2,
+     "seconds": 300.7,
+     "start": 1795909072.9,
+     "tokens_in": 1608,
+     "tokens_out": 68
+    }
+   ],
+   "started": "2026-11-28T18:32:43",
+   "total_words": 207
   }
  ],
  "tag_groups": {
@@ -739,6 +926,17 @@
   },
   {
    "agent": "etymologist",
+   "calls": 3,
+   "failed": 0,
+   "model": "gemini-3.5-flash-lite",
+   "p50": 13.1,
+   "p95": 18.4,
+   "retries": 0,
+   "tokens_in": 7028,
+   "tokens_out": 5962
+  },
+  {
+   "agent": "etymologist",
    "calls": 21,
    "failed": 1,
    "model": "gemini-3.6-flash",
@@ -761,10 +959,10 @@
   },
   {
    "agent": "etymologist",
-   "calls": 2,
-   "failed": 2,
+   "calls": 3,
+   "failed": 3,
    "model": "gemini-4-hydrogen",
-   "p50": 15.6,
+   "p50": 15.5,
    "p95": 15.6,
    "retries": 2,
    "tokens_in": 0,
@@ -772,8 +970,8 @@
   },
   {
    "agent": "ping",
-   "calls": 1,
-   "failed": 0,
+   "calls": 2,
+   "failed": 1,
    "model": "gemini-3.6-flash",
    "p50": 7.8,
    "p95": 7.8,
@@ -783,14 +981,14 @@
   },
   {
    "agent": "ping",
-   "calls": 1,
+   "calls": 2,
    "failed": 0,
    "model": "gemini-3.8-flash",
-   "p50": 50.8,
-   "p95": 50.8,
+   "p50": 75.7,
+   "p95": 75.7,
    "retries": 0,
-   "tokens_in": 10,
-   "tokens_out": 6
+   "tokens_in": 20,
+   "tokens_out": 12
   },
   {
    "agent": "skeptic",
@@ -816,23 +1014,23 @@
   },
   {
    "agent": "skeptic",
-   "calls": 4,
+   "calls": 6,
    "failed": 0,
    "model": "gemini-3.8-flash",
    "p50": 177.7,
-   "p95": 243.5,
-   "retries": 0,
-   "tokens_in": 24801,
-   "tokens_out": 2419
+   "p95": 300.7,
+   "retries": 2,
+   "tokens_in": 29074,
+   "tokens_out": 2636
   },
   {
    "agent": "skeptic",
-   "calls": 2,
-   "failed": 2,
+   "calls": 3,
+   "failed": 3,
    "model": "gemini-4-hydrogen",
-   "p50": 21.6,
+   "p50": 15.6,
    "p95": 21.6,
-   "retries": 2,
+   "retries": 3,
    "tokens_in": 0,
    "tokens_out": 0
   }
@@ -889,6 +1087,63 @@
     }
    ],
    "word": "abandoned"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
+   "gloss": "Pertaining to accident and not essence; thus, inessential; incidental; secondary.",
+   "myth": null,
+   "relatives": [],
+   "rev": 93127425,
+   "rev_date": "2026-09-30",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From Middle English accidental, from Anglo-Norman accidentel, Middle French accidentel, accidental, and their source, Late Latin accidēntālis; corresponding to accident +‎ -al.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=accidental&oldid=93127425",
+   "stages": [
+    {
+     "form": "accidēntālis",
+     "lang": "Late Latin",
+     "meaning": "not stated",
+     "quote": "Late Latin accidēntālis",
+     "relation": "origin"
+    },
+    {
+     "form": "accidental",
+     "lang": "Middle French",
+     "meaning": "not stated",
+     "quote": "Middle French accidentel, accidental",
+     "relation": "borrowed"
+    },
+    {
+     "form": "accidental",
+     "lang": "Middle English",
+     "meaning": "not stated",
+     "quote": "Middle English accidental",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The word comes via Middle English accidental from Anglo-Norman accidentel, Middle French accidentel, accidental, and their source, Late Latin accidēntālis. It corresponds to accident combined with the suffix -al.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'from Late Latin accidēntālis'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "accidental"
   },
   {
    "added": "2026-11-28",
@@ -4885,6 +5140,68 @@
   {
    "added": "2026-11-28",
    "first_use": null,
+   "fun_fact": null,
+   "gloss": "Lasting forever; unending.",
+   "myth": null,
+   "relatives": [],
+   "rev": 95709109,
+   "rev_date": "2026-11-19",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From Middle English eternal, from Old French eternal, from Late Latin aeternālis, from Latin aeternus (“eternal”), from aevum (“age”). Displaced native Old English ēċe.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=eternal&oldid=95709109",
+   "stages": [
+    {
+     "form": "aevum",
+     "lang": "Latin",
+     "meaning": "age",
+     "quote": "from aevum (“age”)",
+     "relation": "origin"
+    },
+    {
+     "form": "aeternus",
+     "lang": "Latin",
+     "meaning": "eternal",
+     "quote": "from Latin aeternus (“eternal”)",
+     "relation": "derived"
+    },
+    {
+     "form": "aeternālis",
+     "lang": "Late Latin",
+     "meaning": "not stated",
+     "quote": "from Late Latin aeternālis",
+     "relation": "derived"
+    },
+    {
+     "form": "eternal",
+     "lang": "Old French",
+     "meaning": "not stated",
+     "quote": "from Old French eternal",
+     "relation": "borrowed"
+    },
+    {
+     "form": "eternal",
+     "lang": "Middle English",
+     "meaning": "not stated",
+     "quote": "From Middle English eternal",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The word entered Middle English from Old French eternal. This originated from Late Latin aeternalis, which came from Latin aeternus, meaning eternal. The root of aeternus is aevum, meaning age.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "eternal"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
    "fun_fact": {
     "quote": "An ethical drug, one only dispensed on the prescription of a physician.",
     "text": "An ethical drug is one dispensed only on a physician's prescription."
@@ -6354,6 +6671,54 @@
     }
    ],
    "word": "hustle"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
+   "gloss": "To establish the identity of someone or something.",
+   "myth": null,
+   "relatives": [],
+   "rev": 95865354,
+   "rev_date": "2026-11-27",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From French identifier, from Medieval Latin identicus + Latin faciō.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=identify&oldid=95865354",
+   "stages": [
+    {
+     "form": "identicus",
+     "lang": "Medieval Latin",
+     "meaning": "not stated",
+     "quote": "from Medieval Latin identicus",
+     "relation": "origin"
+    },
+    {
+     "form": "faciō",
+     "lang": "Latin",
+     "meaning": "not stated",
+     "quote": "Latin faciō",
+     "relation": "compound"
+    },
+    {
+     "form": "identifier",
+     "lang": "French",
+     "meaning": "not stated",
+     "quote": "From French identifier",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The English verb derives from French identifier. The French term combines Medieval Latin identicus and Latin facio.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "identify"
   },
   {
    "added": "2026-11-28",
@@ -8183,6 +8548,84 @@
    "added": "2026-11-28",
    "first_use": null,
    "fun_fact": null,
+   "gloss": "A long, thin, sharp implement usually for piercing as in sewing, embroidery, acupuncture, tattooing",
+   "myth": null,
+   "relatives": [],
+   "rev": 95707451,
+   "rev_date": "2026-11-18",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From Middle English nedle, from Old English nǣdl, from Proto-West Germanic *nāþlu, from Proto-Germanic *nēþlō, from pre-Germanic *neh₁-tleh₂, from Proto-Indo-European *(s)neh₁- (“to spin, twist”).",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=needle&oldid=95707451",
+   "stages": [
+    {
+     "form": "*(s)neh₁-",
+     "lang": "Proto-Indo-European",
+     "meaning": "to spin, twist",
+     "quote": "Proto-Indo-European *(s)neh₁- (“to spin, twist”)",
+     "relation": "origin"
+    },
+    {
+     "form": "*neh₁-tleh₂",
+     "lang": "pre-Germanic",
+     "meaning": "not stated",
+     "quote": "pre-Germanic *neh₁-tleh₂",
+     "relation": "derived"
+    },
+    {
+     "form": "*nēþlō",
+     "lang": "Proto-Germanic",
+     "meaning": "not stated",
+     "quote": "Proto-Germanic *nēþlō",
+     "relation": "derived"
+    },
+    {
+     "form": "*nāþlu",
+     "lang": "Proto-West Germanic",
+     "meaning": "not stated",
+     "quote": "Proto-West Germanic *nāþlu",
+     "relation": "inherited"
+    },
+    {
+     "form": "nǣdl",
+     "lang": "Old English",
+     "meaning": "not stated",
+     "quote": "Old English nǣdl",
+     "relation": "inherited"
+    },
+    {
+     "form": "nedle",
+     "lang": "Middle English",
+     "meaning": "not stated",
+     "quote": "Middle English nedle",
+     "relation": "inherited"
+    }
+   ],
+   "status": "attested",
+   "story": "The word traces through Middle English nedle and Old English nǣdl. Going further back, it descends from Proto-West Germanic *nāþlu and Proto-Germanic *nēþlō, originating from pre-Germanic *neh₁-tleh₂. Ultimately, it goes back to the Proto-Indo-European root *(s)neh₁-, meaning to spin or twist.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 148 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "needle"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
    "gloss": "A chamber used for baking or heating.",
    "myth": null,
    "relatives": [],
@@ -8905,6 +9348,61 @@
     }
    ],
    "word": "pose"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
+   "gloss": "Previous caution or care; caution previously employed to prevent misfortune or to secure good.",
+   "myth": null,
+   "relatives": [],
+   "rev": 92643434,
+   "rev_date": "2026-09-12",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From French précaution, Latin praecautio, from praecavere, praecautum (“to guard against beforehand”); prae (“before”) + cavere (“be on one's guard”). See pre-, and caution.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=precaution&oldid=92643434",
+   "stages": [
+    {
+     "form": "cavere",
+     "lang": "Latin",
+     "meaning": "be on one's guard",
+     "quote": "cavere (“be on one's guard”)",
+     "relation": "origin"
+    },
+    {
+     "form": "praecavere",
+     "lang": "Latin",
+     "meaning": "to guard against beforehand",
+     "quote": "from praecavere, praecautum (“to guard against beforehand”)",
+     "relation": "compound"
+    },
+    {
+     "form": "praecautio",
+     "lang": "Latin",
+     "meaning": "not stated",
+     "quote": "Latin praecautio",
+     "relation": "derived"
+    },
+    {
+     "form": "précaution",
+     "lang": "French",
+     "meaning": "not stated",
+     "quote": "From French précaution",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The term comes from French precaution and Latin praecautio. These stem from the verb praecavere or praecautum, meaning to guard against beforehand. This verb is formed from prae, meaning before, and cavere, meaning be on one's guard.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "precaution"
   },
   {
    "added": "2026-11-28",
@@ -9923,6 +10421,47 @@
    "added": "2026-11-28",
    "first_use": null,
    "fun_fact": null,
+   "gloss": "Someone or something that reports.",
+   "myth": null,
+   "relatives": [],
+   "rev": 95563716,
+   "rev_date": "2026-11-12",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From Middle English reportour, from Old French reporteur; equivalent to report +‎ -er.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=reporter&oldid=95563716",
+   "stages": [
+    {
+     "form": "reporteur",
+     "lang": "Old French",
+     "meaning": "not stated",
+     "quote": "from Old French reporteur",
+     "relation": "origin"
+    },
+    {
+     "form": "reportour",
+     "lang": "Middle English",
+     "meaning": "not stated",
+     "quote": "From Middle English reportour",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The term derives from Middle English reportour, coming from Old French reporteur. It is equivalent to report combined with the suffix -er.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "reporter"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
    "gloss": "To present again or anew; to present by means of something standing in the place of.",
    "myth": null,
    "relatives": [],
@@ -10653,6 +11192,68 @@
     }
    ],
    "word": "scoop"
+  },
+  {
+   "added": "2026-11-28",
+   "first_use": null,
+   "fun_fact": null,
+   "gloss": "A set of things next to each other in a set order; a series.",
+   "myth": null,
+   "relatives": [],
+   "rev": 93721566,
+   "rev_date": "2026-10-19",
+   "run": "2026-W48-2",
+   "shift": null,
+   "source_text": "From Middle English sequence, from Old French sequence (“a sequence of cards, answering verses”), from Late Latin sequentia (“a following”), from Latin sequēns (“following”), from sequī (“to follow”); see sequent.",
+   "source_url": "https://en.wiktionary.org/w/index.php?title=sequence&oldid=93721566",
+   "stages": [
+    {
+     "form": "sequī",
+     "lang": "Latin",
+     "meaning": "to follow",
+     "quote": "from sequī (“to follow”)",
+     "relation": "origin"
+    },
+    {
+     "form": "sequēns",
+     "lang": "Latin",
+     "meaning": "following",
+     "quote": "from Latin sequēns (“following”)",
+     "relation": "derived"
+    },
+    {
+     "form": "sequentia",
+     "lang": "Late Latin",
+     "meaning": "a following",
+     "quote": "from Late Latin sequentia (“a following”)",
+     "relation": "derived"
+    },
+    {
+     "form": "sequence",
+     "lang": "Old French",
+     "meaning": "a sequence of cards, answering verses",
+     "quote": "from Old French sequence (“a sequence of cards, answering verses”)",
+     "relation": "borrowed"
+    },
+    {
+     "form": "sequence",
+     "lang": "Middle English",
+     "meaning": "not stated",
+     "quote": "From Middle English sequence",
+     "relation": "borrowed"
+    }
+   ],
+   "status": "attested",
+   "story": "The word comes from Middle English sequence, tracing back to Old French sequence. This derived from Late Latin sequentia, meaning a following. Further back, it stems from Latin sequens, meaning following, ultimately rooted in sequi, meaning to follow.",
+   "tag_names": [],
+   "tags": [],
+   "trace": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "word": "sequence"
   },
   {
    "added": "2026-11-28",

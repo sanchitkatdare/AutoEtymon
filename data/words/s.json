@@ -224,6 +224,58 @@
   ],
   "word": "scoop"
  },
+ "sequence": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "A set of things next to each other in a set order; a series.",
+  "myth": null,
+  "rev": 93721566,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=sequence&oldid=93721566",
+  "stages": [
+   {
+    "form": "sequī",
+    "lang": "Latin",
+    "meaning": "to follow",
+    "quote": "from sequī (“to follow”)",
+    "relation": "origin"
+   },
+   {
+    "form": "sequēns",
+    "lang": "Latin",
+    "meaning": "following",
+    "quote": "from Latin sequēns (“following”)",
+    "relation": "derived"
+   },
+   {
+    "form": "sequentia",
+    "lang": "Late Latin",
+    "meaning": "a following",
+    "quote": "from Late Latin sequentia (“a following”)",
+    "relation": "derived"
+   },
+   {
+    "form": "sequence",
+    "lang": "Old French",
+    "meaning": "a sequence of cards, answering verses",
+    "quote": "from Old French sequence (“a sequence of cards, answering verses”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "sequence",
+    "lang": "Middle English",
+    "meaning": "not stated",
+    "quote": "From Middle English sequence",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The word comes from Middle English sequence, tracing back to Old French sequence. This derived from Late Latin sequentia, meaning a following. Further back, it stems from Latin sequens, meaning following, ultimately rooted in sequi, meaning to follow.",
+  "tags": [],
+  "word": "sequence"
+ },
  "shepherd": {
   "added": "2026-11-28",
   "first_use": null,

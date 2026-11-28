@@ -1,0 +1,288 @@
+{
+ "carry": {},
+ "date": "2026-11-28",
+ "deferred": [],
+ "id": "2026-W48-2",
+ "kind": "weekly",
+ "model": "gemini-3.5-flash-lite + gemini-3.8-flash",
+ "models": {
+  "judge": "gemini-3.8-flash",
+  "writer": "gemini-3.5-flash-lite"
+ },
+ "problems": [],
+ "promoted": true,
+ "prompt": "61f8c6fa1e7e",
+ "score": {
+  "accepted": 7,
+  "agent_calls": 4,
+  "agent_seconds": 454.7,
+  "cost_usd": 0,
+  "first_pass": 5,
+  "held": 0,
+  "tokens_in": 8915,
+  "tokens_out": 3701,
+  "violations": {
+   "quote": 1,
+   "schema": 1
+  },
+  "words": 7
+ },
+ "spans": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    429
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 0,
+   "seconds": 0.3,
+   "start": 1795908766.6,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [
+    429
+   ],
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "retries": 0,
+   "seconds": 6.9,
+   "start": 1795908766.8,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 18.4,
+   "start": 1795908773.8,
+   "tokens_in": 2386,
+   "tokens_out": 2478
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 15.6,
+   "start": 1795908792.2,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 75.7,
+   "start": 1795908807.8,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.1,
+   "start": 1795908918.9,
+   "tokens_in": 2492,
+   "tokens_out": 2602
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 138.2,
+   "start": 1795908932.0,
+   "tokens_in": 2665,
+   "tokens_out": 149
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 2.7,
+   "start": 1795909070.2,
+   "tokens_in": 2150,
+   "tokens_out": 882
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 2,
+   "seconds": 300.7,
+   "start": 1795909072.9,
+   "tokens_in": 1608,
+   "tokens_out": 68
+  }
+ ],
+ "started": "2026-11-28T18:32:43",
+ "total_words": 207,
+ "traces": {
+  "accidental": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'from Late Latin accidēntālis'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "eternal": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "identify": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "needle": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 148 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "precaution": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "reporter": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sequence": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.1,
+   "start": 1795908918.9,
+   "tokens_in": 2492,
+   "tokens_out": 2602
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 138.2,
+   "start": 1795908932.0,
+   "tokens_in": 2665,
+   "tokens_out": 149
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 2.7,
+   "start": 1795909070.2,
+   "tokens_in": 2150,
+   "tokens_out": 882
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 2,
+   "seconds": 300.7,
+   "start": 1795909072.9,
+   "tokens_in": 1608,
+   "tokens_out": 68
+  }
+ ]
+}

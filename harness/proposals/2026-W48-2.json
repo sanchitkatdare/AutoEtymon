@@ -1,0 +1,8 @@
+{
+ "cause": "Exceeding the gloss length limit and introducing minor alterations when copying quotes.",
+ "expected_effect": "All glosses will meet length constraints and quotes will match the source text exactly.",
+ "failures_seen": 2,
+ "lesson": "Ensure glosses remain strictly under the character limit and quotes are copied verbatim from the source text.",
+ "run": "2026-W48-2",
+ "status": "pending"
+}

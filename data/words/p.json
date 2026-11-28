@@ -499,6 +499,51 @@
   ],
   "word": "pose"
  },
+ "precaution": {
+  "added": "2026-11-28",
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Previous caution or care; caution previously employed to prevent misfortune or to secure good.",
+  "myth": null,
+  "rev": 92643434,
+  "run": "2026-W48-2",
+  "shift": null,
+  "source_url": "https://en.wiktionary.org/w/index.php?title=precaution&oldid=92643434",
+  "stages": [
+   {
+    "form": "cavere",
+    "lang": "Latin",
+    "meaning": "be on one's guard",
+    "quote": "cavere (“be on one's guard”)",
+    "relation": "origin"
+   },
+   {
+    "form": "praecavere",
+    "lang": "Latin",
+    "meaning": "to guard against beforehand",
+    "quote": "from praecavere, praecautum (“to guard against beforehand”)",
+    "relation": "compound"
+   },
+   {
+    "form": "praecautio",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin praecautio",
+    "relation": "derived"
+   },
+   {
+    "form": "précaution",
+    "lang": "French",
+    "meaning": "not stated",
+    "quote": "From French précaution",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "The term comes from French precaution and Latin praecautio. These stem from the verb praecavere or praecautum, meaning to guard against beforehand. This verb is formed from prae, meaning before, and cavere, meaning be on one's guard.",
+  "tags": [],
+  "word": "precaution"
+ },
  "principal": {
   "added": "2026-11-28",
   "first_use": null,
