@@ -1,20 +1,28 @@
 """The loop: Scout, Etymologist, Guard, Skeptic, Examiner, Librarian, Coach."""
 import datetime as dt
-import tempfile
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 
-from . import agents, examiner, guard, scout, store
+from . import agents, examiner, guard, models, scout, store
 
-ATTEMPTS, BATCH, WORKERS, ROUNDS = 3, 8, 4, 3
+ATTEMPTS, BATCH, ROUNDS = 3, 8, 3
 
 
 def ingest(words, sources):
-    """Run the agent loop on one batch. Return (accepted, traces, usage list)."""
-    pending, accepted, usage = list(words), {}, []
-    traces = {w: {"attempts": [], "result": "held"} for w in words}
-    feedback = {}
+    """Like _ingest. If the free quota ends, unfinished words are deferred, not held."""
+    accepted, traces, usage = {}, {w: {"attempts": [], "result": "held"} for w in words}, []
+    try:
+        _ingest(words, sources, accepted, traces, usage)
+    except agents.QuotaError as exc:
+        print(f"Quota: {agents.reason(exc)}", flush=True)
+        for trace in traces.values():
+            if trace["result"] != "accepted":
+                trace["result"] = "deferred"
+    return accepted, traces, usage
+
+
+def _ingest(words, sources, accepted, traces, usage):
+    """Run the agent loop on one batch. Fill accepted, traces and usage."""
+    pending, feedback = list(words), {}
     for _ in range(ATTEMPTS):
         if not pending:
             break
@@ -22,10 +30,10 @@ def ingest(words, sources):
             data, used = agents.etymologist([sources[w] for w in pending], feedback)
         except agents.AgentError as exc:
             for word in pending:
-                traces[word]["attempts"].append({"stage": "etymologist", "problems": [{"code": "agent", "detail": str(exc)}]})
+                traces[word]["attempts"].append({"stage": "etymologist", "problems": [{"code": "agent", "detail": agents.reason(exc)}]})
             continue
-        usage.append({"agent": "etymologist", **used})
-        entries = {e["word"]: e for e in data["entries"]}
+        usage.append(used)
+        entries = {e["word"]: e for e in data["entries"] if isinstance(e, dict) and isinstance(e.get("word"), str)}
         clean = []
         for word in pending:
             entry = entries.get(word)
@@ -40,9 +48,9 @@ def ingest(words, sources):
         if clean:
             try:
                 verdicts, used = agents.skeptic([(w, sources[w], entries[w]) for w in clean])
-                usage.append({"agent": "skeptic", **used})
+                usage.append(used)
             except agents.AgentError as exc:
-                verdicts = {w: {"supported": False, "problem": f"skeptic failed: {exc}"} for w in clean}
+                verdicts = {w: {"supported": False, "problem": f"skeptic failed: {agents.reason(exc)}"} for w in clean}
             for word in clean:
                 verdict = verdicts.get(word, {"supported": False, "problem": "no verdict"})
                 if verdict["supported"]:
@@ -54,25 +62,20 @@ def ingest(words, sources):
                     problems = [{"code": "unsupported", "detail": verdict["problem"]}]
                     traces[word]["attempts"].append({"stage": "skeptic", "problems": problems})
                     feedback[word] = {"entry": entries[word], "problems": problems}
-    return accepted, traces, usage
 
 
 def promote(new, existing, run_id):
-    """Librarian: stage, examine, then move. All or nothing."""
+    """Librarian: stage in memory, examine, then write. A failed check writes nothing."""
     clash = set(new) & set(existing)
     if clash:
         raise SystemExit(f"overwrite rejected: {sorted(clash)}")
-    sources = store.read_all(store.SOURCES)
+    sources = store.entries(store.SOURCES)
     stamp = {"run": run_id, "added": dt.date.today().isoformat()}
     staged = {w: {**e, **stamp, "rev": sources[w]["rev"], "source_url": sources[w]["url"]} for w, e in new.items()}
     problems = examiner.examine({**existing, **staged}, sources) + examiner.replay(store.read_all(store.CASES))
     if problems:
         return problems
-    with tempfile.TemporaryDirectory(dir=store.ROOT / "data", prefix=".staging-") as folder:
-        for word, entry in staged.items():
-            store.write(Path(folder) / f"{word}.json", entry)
-        for word in staged:
-            (Path(folder) / f"{word}.json").replace(store.WORDS / f"{word}.json")
+    store.put(store.WORDS, staged)
     return []
 
 
@@ -81,35 +84,44 @@ def scorecard(traces, usage):
     first = sum(1 for t in traces.values() if t["attempts"] and t["attempts"][0]["stage"] == "accepted")
     done = sum(1 for t in traces.values() if t["result"] == "accepted")
     codes = Counter(p["code"] for a in attempts for p in a["problems"])
-    return {"words": len(traces), "first_pass": first, "accepted": done, "held": len(traces) - done,
+    return {"words": len(traces), "first_pass": first, "accepted": done, "held": sum(t["result"] == "held" for t in traces.values()),
             "violations": dict(codes), "cost_usd": round(sum(u["cost_usd"] for u in usage), 4),
             "tokens_in": sum(u["tokens_in"] for u in usage), "tokens_out": sum(u["tokens_out"] for u in usage),
             "agent_seconds": round(sum(u["seconds"] for u in usage), 1), "agent_calls": len(usage)}
 
 
-def execute(run_id, kind, target, budget):
+def execute(run_id, kind, target):
     """Accept words, then promote them together. A weekly run needs exactly `target` words."""
-    existing = store.read_all(store.WORDS)
+    agents.spans.clear()
+    started = dt.datetime.now().isoformat(timespec="seconds")
+    chosen = models.select()
+    existing = store.entries(store.WORDS)
     held_before = {w for r in store.read_all(store.RUNS).values() for w, t in r["traces"].items() if t["result"] == "held"}
     accepted, traces, usage, problems = {}, {}, [], []
     for _ in range(ROUNDS):
         need = target - len(accepted)
-        if need <= 0 or sum(u["cost_usd"] for u in usage) > budget:
+        if need <= 0:
             break
         words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces))
         sources = {w: scout.fetch(w) for w in words}
         batches = [words[i:i + BATCH] for i in range(0, len(words), BATCH)]
-        with ThreadPoolExecutor(WORKERS) as pool:
-            for got, trace, used in pool.map(lambda b: ingest(b, sources), batches):
-                accepted.update(got)
-                traces.update(trace)
-                usage += used
-        print(f"{len(accepted)}/{target} accepted, {sum(u['cost_usd'] for u in usage):.2f} USD", flush=True)
+        for batch in batches:
+            got, trace, used = ingest(batch, sources)
+            accepted.update(got)
+            traces.update(trace)
+            usage += used
+            print(f"{len(accepted)}/{target} accepted", flush=True)
+            if any(t["result"] == "deferred" for t in trace.values()):
+                break
+        if any(t["result"] == "deferred" for t in traces.values()):
+            break
     if len(accepted) < target and (kind == "weekly" or not accepted):
         problems = [f"only {len(accepted)} of {target} words passed"]
     else:
         problems = promote(accepted, existing, run_id)
-    record = {"id": run_id, "kind": kind, "date": dt.date.today().isoformat(), "model": agents.MODEL,
+    record = {"id": run_id, "kind": kind, "date": dt.date.today().isoformat(), "model": " + ".join(chosen[r] for r in ("writer", "judge")), "models": chosen,
+              "started": started, "spans": agents.spans[:], "prompt": models.fingerprint("writer"),
+              "deferred": sorted(w for w, t in traces.items() if t["result"] == "deferred"),
               "promoted": not problems, "problems": problems, "traces": traces, "usage": usage,
               "score": scorecard(traces, usage), "total_words": len(existing) + (0 if problems else len(accepted))}
     store.write(store.RUNS / f"{run_id}.json", record)

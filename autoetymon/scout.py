@@ -78,9 +78,9 @@ def qualifies(etymology, senses):
 
 def fetch(word):
     """Return the pinned source. Fetch it once only. None if the word does not qualify."""
-    path = store.SOURCES / f"{word}.json"
-    if path.exists():
-        return store.read(path)
+    pinned = store.entries(store.SOURCES).get(word)
+    if pinned:
+        return pinned
     page = api(action="query", prop="extracts|revisions", explaintext=1, rvprop="ids|timestamp",
                titles=word)["query"]["pages"][0]
     time.sleep(DELAY)
@@ -91,7 +91,7 @@ def fetch(word):
     source = {"word": word, "rev": revision["revid"], "rev_date": revision["timestamp"][:10],
               "url": f"https://en.wiktionary.org/w/index.php?title={word}&oldid={revision['revid']}",
               "etymology": parsed[0], "senses": parsed[1]}
-    store.write(path, source)
+    store.put(store.SOURCES, {word: source})
     return source
 
 

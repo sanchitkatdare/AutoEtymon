@@ -33,12 +33,12 @@ def _opt(schema):
 
 
 ENTRY = _obj(
-    word={"type": "string"}, gloss=_text("gloss"), story=_text("story"), status={"enum": STATUS},
+    word={"type": "string"}, gloss=_text("gloss"), story=_text("story"), status={"type": "string", "enum": STATUS},
     stages={"type": "array", "maxItems": 12, "items": _obj(
-        lang=_text("lang"), form=_text("form"), meaning=_text("meaning"), relation={"enum": RELATIONS},
+        lang=_text("lang"), form=_text("form"), meaning=_text("meaning"), relation={"type": "string", "enum": RELATIONS},
         quote=_text("quote"))},
     first_use=_opt(_obj(label=_text("label"), quote=_text("quote"))),
-    tags={"type": "array", "maxItems": 8, "items": _obj(tag={"enum": TAGS}, quote=_text("quote"))},
+    tags={"type": "array", "maxItems": 8, "items": _obj(tag={"type": "string", "enum": TAGS}, quote=_text("quote"))},
     myth=_opt(_obj(claim=_text("claim"), truth=_text("truth"), quote=_text("quote"))),
     shift=_opt(_obj(**{"from": _text("from"), "to": _text("to")})),
     fun_fact=_opt(_obj(text=_text("text"), quote=_text("quote"))),
@@ -58,7 +58,7 @@ def schema_errors(value, schema, path="entry"):
         return [] if any(not o for o in options) else options[0]
     if "enum" in schema:
         return [] if value in schema["enum"] else [f"{path}: {value!r} is not allowed"]
-    kind = {"object": dict, "array": list, "string": str, "null": type(None)}[schema["type"]]
+    kind = {"object": dict, "array": list, "string": str, "null": type(None), "boolean": bool}[schema["type"]]
     if not isinstance(value, kind):
         return [f"{path}: expected {schema['type']}"]
     errors = []

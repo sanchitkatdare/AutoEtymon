@@ -1,11 +1,15 @@
 import copy
+import datetime
+import io
 import json
+import random
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest import mock
 
-from autoetymon import agents, examiner, guard, run, scout, store
+from autoetymon import agents, examiner, guard, models, run, scout, store
 
 SOURCE = {"word": "salary", "rev": 1, "url": "u", "rev_date": "2026-01-01",
           "etymology": "From Middle English salarie, from Latin salārium (“wages”), from sal (“salt”). A commonly cited "
@@ -109,7 +113,7 @@ class LoopTest(unittest.TestCase):
         patch.start()
         self.addCleanup(patch.stop)
         self.addCleanup(self.tmp.cleanup)
-        store.write(store.SOURCES / "salary.json", SOURCE)
+        store.put(store.SOURCES, {"salary": SOURCE})
 
     USED = {"cost_usd": 0.1, "tokens_in": 1, "tokens_out": 1, "seconds": 1}
 
@@ -134,7 +138,7 @@ class LoopTest(unittest.TestCase):
         self.assertTrue(run.promote({"salary": stage(form="nope")}, {}, "r"))
         self.assertEqual(list(store.WORDS.glob("*")), [])
         self.assertEqual(run.promote({"salary": ENTRY}, {}, "r"), [])
-        self.assertTrue((store.WORDS / "salary.json").exists())
+        self.assertIn("salary", store.entries(store.WORDS))
 
     def test_no_overwrite(self):
         with self.assertRaises(SystemExit):
@@ -155,21 +159,172 @@ class LoopTest(unittest.TestCase):
 
 
 class AgentTest(unittest.TestCase):
-    def test_agent_has_no_tools_and_usage_is_whitelisted(self):
-        reply = json.dumps({"structured_output": {"a": 1}, "session_id": "secret", "usage": {}, "total_cost_usd": 0.1})
-        with mock.patch("subprocess.run", return_value=mock.Mock(stdout=reply)) as spawned, \
-             mock.patch.dict("os.environ", {"AUTOETYMON_ALLOW_CLAUDE": "1"}):
-            _, usage = agents.call("s", "p", {})
-        command = spawned.call_args[0][0]
-        self.assertEqual(command[command.index("--tools") + 1], "")
-        self.assertIn("--safe-mode", command)
-        self.assertEqual(set(usage), {"cost_usd", "tokens_in", "tokens_out", "seconds"})
+    REPLY = {"id": "secret", "status": "completed", "usage": {"total_input_tokens": 5}, "steps": [
+        {"type": "thought", "summary": []}, {"type": "model_output", "content": [{"type": "text", "text": "{\"a\": 1}"}]}]}
 
-    def test_model_calls_are_off_by_default(self):
-        with mock.patch.dict("os.environ", clear=True), mock.patch("subprocess.run") as spawned:
-            with self.assertRaises(SystemExit):
-                agents.call("s", "p", {})
-        spawned.assert_not_called()
+    def test_no_tools_no_storage_and_usage_is_whitelisted(self):
+        with mock.patch.object(agents, "_post", return_value=self.REPLY) as post, mock.patch.object(agents, "key"), \
+             mock.patch.object(store, "read", return_value={"free": {"gemini-9-flash": {}}}):
+            data, usage = agents.call("x", "gemini-9-flash", "s", "p", {})
+        body = post.call_args[0][0]
+        self.assertNotIn("tools", body)
+        self.assertIs(body["store"], False)
+        self.assertEqual(data, {"a": 1})
+        self.assertEqual(set(usage), {"agent", "model", "start", "ok", "cost_usd", "tokens_in", "tokens_out", "seconds", "retries", "errors"})
+
+    def test_paid_models_are_refused(self):
+        with mock.patch.object(agents, "_post") as post, self.assertRaises(SystemExit), \
+             mock.patch.object(store, "read", return_value={"free": {"gemini-9-flash": {}}}):
+            agents.call("x", "gemini-4-carbon", "s", "p", {})
+        post.assert_not_called()
+
+    def test_daily_quota_stops_and_hides_the_key(self):
+        error = urllib.error.HTTPError("u", 429, "m", {}, io.BytesIO(b"GenerateRequestsPerDay for KEY123"))
+        with mock.patch("urllib.request.urlopen", side_effect=error), mock.patch.object(agents, "GAP", 0), \
+             self.assertRaises(agents.QuotaError) as caught:
+            agents._post({}, "KEY123")
+        self.assertNotIn("KEY123", str(caught.exception))
+
+    def test_quota_defers_words(self):
+        with mock.patch.object(agents, "etymologist", side_effect=agents.QuotaError("x")):
+            accepted, traces, _ = run.ingest(["salary"], {"salary": SOURCE})
+        self.assertEqual((accepted, traces["salary"]["result"]), ({}, "deferred"))
+
+
+class ShardTest(unittest.TestCase):
+    def test_split_names(self):
+        self.assertEqual(store.split("s", ["sand", "sell", "sing", "sure"]), ["sa-se", "sf-sz"])
+        self.assertTrue(all(store.covers("sa-se", w) for w in ("sand", "sell")))
+
+    def test_every_word_is_kept_and_found(self):
+        rng = random.Random(1)
+        words = sorted({"".join(rng.choices("abst", [6, 1, 1, 8], k=5)) + c for c in "abcxyz" for _ in range(80)})
+        rng.shuffle(words)
+        with tempfile.TemporaryDirectory() as folder:
+            for i in range(0, len(words), 7):
+                store.put(folder, {w: {"w": w} for w in words[i:i + 7]})
+                self.assertEqual(set(store.entries(folder)), set(words[:i + 7]))
+            self.assertLessEqual(max(len(x) for x in store.shards(folder).values()), store.MAX)
+
+    def test_adding_words_leaves_other_shards_alone(self):
+        with tempfile.TemporaryDirectory() as folder:
+            store.put(folder, {w: 1 for w in ("bake", "cart")})
+            before = (Path(folder) / "c.json").stat().st_mtime_ns
+            store.put(folder, {f"b{chr(97 + i)}{c}x": 1 for i in range(20) for c in "ab"})
+            self.assertEqual((Path(folder) / "c.json").stat().st_mtime_ns, before)
+            self.assertFalse((Path(folder) / "b.json").exists())
+
+    def test_misplaced_word_is_an_error(self):
+        with tempfile.TemporaryDirectory() as folder:
+            store.write(Path(folder) / "a.json", {"bake": 1})
+            with self.assertRaises(ValueError):
+                store.entries(folder)
+
+
+PRICES = """# Prices
+## New  {% id="a" %}
+  *[`gemini-9-flash`](/x)*
+{% tab title="Standard" %}
+  * Feature
+  * Free Tier
+  * Paid Tier
+
+  ---
+
+  * Input price
+  * Free of charge
+  * $1
+
+  ---
+
+  * Output price (including thinking tokens)
+  * Free of charge
+  * $2
+{% /tab %}
+## Half  {% id="b" %}
+  *[`gemini-9-argon`](/x)*
+{% tab title="Standard" %}
+  * Feature
+  * Free Tier
+  * Paid Tier
+
+  ---
+
+  * Input price
+  * Free of charge
+  * $1
+
+  ---
+
+  * Output price
+  * Not available
+  * $2
+{% /tab %}
+"""
+DATES = """
+  ---
+
+  * `gemini-9-flash`
+  * November 1, 2026
+  * %s
+  *
+
+  ---
+"""
+
+
+class ModelTest(unittest.TestCase):
+    def setUp(self):
+        self.registry = {"checked": None, "free": {}, "auditions": {"writer": {}, "judge": {}}, "active": {}, "events": []}
+        for patch in (mock.patch.object(agents, "key", return_value="k"), mock.patch("builtins.print")):
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def refresh(self, listed=("gemini-9-flash", "gemini-9-argon"), pricing=PRICES, shutdown="No shutdown date announced"):
+        listing = json.dumps({"models": [{"name": "models/" + n} for n in listed]})
+        with mock.patch.object(models, "_page", side_effect=[listing, pricing, DATES % shutdown]):
+            models.refresh(self.registry)
+        return set(self.registry["free"])
+
+    def test_only_fully_free_models(self):
+        self.assertEqual(self.refresh(), {"gemini-9-flash"})
+
+    def test_removed_or_expiring_models_retire(self):
+        self.refresh()
+        soon = datetime.date.today() + datetime.timedelta(days=5)
+        self.assertEqual(self.refresh(shutdown=soon.strftime("%B %-d, %Y")), set())
+        self.assertEqual(self.registry["events"][-1]["kind"], "retired")
+        self.assertEqual(self.refresh(listed=("gemini-8-flash",)), set())
+
+    def test_unreadable_prices_fail_closed(self):
+        with self.assertRaises(SystemExit):
+            self.refresh(pricing="new layout")
+
+    def select(self, fail=(), down=()):
+        self.registry["free"] = {m: {"shutdown": None} for m in ("gemini-9-flash", "gemini-9-flash-lite", "gemini-10-flash")}
+
+        def audition(role, model):
+            write.assert_called()  # agents.call() needs the saved free list
+            if model in down:
+                raise agents.AgentError("Gemini status 503: busy")
+            return {"score": 0.0 if model in fail else 1.0, "detail": "d"}
+        with mock.patch.object(models, "load", return_value=self.registry), mock.patch.object(models, "refresh"), \
+             mock.patch.object(models, "fingerprint", return_value="p"), mock.patch.object(models, "audition", audition), \
+             mock.patch.object(store, "write") as write, mock.patch.dict(agents.active), mock.patch.object(agents, "ping"):
+            return models.select()
+
+    def test_newest_model_wins_and_roles_differ(self):
+        self.assertEqual(self.select(), {"writer": "gemini-10-flash", "judge": "gemini-9-flash"})
+        self.assertIn("switch", [e["kind"] for e in self.registry["events"]])
+
+    def test_failed_or_overloaded_model_is_skipped(self):
+        self.assertEqual(self.select(fail=["gemini-10-flash"])["writer"], "gemini-9-flash")
+        self.registry["auditions"] = {"writer": {}, "judge": {}}
+        self.assertEqual(self.select(down=["gemini-10-flash"])["writer"], "gemini-9-flash")
+
+    def test_no_model_stops(self):
+        with self.assertRaises(SystemExit):
+            self.select(down=["gemini-10-flash", "gemini-9-flash", "gemini-9-flash-lite"])
 
 
 if __name__ == "__main__":

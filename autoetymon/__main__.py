@@ -4,45 +4,31 @@ import re
 import subprocess
 import sys
 
-from . import agents, examiner, publish, run, scout, store
+from . import agents, examiner, models, publish, run, scout, store
 
 
 def check():
-    problems = examiner.examine(store.read_all(store.WORDS), store.read_all(store.SOURCES))
+    problems = examiner.examine(store.entries(store.WORDS), store.entries(store.SOURCES))
     problems += examiner.replay(store.read_all(store.CASES))
     # Privacy scan of everything that can become public.
-    private = re.compile(r"/Users/|/home/\w|/private/tmp|[\w.+-]+@[\w-]+\.[a-z]{2,}|sk-ant-|session_id\W{1,6}[0-9a-f]{8}-|-----BEGIN")
+    private = re.compile(r"/Users/|/home/\w|/private/tmp|[\w.+-]+@[\w-]+\.[a-z]{2,}|sk-ant-|AIza[\w-]{20}|AQ\.[\w-]{20}|GEMINI_API_KEY=\w|session_id\W{1,6}[0-9a-f]{8}-|-----BEGIN")
     done = subprocess.run(["git", "ls-files", "-co", "--exclude-standard"], cwd=store.ROOT, capture_output=True, text=True)
     if done.returncode:
         problems.append("privacy scan did not run: git failed")
+    env = store.ROOT / ".env"
+    secrets = [x.split("=", 1)[1].strip().strip("\"'") for x in env.read_text().splitlines() if "=" in x] if env.exists() else []
     for name in done.stdout.splitlines():
         path = store.ROOT / name
-        if name in ("autoetymon/__main__.py",) or not path.is_file():
+        if not path.is_file():
             continue
-        for match in private.finditer(path.read_text(encoding="utf-8", errors="ignore")):
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if any(len(x) >= 8 and x in text for x in secrets):
+            problems.append(f"privacy: {name} contains a value from .env")
+        for match in private.finditer("" if name == "autoetymon/__main__.py" else text):
             if match[0].startswith("git@github.com") or match[0] == "git@github.com":
                 continue
             problems.append(f"privacy: {name}: {match[0][:40]}")
     return problems
-
-
-def calibrate():
-    data = store.read(store.CALIBRATION)
-    sources = {w: store.read(store.SOURCES / f"{w}.json") for w in {c["word"] for c in data["claims"]}}
-    items = [(f"c{i}", sources[c["word"]], {"word": c["word"], "story": c["claim"]}) for i, c in enumerate(data["claims"])]
-    verdicts, _ = agents.skeptic(items)
-    flagged = [not verdicts[i]["supported"] for i, _, _ in items]
-    bad = [not c["supported"] for c in data["claims"]]
-    hit = sum(f and b for f, b in zip(flagged, bad))
-    data["result"] = {"claims": len(bad), "unsupported": sum(bad), "caught": hit,
-                      "false_alarms": sum(f and not b for f, b in zip(flagged, bad)),
-                      "recall": round(hit / sum(bad), 3), "precision": round(hit / max(1, sum(flagged)), 3),
-                      "date": dt.date.today().isoformat()}
-    store.write(store.CALIBRATION, data)
-    for claim, f in zip(data["claims"], flagged):
-        if f == claim["supported"]:
-            print("wrong:", claim)
-    print(data["result"])
 
 
 def weekly(force, commit):
@@ -54,10 +40,7 @@ def weekly(force, commit):
         sys.exit(f"{run_id} already ran. Use --force to run again.")
     if done:
         run_id += f"-{len(done) + 1}"
-    result = store.read(store.CALIBRATION).get("result") if store.CALIBRATION.exists() else None
-    if not result or result["recall"] < 0.8:
-        sys.exit("The Skeptic is not calibrated (recall below 0.80). Run: calibrate")
-    record = run.execute(run_id, "weekly", 7, 6.0)
+    record = run.execute(run_id, "weekly", 7)
     if record["promoted"]:
         run.propose_lesson(record)
     publish.build()
@@ -91,17 +74,18 @@ def main():
     week = sub.add_parser("weekly")
     week.add_argument("--force", action="store_true")
     week.add_argument("--commit", action="store_true")
-    for name in ("pool", "site", "check", "calibrate"):
+    for name in ("pool", "site", "check", "models"):
         sub.add_parser(name)
     for name in ("accept", "reject"):
         sub.add_parser(name).add_argument("proposal")
     args = parser.parse_args()
     if args.command == "bootstrap":
-        while need := args.count - len(list(store.WORDS.glob("*.json"))):
+        while need := args.count - len(store.entries(store.WORDS)):
             # Each chunk promotes on its own, so a crash keeps earlier words.
             number = len([r for r in store.read_all(store.RUNS) if r.startswith("bootstrap")]) + 1
-            if not run.execute(f"bootstrap-{number:02d}", "bootstrap", min(need, 40), 8.0)["promoted"]:
-                sys.exit(1)
+            record = run.execute(f"bootstrap-{number:02d}", "bootstrap", min(need, 40))
+            if not record["promoted"] or record["deferred"]:
+                break
         publish.build()
     elif args.command == "weekly":
         weekly(args.force, args.commit)
@@ -113,8 +97,8 @@ def main():
         problems = check()
         print(*problems or ["OK"], sep="\n")
         sys.exit(bool(problems))
-    elif args.command == "calibrate":
-        calibrate()
+    elif args.command == "models":
+        print(models.select())
     else:
         decide(args.proposal, args.command == "accept")
 

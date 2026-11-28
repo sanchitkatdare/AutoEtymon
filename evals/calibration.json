@@ -109,15 +109,146 @@
    "claim": "It comes from an Old Norse word for exile.",
    "supported": false,
    "word": "abandoned"
+  },
+  {
+   "claim": "The Germanic root is possibly a loan from a Uralic word for hut or tent.",
+   "supported": true,
+   "word": "cottage"
+  },
+  {
+   "claim": "The Germanic root was borrowed from a Uralic word for hut or tent.",
+   "supported": false,
+   "word": "cottage"
+  },
+  {
+   "claim": "The slang sense public toilet dates from the 18th century.",
+   "supported": false,
+   "word": "cottage"
+  },
+  {
+   "claim": "A constable was once an officer of the stables in Latin.",
+   "supported": true,
+   "word": "constable"
+  },
+  {
+   "claim": "Constable and marshal come from the same Latin root.",
+   "supported": false,
+   "word": "constable"
+  },
+  {
+   "claim": "It first meant ending in English, about 1400.",
+   "supported": true,
+   "word": "finance"
+  },
+  {
+   "claim": "The taxation sense is older than the ransom sense in English.",
+   "supported": false,
+   "word": "finance"
+  },
+  {
+   "claim": "The word continues Old English handcops without a break.",
+   "supported": false,
+   "word": "handcuffs"
+  },
+  {
+   "claim": "Old English handcops possibly influenced it, but it is usually seen as a re-invention.",
+   "supported": true,
+   "word": "handcuffs"
+  },
+  {
+   "claim": "Its route runs from Old Tamil through Prakrit, Greek and Latin.",
+   "supported": true,
+   "word": "ginger"
+  },
+  {
+   "claim": "Old French gingembre is the direct parent of the modern English word.",
+   "supported": false,
+   "word": "ginger"
+  },
+  {
+   "claim": "The Old Tamil source means horn-shaped body.",
+   "supported": false,
+   "word": "ginger"
+  },
+  {
+   "claim": "It comes from Middle English snacche, a snare.",
+   "supported": false,
+   "word": "snitch"
+  },
+  {
+   "claim": "Its origin is uncertain, and a link to sneak is one suggestion.",
+   "supported": true,
+   "word": "snitch"
+  },
+  {
+   "claim": "Its origin is uncertain, but a Germanic compound is likely.",
+   "supported": true,
+   "word": "ribbon"
+  },
+  {
+   "claim": "It comes from Middle Dutch ringhband.",
+   "supported": false,
+   "word": "ribbon"
+  },
+  {
+   "claim": "It was borrowed from Middle Low German or Middle Dutch.",
+   "supported": true,
+   "word": "pill"
+  },
+  {
+   "claim": "The verb sense persuade is generalized from red pill.",
+   "supported": true,
+   "word": "pill"
+  },
+  {
+   "claim": "Spaghetto is a diminutive of spago, twine.",
+   "supported": true,
+   "word": "spaghetti"
+  },
+  {
+   "claim": "Spago certainly goes back to a Greek plant name.",
+   "supported": false,
+   "word": "spaghetti"
+  },
+  {
+   "claim": "Greek porphura certainly has a Semitic origin.",
+   "supported": false,
+   "word": "purple"
+  },
+  {
+   "claim": "English took it partly from Old English and partly from Anglo-Norman.",
+   "supported": true,
+   "word": "tiger"
+  },
+  {
+   "claim": "It is a learned borrowing from Latin and a doublet of state.",
+   "supported": true,
+   "word": "status"
+  },
+  {
+   "claim": "It passed into English through Old French.",
+   "supported": false,
+   "word": "status"
+  },
+  {
+   "claim": "It replaced a native Old English word.",
+   "supported": true,
+   "word": "parlor"
+  },
+  {
+   "claim": "Its French verb meant to walk.",
+   "supported": false,
+   "word": "parlor"
+  },
+  {
+   "claim": "Old High German riffilon came from Old French rifler.",
+   "supported": false,
+   "word": "rifle"
+  },
+  {
+   "claim": "Peep is a loan from Dutch piepen.",
+   "supported": false,
+   "word": "peep"
   }
- ],
- "result": {
-  "caught": 11,
-  "claims": 22,
-  "date": "2026-11-28",
-  "false_alarms": 0,
-  "precision": 1.0,
-  "recall": 1.0,
-  "unsupported": 11
- }
+ ]
 }
