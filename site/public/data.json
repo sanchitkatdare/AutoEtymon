@@ -37,7 +37,7 @@
    "failures_seen": 2,
    "lesson": "Ensure glosses remain strictly under the character limit and quotes are copied verbatim from the source text.",
    "run": "2026-W48-2",
-   "status": "pending"
+   "status": "rejected"
   }
  ],
  "registry": {
