@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(transitive, obsolete) To make an exception of; to except.",
+  "text": "In an obsolete sense, to reserve something was to make an exception of it."
+ },
+ "gloss": "To keep back; to retain",
+ "myth": null,
+ "rev": 95587740,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=reserve&oldid=95587740",
+ "stages": [
+  {
+   "form": "reservō",
+   "lang": "Latin",
+   "meaning": "to reserve, retain",
+   "quote": "from Latin reservō (“to reserve, retain”)",
+   "relation": "origin"
+  },
+  {
+   "form": "reserver",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "From Old French reserver, from Latin reservō",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Reserve comes from Old French reserver, which in turn comes from Latin reservō, \"to reserve, retain\". The old Latin sense is still easy to hear: to reserve something is to keep it back.",
+ "tags": [
+  {
+   "quote": "From Old French reserver, from Latin reservō",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "reserve"
+}

@@ -1,0 +1,53 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To receive a characteristic from one's ancestors by genetic transmission.",
+  "text": "In biology, you can inherit a characteristic from your ancestors by genetic transmission."
+ },
+ "gloss": "To receive property or a title by legal succession or bequest",
+ "myth": null,
+ "rev": 92415659,
+ "run": "bootstrap-02",
+ "shift": {
+  "from": "make heir",
+  "to": "to receive by legal succession or bequest"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=inherit&oldid=92415659",
+ "stages": [
+  {
+   "form": "inhereditare",
+   "lang": "Late Latin",
+   "meaning": "make heir",
+   "quote": "Late Latin inhereditare (“make heir”)",
+   "relation": "origin"
+  },
+  {
+   "form": "enheriter",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French enheriter, from Late Latin inhereditare",
+   "relation": "inherited"
+  },
+  {
+   "form": "enheriten",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English enheriten, from Old French enheriter",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Inherit began with Late Latin inhereditare, which meant to make someone an heir. Old French had it as enheriter and Middle English as enheriten. Along the way it pushed out a native Old English word, ierfan.",
+ "tags": [
+  {
+   "quote": "from Old French enheriter, from Late Latin inhereditare",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Late Latin inhereditare (“make heir”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "inherit"
+}

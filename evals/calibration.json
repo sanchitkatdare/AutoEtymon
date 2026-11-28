@@ -1,0 +1,123 @@
+{
+ "claims": [
+  {
+   "claim": "Middle English metere meant one who measures.",
+   "supported": true,
+   "word": "meter"
+  },
+  {
+   "claim": "It perhaps comes from Old English metend.",
+   "supported": true,
+   "word": "meter"
+  },
+  {
+   "claim": "It comes directly from Greek metron, a measure.",
+   "supported": false,
+   "word": "meter"
+  },
+  {
+   "claim": "It certainly comes from Old English metend.",
+   "supported": false,
+   "word": "meter"
+  },
+  {
+   "claim": "It goes back to a Greek word for a place.",
+   "supported": true,
+   "word": "topic"
+  },
+  {
+   "claim": "It entered English through Arabic.",
+   "supported": false,
+   "word": "topic"
+  },
+  {
+   "claim": "Latin topica came from an Ancient Greek word.",
+   "supported": true,
+   "word": "topic"
+  },
+  {
+   "claim": "Aristotle coined the word topic.",
+   "supported": false,
+   "word": "topic"
+  },
+  {
+   "claim": "The Italian phrase all'erta meant to the height.",
+   "supported": true,
+   "word": "alert"
+  },
+  {
+   "claim": "Erta meant a lookout or tower in Italian.",
+   "supported": true,
+   "word": "alert"
+  },
+  {
+   "claim": "The Italian phrase all'erta was borrowed from French.",
+   "supported": false,
+   "word": "alert"
+  },
+  {
+   "claim": "Roman sentries shouted the word from city walls.",
+   "supported": false,
+   "word": "alert"
+  },
+  {
+   "claim": "Its oldest parts meant rain and bow.",
+   "supported": true,
+   "word": "rainbow"
+  },
+  {
+   "claim": "It was borrowed from Dutch regenboog.",
+   "supported": false,
+   "word": "rainbow"
+  },
+  {
+   "claim": "The word is a compound of rain and bow.",
+   "supported": true,
+   "word": "rainbow"
+  },
+  {
+   "claim": "Late Latin discarricare meant to unload.",
+   "supported": true,
+   "word": "discharge"
+  },
+  {
+   "claim": "It was borrowed from Spanish descargar.",
+   "supported": false,
+   "word": "discharge"
+  },
+  {
+   "claim": "Its Old Persian ancestor meant man-eater.",
+   "supported": true,
+   "word": "manticore"
+  },
+  {
+   "claim": "The name was first recorded in 1300 by Marco Polo.",
+   "supported": false,
+   "word": "manticore"
+  },
+  {
+   "claim": "Its Old Persian ancestor meant lion-scorpion.",
+   "supported": false,
+   "word": "manticore"
+  },
+  {
+   "claim": "It is abandon plus the suffix -ed.",
+   "supported": true,
+   "word": "abandoned"
+  },
+  {
+   "claim": "It comes from an Old Norse word for exile.",
+   "supported": false,
+   "word": "abandoned"
+  }
+ ],
+ "result": {
+  "caught": 11,
+  "claims": 22,
+  "date": "2026-11-28",
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "unsupported": 11
+ }
+}

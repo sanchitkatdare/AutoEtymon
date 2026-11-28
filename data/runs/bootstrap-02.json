@@ -1,0 +1,640 @@
+{
+ "date": "2026-11-28",
+ "id": "bootstrap-02",
+ "kind": "bootstrap",
+ "model": "claude-opus-5-5",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 40,
+  "agent_calls": 21,
+  "agent_seconds": 241.5,
+  "cost_usd": 1.3105,
+  "first_pass": 32,
+  "held": 1,
+  "tokens_in": 125146,
+  "tokens_out": 29018,
+  "violations": {
+   "lang": 3,
+   "status": 1,
+   "unsupported": 7
+  },
+  "words": 41
+ },
+ "total_words": 80,
+ "traces": {
+  "adopt": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "anything": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "assembly": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "authentic": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "badge": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bench": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "breaker": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "desperation": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "entertain": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ethical": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "extraordinary": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "haha": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hood": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hustle": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The shift from 'to shake up', the meaning-shift tag and the stages (hutsen > hutselen) present the hutselen route as fact. The source gives two alternatives, 'From Dutch husselen or by metathesis from Dutch hutselen', so the hedge is dropped there."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "inherit": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "intelligence": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "Old French stage has relation \"inherited\" from Latin, but the source only says \"from Latin intelligentia\" and does not state inheritance rather than borrowing."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "jersey": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "lang",
+       "detail": "stages[0]: language 'not stated' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "status",
+       "detail": "attested needs at least one stage"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "lang",
+       "detail": "stages[0]: language 'not stated' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "held"
+  },
+  "ling": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The tag \"inherited\" is not justified: the source says only \"From Middle English lenge, of Germanic origin\", with no Old English ancestor or statement of inheritance, so a borrowing from another Germanic language is not excluded."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "lottery": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mama": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "marshal": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mighty": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mule": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "peep": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pill": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "lang",
+       "detail": "stages[1]: language 'Middle Low German or Middle Dutch' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pose": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "purple": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rational": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "reserve": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation 'inherited', but the source says only 'From Old French reserver, from Latin reservō'. It does not say that Old French inherited the word from Latin."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ribbon": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The tag \"compound\" drops the hedge: the source says the origin is uncertain and only \"likely\" from a Germanic compound."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "slide": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "\"A Vedic Sanskrit cognate took a moral turn\": the source only glosses srédhati as \"to err, blunder\" and says nothing of a moral sense or development."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "soak": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "software": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "squad": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "steer": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "strongly": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "tender": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation \"inherited\", but the source says only \"from Latin tener\" and does not state inheritance rather than borrowing."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "thou": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "title": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "tragedy": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "wooden": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1253,
+   "seconds": 32.8,
+   "tokens_in": 7132,
+   "tokens_out": 4341
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0863,
+   "seconds": 8.2,
+   "tokens_in": 9647,
+   "tokens_out": 790
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0642,
+   "seconds": 12.7,
+   "tokens_in": 6424,
+   "tokens_out": 1565
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0303,
+   "seconds": 3.5,
+   "tokens_in": 4086,
+   "tokens_out": 217
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0222,
+   "seconds": 5.3,
+   "tokens_in": 3869,
+   "tokens_out": 489
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0944,
+   "seconds": 23.7,
+   "tokens_in": 6179,
+   "tokens_out": 3173
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0762,
+   "seconds": 9.4,
+   "tokens_in": 8011,
+   "tokens_out": 939
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0575,
+   "seconds": 11.4,
+   "tokens_in": 6049,
+   "tokens_out": 1380
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0291,
+   "seconds": 2.1,
+   "tokens_in": 4195,
+   "tokens_out": 114
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1129,
+   "seconds": 29.0,
+   "tokens_in": 6941,
+   "tokens_out": 3798
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0725,
+   "seconds": 6.3,
+   "tokens_in": 8407,
+   "tokens_out": 597
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0265,
+   "seconds": 4.7,
+   "tokens_in": 4439,
+   "tokens_out": 478
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0194,
+   "seconds": 3.1,
+   "tokens_in": 2829,
+   "tokens_out": 176
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1216,
+   "seconds": 31.4,
+   "tokens_in": 6714,
+   "tokens_out": 4321
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0891,
+   "seconds": 9.1,
+   "tokens_in": 9773,
+   "tokens_out": 883
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0397,
+   "seconds": 6.4,
+   "tokens_in": 5446,
+   "tokens_out": 736
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0239,
+   "seconds": 1.8,
+   "tokens_in": 3584,
+   "tokens_out": 95
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0988,
+   "seconds": 25.1,
+   "tokens_in": 6198,
+   "tokens_out": 3386
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0677,
+   "seconds": 4.2,
+   "tokens_in": 8260,
+   "tokens_out": 415
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0276,
+   "seconds": 6.7,
+   "tokens_in": 3863,
+   "tokens_out": 763
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0253,
+   "seconds": 4.6,
+   "tokens_in": 3100,
+   "tokens_out": 362
+  }
+ ]
+}

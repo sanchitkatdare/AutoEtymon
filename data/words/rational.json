@@ -1,0 +1,46 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "a number that can be expressed as the quotient of two integers.",
+  "text": "In mathematics, a rational is a number that can be expressed as the quotient of two integers."
+ },
+ "gloss": "Capable of reasoning",
+ "myth": null,
+ "rev": 95587683,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=rational&oldid=95587683",
+ "stages": [
+  {
+   "form": "ratio",
+   "lang": "Latin",
+   "meaning": "reason; calculation",
+   "quote": "from ratio (“reason; calculation”)",
+   "relation": "origin"
+  },
+  {
+   "form": "rationalis",
+   "lang": "Latin",
+   "meaning": "of or belonging to reason, rational, reasonable; having a ratio",
+   "quote": "Latin rationalis (“of or belonging to reason, rational, reasonable; having a ratio”)",
+   "relation": "derived"
+  },
+  {
+   "form": "rationel",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "From Old French rationel, rational, from Latin rationalis",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Latin ratio could mean either reason or calculation. Its adjective rationalis kept both sides, describing things that belonged to reason or that had a ratio. English took the word from Old French, where it was spelled rationel or rational.",
+ "tags": [
+  {
+   "quote": "From Old French rationel, rational, from Latin rationalis",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "rational"
+}

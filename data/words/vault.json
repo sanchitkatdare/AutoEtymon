@@ -1,0 +1,64 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Cognate with Spanish vuelta (“turn”) and Portuguese volta (\"turn\"). Doublet of volute.",
+  "text": "Vault is a doublet of volute, and Spanish vuelta, meaning \"turn\", is a cognate."
+ },
+ "gloss": "An arched masonry structure supporting and forming a ceiling",
+ "myth": null,
+ "rev": 94577121,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=vault&oldid=94577121",
+ "stages": [
+  {
+   "form": "volvere",
+   "lang": "Latin",
+   "meaning": "roll, turn",
+   "quote": "volvere (“roll, turn”)",
+   "relation": "origin"
+  },
+  {
+   "form": "volūta",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "Latin volūta",
+   "relation": "derived"
+  },
+  {
+   "form": "*volta",
+   "lang": "Vulgar Latin",
+   "meaning": "not stated",
+   "quote": "from Vulgar Latin *volta",
+   "relation": "derived"
+  },
+  {
+   "form": "volte",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French volte (modern voûte)",
+   "relation": "inherited"
+  },
+  {
+   "form": "vaute, vowte",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English vaute, vowte",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "A vault goes back to a turn: its root is Latin volvere, \"roll, turn\". The past participle volūta was regularized in Vulgar Latin, giving *volta, which became Old French volte and then Middle English vaute or vowte. The newcomer displaced the native Old English hwealf.",
+ "tags": [
+  {
+   "quote": "From Middle English vaute, vowte, from Old French volte",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of volute.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "vault"
+}

@@ -1,0 +1,35 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "mid-20th century",
+  "quote": "Attested from mid-20th century"
+ },
+ "fun_fact": {
+  "quote": "with the -p adding onto it in the same way as yep and nope",
+  "text": "Yipes, the rival candidate, may have gained its p in the same way as yep and nope."
+ },
+ "gloss": "An informal expression of shock and alarm",
+ "myth": null,
+ "rev": 92158136,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=yikes&oldid=92158136",
+ "stages": [
+  {
+   "form": "yoicks",
+   "lang": "English",
+   "meaning": "a hunting call used to urge hounds after a fox",
+   "quote": "perhaps derived from yoicks, a hunting call used to urge hounds after a fox",
+   "relation": "origin"
+  }
+ ],
+ "status": "disputed",
+ "story": "Yikes turned up in the mid-20th century, and its source is contested. It may come from yoicks, a cry that urged hounds after a fox, or from yipes, an earlier exclamation used in much the same way. It is also possible that the two were conflated.",
+ "tags": [
+  {
+   "quote": "perhaps derived from yoicks, a hunting call used to urge hounds after a fox",
+   "tag": "animal"
+  }
+ ],
+ "word": "yikes"
+}

@@ -1,0 +1,57 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "which replaced Old English elpend (“elephant”)",
+  "text": "Old English had its own word for the animal, elpend, which was replaced by olifant before elephant replaced that in turn."
+ },
+ "gloss": "A large mammal with a trunk, native to Africa and Asia",
+ "myth": null,
+ "rev": 95861733,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=elephant&oldid=95861733",
+ "stages": [
+  {
+   "form": "ἐλέφᾱς",
+   "lang": "Ancient Greek",
+   "meaning": "not stated",
+   "quote": "from Ancient Greek ἐλέφᾱς (eléphās)",
+   "relation": "origin"
+  },
+  {
+   "form": "elephantus",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin elephantus",
+   "relation": "borrowed"
+  },
+  {
+   "form": "elefant",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French elefant, elefan, olifant",
+   "relation": "inherited"
+  },
+  {
+   "form": "elefant",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English elefant, elefaunt",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "disputed",
+ "story": "The elephant's name lumbered from Ancient Greek into Latin and on through French to Middle English. Before Greek, it is believed to come from an Afroasiatic form, such as a Proto-Berber word for elephant or an Egyptian word for elephant and ivory. Along the way, Middle French reshaped the word to look more Latin.",
+ "tags": [
+  {
+   "quote": "Proto-Berber *eḷu (“elephant”)",
+   "tag": "animal"
+  },
+  {
+   "quote": "from Old French elefant",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "elephant"
+}

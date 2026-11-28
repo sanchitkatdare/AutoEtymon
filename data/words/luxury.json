@@ -1,0 +1,53 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(obsolete) Lustfulness; sexual desire or attraction.",
+  "text": "Luxury used to mean lustfulness, a sense now obsolete."
+ },
+ "gloss": "Very wealthy and comfortable surroundings",
+ "myth": null,
+ "rev": 94561330,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=luxury&oldid=94561330",
+ "stages": [
+  {
+   "form": "luxus",
+   "lang": "Latin",
+   "meaning": "extravagance, luxury",
+   "quote": "from luxus (“extravagance, luxury”)",
+   "relation": "origin"
+  },
+  {
+   "form": "luxuria",
+   "lang": "Latin",
+   "meaning": "rankness, luxury",
+   "quote": "from Latin luxuria (“rankness, luxury”)",
+   "relation": "derived"
+  },
+  {
+   "form": "luxurie",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French luxurie",
+   "relation": "uncertain"
+  },
+  {
+   "form": "luxurie",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English luxurie",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Luxury goes back to Latin luxus, meaning extravagance or luxury. That gave luxuria, which could mean rankness as well as luxury, and Old French and Middle English both had it as luxurie.",
+ "tags": [
+  {
+   "quote": "from Old French luxurie",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "luxury"
+}

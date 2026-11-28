@@ -1,0 +1,71 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "14th century, as a paintbrush",
+  "quote": "A paintbrush. [from 14th c.]"
+ },
+ "fun_fact": {
+  "quote": "A family of geometric objects with a common property, such as the set of lines that pass through a given point in a projective plane.",
+  "text": "In geometry, a pencil is a family of objects sharing a property, such as the lines that pass through one point."
+ },
+ "gloss": "A writing utensil with a graphite shaft, usually clad in wood",
+ "myth": {
+  "claim": "Pencil is related to pen.",
+  "quote": "Not related to pen.",
+  "truth": "The two words are not related. Pencil goes back to Latin pēnicillum, from a word for brush."
+ },
+ "rev": 94584658,
+ "run": "bootstrap-03",
+ "shift": {
+  "from": "a paintbrush",
+  "to": "a writing utensil with a graphite shaft"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=pencil&oldid=94584658",
+ "stages": [
+  {
+   "form": "pēnis",
+   "lang": "Latin",
+   "meaning": "tail; penis",
+   "quote": "itself a diminutive of pēnis (“tail; penis”)",
+   "relation": "origin"
+  },
+  {
+   "form": "pēniculus",
+   "lang": "Latin",
+   "meaning": "brush",
+   "quote": "diminutive of pēniculus (“brush”)",
+   "relation": "affixed"
+  },
+  {
+   "form": "pēnicillum",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin pēnicillum, diminutive of pēniculus",
+   "relation": "affixed"
+  },
+  {
+   "form": "pincil",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "From Anglo-Norman and Old French pincil",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "A pencil was a paintbrush before it was a writing tool: the brush sense dates from the 14th century, the writing sense from the 16th. The word came through Anglo-Norman and Old French from Latin pēnicillum, a diminutive of a word for brush. That brush word was itself a diminutive of pēnis, meaning tail or penis.",
+ "tags": [
+  {
+   "quote": "itself a diminutive of pēnis (“tail; penis”)",
+   "tag": "body"
+  },
+  {
+   "quote": "From Anglo-Norman and Old French pincil",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "A paintbrush. [from 14th c.]",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "pencil"
+}

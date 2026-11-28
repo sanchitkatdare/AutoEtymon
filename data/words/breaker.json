@@ -1,0 +1,36 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Used to open a conversation or call for a response on CB radio.",
+  "text": "On CB radio in the US, \"breaker\" was used to open a conversation or call for a response."
+ },
+ "gloss": "Something that breaks something else",
+ "myth": null,
+ "rev": 95873868,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=breaker&oldid=95873868",
+ "stages": [
+  {
+   "form": "breker",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English breker, brekere",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "A breaker is exactly what it sounds like: break plus the ending -er. Middle English already had it as breker or brekere. Dutch breker and German Brecher are its cognates.",
+ "tags": [
+  {
+   "quote": "From Middle English breker, brekere",
+   "tag": "inherited"
+  },
+  {
+   "quote": "equivalent to break +‎ -er",
+   "tag": "affixed"
+  }
+ ],
+ "word": "breaker"
+}

@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "An ethical drug, one only dispensed on the prescription of a physician.",
+  "text": "An ethical drug is one dispensed only on a physician's prescription."
+ },
+ "gloss": "Relating to the accepted principles of right and wrong",
+ "myth": null,
+ "rev": 94554570,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=ethical&oldid=94554570",
+ "stages": [
+  {
+   "form": "ἦθος",
+   "lang": "Ancient Greek",
+   "meaning": "character, moral nature",
+   "quote": "ἦθος (êthos, “character, moral nature”)",
+   "relation": "origin"
+  },
+  {
+   "form": "ἠθικός",
+   "lang": "Ancient Greek",
+   "meaning": "of or for morals, moral, expressing character",
+   "quote": "Ancient Greek ἠθικός (ēthikós, “of or for morals, moral, expressing character”)",
+   "relation": "derived"
+  },
+  {
+   "form": "ethicus",
+   "lang": "Late Latin",
+   "meaning": "moral, ethical",
+   "quote": "Late Latin ethicus (“moral, ethical”)",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Behind ethical stands the Greek word êthos, meaning character or moral nature. From it came the adjective ēthikós, which Late Latin took up as ethicus. English formed ethical from ethic and the ending -al.",
+ "tags": [
+  {
+   "quote": "From ethic +‎ -al",
+   "tag": "affixed"
+  },
+  {
+   "quote": "from Late Latin ethicus (“moral, ethical”), from Ancient Greek",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "ethical"
+}

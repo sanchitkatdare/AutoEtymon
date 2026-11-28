@@ -1,0 +1,36 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To humiliatingly destroy, utterly demolish (an opponent).",
+  "text": "As a slang verb, to dumpster an opponent is to demolish them utterly."
+ },
+ "gloss": "A large trash receptacle designed to be hoisted and emptied by a garbage truck",
+ "myth": null,
+ "rev": 93594180,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=dumpster&oldid=93594180",
+ "stages": [
+  {
+   "form": "dump +‎ Dempster",
+   "lang": "English",
+   "meaning": "not stated",
+   "quote": "blend of dump +‎ Dempster",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Dumpster began as a brand name, a blend of dump and Dempster, and became a generic word. The three trademarks involved have since expired or been cancelled. On the surface, it can also be read as dump plus the ending -ster.",
+ "tags": [
+  {
+   "quote": "from blend of dump +‎ Dempster",
+   "tag": "blend"
+  },
+  {
+   "quote": "Genericized brand name",
+   "tag": "trade"
+  }
+ ],
+ "word": "dumpster"
+}

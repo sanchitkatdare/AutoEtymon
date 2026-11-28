@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Doublet of tilde, titer/titre, titlo, tittle, and titulus.",
+  "text": "Title is a doublet of tilde, tittle and titer."
+ },
+ "gloss": "The name of a book, film, painting or other work",
+ "myth": null,
+ "rev": 95588124,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=title&oldid=95588124",
+ "stages": [
+  {
+   "form": "titulus",
+   "lang": "Latin",
+   "meaning": "title, inscription",
+   "quote": "from Latin titulus (“title, inscription”)",
+   "relation": "origin"
+  },
+  {
+   "form": "titul",
+   "lang": "Old English",
+   "meaning": "title, heading, superscription",
+   "quote": "from Old English titul (“title, heading, superscription”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "title",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English title, titel",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Title starts with Latin titulus, a title or inscription. Old English had it as titul, used for a title, heading or superscription, and Middle English wrote it title or titel.",
+ "tags": [
+  {
+   "quote": "from Latin titulus (“title, inscription”)",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of tilde, titer/titre, titlo, tittle, and titulus.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "title"
+}

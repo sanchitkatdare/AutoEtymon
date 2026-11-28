@@ -1,0 +1,36 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A brood of chicks (young chickens).",
+  "text": "A peep can also be a whole brood of chicks."
+ },
+ "gloss": "A short, soft, high-pitched sound, as made by a baby bird",
+ "myth": null,
+ "rev": 95870190,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=peep&oldid=95870190",
+ "stages": [
+  {
+   "form": "pepen",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English pepen.",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Peep comes from Middle English pepen. Dutch and German have similar verbs, such as piepen and pfeifen. All of them are probably onomatopoeic, made to echo the sound they name.",
+ "tags": [
+  {
+   "quote": "all probably onomatopoeic",
+   "tag": "imitative"
+  },
+  {
+   "quote": "From Middle English pepen.",
+   "tag": "inherited"
+  }
+ ],
+ "word": "peep"
+}

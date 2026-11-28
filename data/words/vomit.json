@@ -1,0 +1,57 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "That which causes vomiting; an emetic.",
+  "text": "As an obsolete noun, a vomit could be the thing that causes vomiting: an emetic."
+ },
+ "gloss": "To eject the contents of the stomach through the mouth",
+ "myth": null,
+ "rev": 93883037,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=vomit&oldid=93883037",
+ "stages": [
+  {
+   "form": "*wemh₁-",
+   "lang": "Proto-Indo-European",
+   "meaning": "to spew, vomit",
+   "quote": "from Proto-Indo-European *wemh₁- (“to spew, vomit”)",
+   "relation": "origin"
+  },
+  {
+   "form": "vomō",
+   "lang": "Latin",
+   "meaning": "be sick, vomit",
+   "quote": "frequentative form of vomō (“be sick, vomit”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "vomitāre",
+   "lang": "Latin",
+   "meaning": "vomit repeatedly",
+   "quote": "from Latin vomitāre (“vomit repeatedly”), frequentative form of vomō",
+   "relation": "derived"
+  },
+  {
+   "form": "vomiten",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English vomiten, from Latin vomitāre",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Vomit goes back through Middle English vomiten to Latin vomitāre, which meant to vomit repeatedly. That verb was the frequentative form of vomō, to be sick. Further back lies a Proto-Indo-European root meaning to spew or vomit, so the sense has hardly changed.",
+ "tags": [
+  {
+   "quote": "From Middle English vomiten, from Latin vomitāre",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "vomō (“be sick, vomit”)",
+   "tag": "body"
+  }
+ ],
+ "word": "vomit"
+}

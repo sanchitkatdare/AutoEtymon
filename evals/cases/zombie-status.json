@@ -1,0 +1,34 @@
+{
+ "entry": {
+  "first_use": {
+   "label": "18th century",
+   "quote": "First attested in the 18th century."
+  },
+  "fun_fact": {
+   "quote": "typically being slow, obedient, and harmless unless directed to be harmful.\nSynonym: living dead\n(horror) A dead person, reanimated through some fictional agency as a fungus, virus, or the like, that has an insatiable desire to eat living humans (especially their brains), typically depicted as aggressive, fast moving, and infectious.",
+   "text": "The voodoo zombie is typically slow, obedient and harmless unless directed to do harm, while the horror zombie is typically aggressive, fast moving and infectious."
+  },
+  "gloss": "A person, usually undead, animated by unnatural forces, with no soul or will",
+  "myth": null,
+  "shift": null,
+  "stages": [],
+  "status": "attested",
+  "story": "Zombie is first attested in the 18th century, arriving partially through Louisiana Creole zombi, Haitian Creole zonbi and French zombi. Its ultimate source is a Bantu language, though the source does not say which one. For comparison, it points to Kongo words for a god and a fetish, and a Kimbundu word for a ghost.",
+  "tags": [
+   {
+    "quote": "Partially through Louisiana Creole zombi (“zombie; ghost”), Haitian Creole zonbi (“zombie”), and French zombi (“zombie”). Ultimately from a Bantu language.",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "zombie"
+ },
+ "expect": "status",
+ "source": {
+  "etymology": "First attested in the 18th century. Partially through Louisiana Creole zombi (“zombie; ghost”), Haitian Creole zonbi (“zombie”), and French zombi (“zombie”). Ultimately from a Bantu language. Compare Kongo nzambi (“god”), zumbi (“fetish”), and Kimbundu nzumbi (“ghost”) (see Portuguese zumbi, Sranan Tongo dyumbi), and Caribbean folklore's jumbie (“a spirit or demon”).",
+  "rev": 95661721,
+  "rev_date": "2026-11-16",
+  "senses": "Noun: zombie (plural zombies)\n(voodoo) A person, usually undead, animated by unnatural forces (such as magic), with no soul or will of his or her own, typically being slow, obedient, and harmless unless directed to be harmful.\nSynonym: living dead\n(horror) A dead person, reanimated through some fictional agency as a fungus, virus, or the like, that has an insatiable desire to eat living humans (especially their brains), typically depicted as aggressive, fast moving, and infectious.\nSynonyms: deadhead, walker, walking dead, (slang) zed\n(figuratively) An apathetic or slow-witted person. [1936]\n(figuratively) A human being in a state of extreme mental exhaustion.\n(figurative) A person or entity that ",
+  "url": "https://en.wiktionary.org/w/index.php?title=zombie&oldid=95661721",
+  "word": "zombie"
+ }
+}

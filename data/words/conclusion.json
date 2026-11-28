@@ -1,0 +1,64 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(obsolete) An experiment",
+  "text": "In an obsolete sense, a conclusion could be an experiment."
+ },
+ "gloss": "The end, finish, close or last part of something",
+ "myth": null,
+ "rev": 91352575,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=conclusion&oldid=91352575",
+ "stages": [
+  {
+   "form": "*kleh₂u-",
+   "lang": "Proto-Indo-European",
+   "meaning": "key, hook, nail",
+   "quote": "ultimately from Proto-Indo-European *kleh₂u- (“key, hook, nail”)",
+   "relation": "origin"
+  },
+  {
+   "form": "claudō",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from con- +‎ claudō",
+   "relation": "derived"
+  },
+  {
+   "form": "conclūdere",
+   "lang": "Latin",
+   "meaning": "to conclude",
+   "quote": "conclūdere (“to conclude”)",
+   "relation": "affixed"
+  },
+  {
+   "form": "conclūsiō",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin conclūsiō",
+   "relation": "derived"
+  },
+  {
+   "form": "conclusion",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "borrowed from Old French conclusion",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Behind every conclusion lies an ancient bit of hardware: a Proto-Indo-European root meaning key, hook or nail. It is the ultimate source of Latin claudō, which joined con- to make conclūdere, to conclude. The noun conclūsiō then passed through Old French into Middle English.",
+ "tags": [
+  {
+   "quote": "borrowed from Old French conclusion",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "from con- +‎ claudō",
+   "tag": "affixed"
+  }
+ ],
+ "word": "conclusion"
+}

@@ -1,0 +1,545 @@
+{
+ "date": "2026-11-28",
+ "id": "bootstrap-01",
+ "kind": "bootstrap",
+ "model": "claude-opus-5-5",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 40,
+  "agent_calls": 16,
+  "agent_seconds": 194.6,
+  "cost_usd": 1.1201,
+  "first_pass": 35,
+  "held": 0,
+  "tokens_in": 101458,
+  "tokens_out": 24174,
+  "violations": {
+   "quote": 1,
+   "unsupported": 4
+  },
+  "words": 40
+ },
+ "total_words": 40,
+ "traces": {
+  "abandoned": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "alert": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "backwards": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "chew": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "communicate": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "conclusion": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "confident": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "data": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "discharge": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "error": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "fest": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "fink": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "foster": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "gene": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "generosity": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "heavenly": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "immature": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "intention": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "knight": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "manticore": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "meter": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "mode": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "principal": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation 'inherited', but the source says only 'from Old French principal, from Latin prīncipālis'. It does not say whether Old French inherited or borrowed the word from Latin."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rainbow": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ranch": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rehearsal": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "relative": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "rifle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "scoop": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "snitch": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sorrow": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "status": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "straighten": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "topic": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "trace": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "traitor": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation 'inherited', but the source says only 'from Old French traïtor, from Latin trāditor'. It does not say whether Old French inherited or borrowed the word from Latin."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "vault": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[2]: quote is not verbatim in the source: 'from Vulgar Latin *volta ‹ *volvita or *volŭta, a regularization of Latin volūta'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "vice": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation 'inherited', but the source says only 'from Old French vice, from Latin vitium'. It does not say whether Old French inherited or borrowed the word from Latin; 'derived' would be supported."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "viper": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "wuss": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "fun_fact says the quote is \"a jeer about basketball-style shooting\". The source only gives \"Come on you wuss, hit a basket..! John's a wuss.\" and never describes it as a jeer about basketball-style shooting."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1202,
+   "seconds": 29.3,
+   "tokens_in": 6811,
+   "tokens_out": 3874
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0793,
+   "seconds": 5.7,
+   "tokens_in": 9380,
+   "tokens_out": 548
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1108,
+   "seconds": 24.9,
+   "tokens_in": 6995,
+   "tokens_out": 3333
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0824,
+   "seconds": 8.2,
+   "tokens_in": 9001,
+   "tokens_out": 855
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0408,
+   "seconds": 7.0,
+   "tokens_in": 5321,
+   "tokens_out": 838
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0239,
+   "seconds": 2.0,
+   "tokens_in": 3589,
+   "tokens_out": 94
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1024,
+   "seconds": 25.1,
+   "tokens_in": 5952,
+   "tokens_out": 3329
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0695,
+   "seconds": 6.8,
+   "tokens_in": 7965,
+   "tokens_out": 624
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.024,
+   "seconds": 4.3,
+   "tokens_in": 4162,
+   "tokens_out": 462
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0151,
+   "seconds": 1.9,
+   "tokens_in": 2541,
+   "tokens_out": 74
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1224,
+   "seconds": 30.1,
+   "tokens_in": 6408,
+   "tokens_out": 4147
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0773,
+   "seconds": 4.9,
+   "tokens_in": 9254,
+   "tokens_out": 501
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.112,
+   "seconds": 28.3,
+   "tokens_in": 6675,
+   "tokens_out": 3856
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0671,
+   "seconds": 5.8,
+   "tokens_in": 7951,
+   "tokens_out": 509
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0472,
+   "seconds": 8.1,
+   "tokens_in": 5630,
+   "tokens_out": 1036
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0257,
+   "seconds": 2.2,
+   "tokens_in": 3823,
+   "tokens_out": 94
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Doublet of effendi.",
+  "text": "Authentic has a doublet in English: effendi."
+ },
+ "gloss": "Of the same origin as claimed; genuine",
+ "myth": null,
+ "rev": 93584151,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=authentic&oldid=93584151",
+ "stages": [
+  {
+   "form": "αὐθέντης",
+   "lang": "Ancient Greek",
+   "meaning": "autonomous actor, perpetrator, murderer, absolute ruler",
+   "quote": "from Ancient Greek αὐθέντης (authéntēs, “autonomous actor, perpetrator, murderer, absolute ruler”)",
+   "relation": "origin"
+  },
+  {
+   "form": "αὐθεντικός",
+   "lang": "Ancient Greek",
+   "meaning": "authentic, genuine",
+   "quote": "from Ancient Greek αὐθεντικός (authentikós, “authentic, genuine”)",
+   "relation": "derived"
+  },
+  {
+   "form": "authenticus",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin authenticus",
+   "relation": "borrowed"
+  },
+  {
+   "form": "autentique",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French autentique",
+   "relation": "derived"
+  },
+  {
+   "form": "authentik",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English authentik",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Behind this trustworthy word stands a rather alarming figure: the Ancient Greek authéntēs, who could be an autonomous actor, a perpetrator, a murderer or an absolute ruler. From it came authentikós, \"authentic, genuine\", which passed through Latin and Old French into Middle English as authentik.",
+ "tags": [
+  {
+   "quote": "from Old French autentique, from Latin authenticus, from Ancient Greek αὐθεντικός",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of effendi.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "authentic"
+}

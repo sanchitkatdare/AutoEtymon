@@ -1,0 +1,57 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A helmsman; a pilot.",
+  "text": "A steer was once a person: the obsolete noun could mean a helmsman or pilot."
+ },
+ "gloss": "To guide the course of a vessel, vehicle or aircraft",
+ "myth": null,
+ "rev": 95681657,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=steer&oldid=95681657",
+ "stages": [
+  {
+   "form": "*stiurijaną",
+   "lang": "Proto-Germanic",
+   "meaning": "to steer",
+   "quote": "from Proto-Germanic *stiurijaną (“to steer”)",
+   "relation": "origin"
+  },
+  {
+   "form": "*stiurijan",
+   "lang": "Proto-West Germanic",
+   "meaning": "to steer",
+   "quote": "from Proto-West Germanic *stiurijan (“to steer”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "stēoran",
+   "lang": "Old English",
+   "meaning": "to steer; guide a vessel",
+   "quote": "from Old English stēoran, stīeran, stȳran (“to steer; guide a vessel”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "steeren",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "Inherited from Middle English steeren, steren",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Steer has held a steady course since Proto-Germanic *stiurijaną, which already meant \"to steer\". In Old English, stēoran also covered guiding a vessel. The related noun took its own route, through a Middle English word for a rudder.",
+ "tags": [
+  {
+   "quote": "Inherited from Middle English steeren",
+   "tag": "inherited"
+  },
+  {
+   "quote": "to steer; guide a vessel",
+   "tag": "sea"
+  }
+ ],
+ "word": "steer"
+}

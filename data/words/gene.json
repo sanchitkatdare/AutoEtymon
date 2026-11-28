@@ -1,0 +1,54 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1909",
+  "quote": "in 1909, in a German-language publication"
+ },
+ "fun_fact": null,
+ "gloss": "A unit of heredity; a segment of DNA or RNA",
+ "myth": null,
+ "rev": 95586556,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=gene&oldid=95586556",
+ "stages": [
+  {
+   "form": "γίγνομαι",
+   "lang": "Ancient Greek",
+   "meaning": "to come into being",
+   "quote": "γίγνομαι (gígnomai, “to come into being”)",
+   "relation": "origin"
+  },
+  {
+   "form": "γενεά",
+   "lang": "Ancient Greek",
+   "meaning": "generation, descent",
+   "quote": "from Ancient Greek γενεά (geneá, “generation, descent”)",
+   "relation": "derived"
+  },
+  {
+   "form": "Gen",
+   "lang": "German",
+   "meaning": "not stated",
+   "quote": "From German Gen, from Ancient Greek",
+   "relation": "coined"
+  }
+ ],
+ "status": "attested",
+ "story": "The Danish botanist Wilhelm Ludwig Johannsen coined this word in 1909, in a German-language publication. He made Gen from the last syllable of pangene. Its deeper source is Ancient Greek geneá, meaning generation or descent, tied to a verb meaning to come into being.",
+ "tags": [
+  {
+   "quote": "Coined by Danish botanist",
+   "tag": "coined"
+  },
+  {
+   "quote": "from the last syllable of pangene",
+   "tag": "clipping"
+  },
+  {
+   "quote": "From German Gen",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "gene"
+}

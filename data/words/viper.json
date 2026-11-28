@@ -1,0 +1,65 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Doublet of weever and wyvern.",
+  "text": "Viper is a doublet of both weever and wyvern."
+ },
+ "gloss": "A venomous snake in the family Viperidae",
+ "myth": null,
+ "rev": 93425766,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=viper&oldid=93425766",
+ "stages": [
+  {
+   "form": "vīvipara",
+   "lang": "Latin",
+   "meaning": "viviparous",
+   "quote": "contracted from vīvipara f (“viviparous”, adj.)",
+   "relation": "origin"
+  },
+  {
+   "form": "vīpera",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin vīpera, contracted from",
+   "relation": "derived"
+  },
+  {
+   "form": "vipre",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French vipre, from Latin",
+   "relation": "inherited"
+  },
+  {
+   "form": "vipere",
+   "lang": "Middle French",
+   "meaning": "not stated",
+   "quote": "From Middle French vipere, from Old French",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "The viper is named for live birth. Latin vīpera was contracted from vīvipara, viviparous, which joins vīvus, alive, to parere, to bear. The word passed through Old French vipre and Middle French vipere on its way to English.",
+ "tags": [
+  {
+   "quote": "From Middle French vipere",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "from vīvus (“alive”, adj.) +‎ parere (“to bear”, verb)",
+   "tag": "compound"
+  },
+  {
+   "quote": "A venomous snake in the family Viperidae.",
+   "tag": "animal"
+  },
+  {
+   "quote": "Doublet of weever and wyvern.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "viper"
+}

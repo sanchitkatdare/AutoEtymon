@@ -1,0 +1,36 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "The operation or work of setting up the frame of a building.",
+  "text": "In the US, a raising can be the work of setting up the frame of a building."
+ },
+ "gloss": "Elevation",
+ "myth": null,
+ "rev": 92341470,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=raising&oldid=92341470",
+ "stages": [
+  {
+   "form": "reysynge",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "Inherited from Middle English reysynge",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Raising is a straightforward inheritance from Middle English reysynge. Its parts are still easy to see: it is equivalent to raise with the ending -ing.",
+ "tags": [
+  {
+   "quote": "Inherited from Middle English reysynge",
+   "tag": "inherited"
+  },
+  {
+   "quote": "equivalent to raise +‎ -ing",
+   "tag": "affixed"
+  }
+ ],
+ "word": "raising"
+}

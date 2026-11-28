@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1976-1981, US college slang",
+  "quote": "1976–1981 in US college slang."
+ },
+ "fun_fact": {
+  "quote": "John's a wuss.",
+  "text": "A 1976 Campus Slang typescript from the University of North Carolina at Chapel Hill includes the line \"John's a wuss.\""
+ },
+ "gloss": "A weak, ineffectual, cowardly, or timid person",
+ "myth": null,
+ "rev": 94595655,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=wuss&oldid=94595655",
+ "stages": [
+  {
+   "form": "wussy",
+   "lang": "English",
+   "meaning": "not stated",
+   "quote": "Perhaps abbreviated from wussy, or blend of wimp and puss.",
+   "relation": "origin"
+  }
+ ],
+ "status": "disputed",
+ "story": "Wuss came out of US college slang between 1976 and 1981. It is perhaps a shortening of the earlier wussy, or else a blend of wimp and puss.",
+ "tags": [
+  {
+   "quote": "Perhaps abbreviated from wussy",
+   "tag": "clipping"
+  },
+  {
+   "quote": "blend of wimp and puss",
+   "tag": "blend"
+  }
+ ],
+ "word": "wuss"
+}

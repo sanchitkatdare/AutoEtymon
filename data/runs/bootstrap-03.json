@@ -1,0 +1,553 @@
+{
+ "date": "2026-11-28",
+ "id": "bootstrap-03",
+ "kind": "bootstrap",
+ "model": "claude-opus-5-5",
+ "problems": [],
+ "promoted": true,
+ "score": {
+  "accepted": 40,
+  "agent_calls": 15,
+  "agent_seconds": 236.8,
+  "cost_usd": 1.2712,
+  "first_pass": 37,
+  "held": 1,
+  "tokens_in": 108726,
+  "tokens_out": 29834,
+  "violations": {
+   "date": 1,
+   "status": 1,
+   "unsupported": 4
+  },
+  "words": 41
+ },
+ "total_words": 120,
+ "traces": {
+  "analysis": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "anonymous": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "behave": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bolt": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bribe": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "bully": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "businessman": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "confirm": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "constable": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "cottage": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "date",
+       "detail": "first_use: the quote states no date"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "decorate": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "design": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "dictionary": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "distraction": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "dumpster": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "elephant": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "engine": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "entry": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "exit": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "finance": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "ginger": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "hail": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "handcuffs": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "keeper": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "lodge": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "luxury": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The Old French stage has relation 'borrowed' (from Latin luxuria). The source only says 'from Latin luxuria' and does not support borrowing rather than inheritance from Latin into Old French."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "myth": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "parlor": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "passenger": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "pencil": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "probation": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The shift calls it a 'supervised criminal sentence'. The source says nothing about supervision, only that convicts may stay in a community and go to jail if they violate conditions."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "quest": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "raising": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "shuttle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "spaghetti": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "sucker": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "tiger": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "vomit": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "voyage": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "yikes": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "result": "accepted"
+  },
+  "zombie": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The French zombi stage is given relation 'origin', placing French at the root of the Creole forms. The source lists French as a parallel partial route alongside the Creoles and says the word is ultimately from a Bantu language."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The stage gives Louisiana Creole zombi the relation \"origin\". The source says the word came only \"partially through\" Louisiana Creole, as one of three intermediaries, and is \"ultimately from a Bantu language\", so Louisiana Creole is not the origin."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "status",
+       "detail": "attested needs at least one stage"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "result": "held"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1379,
+   "seconds": 34.8,
+   "tokens_in": 7585,
+   "tokens_out": 4790
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.093,
+   "seconds": 5.7,
+   "tokens_in": 11102,
+   "tokens_out": 543
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1253,
+   "seconds": 32.8,
+   "tokens_in": 6863,
+   "tokens_out": 4446
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0835,
+   "seconds": 10.2,
+   "tokens_in": 8744,
+   "tokens_out": 1013
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0971,
+   "seconds": 20.9,
+   "tokens_in": 7739,
+   "tokens_out": 2684
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0499,
+   "seconds": 5.7,
+   "tokens_in": 5687,
+   "tokens_out": 558
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0287,
+   "seconds": 5.7,
+   "tokens_in": 4323,
+   "tokens_out": 634
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1081,
+   "seconds": 29.8,
+   "tokens_in": 6030,
+   "tokens_out": 3918
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0748,
+   "seconds": 6.7,
+   "tokens_in": 8662,
+   "tokens_out": 610
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1021,
+   "seconds": 26.5,
+   "tokens_in": 6053,
+   "tokens_out": 3613
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.069,
+   "seconds": 5.2,
+   "tokens_in": 8343,
+   "tokens_out": 450
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.1517,
+   "seconds": 38.0,
+   "tokens_in": 8127,
+   "tokens_out": 5261
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.1033,
+   "seconds": 7.1,
+   "tokens_in": 12158,
+   "tokens_out": 636
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0.0265,
+   "seconds": 5.8,
+   "tokens_in": 4123,
+   "tokens_out": 604
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0.0203,
+   "seconds": 1.9,
+   "tokens_in": 3187,
+   "tokens_out": 74
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "16th century",
+  "quote": "Occurring before the proper time; untimely, premature (especially of death). [from 16th c.]"
+ },
+ "fun_fact": {
+  "quote": "Childish in behavior; juvenile. [from 20th c.]",
+  "text": "The sense \"childish in behavior\" dates only from the 20th century."
+ },
+ "gloss": "Not fully formed or developed; childish in behavior",
+ "myth": null,
+ "rev": 93415281,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "Occurring before the proper time; untimely, especially of death",
+  "to": "Not fully developed; later, childish in behavior"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=immature&oldid=93415281",
+ "stages": [
+  {
+   "form": "immature",
+   "lang": "Middle French",
+   "meaning": "not stated",
+   "quote": "From Middle French immature.",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "English took immature from Middle French, where it had the same form. It partially displaced unripe, a word from Old English. On the surface, it divides into the negative im- and mature.",
+ "tags": [
+  {
+   "quote": "From Middle French immature.",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Childish in behavior; juvenile. [from 20th c.]",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "immature"
+}

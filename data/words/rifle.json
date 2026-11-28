@@ -1,0 +1,68 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A strip of wood covered with emery or a similar material, used for sharpening scythes.",
+  "text": "A rifle can also be a strip of wood covered with emery or a similar material, used for sharpening scythes."
+ },
+ "gloss": "A firearm fired from the shoulder, with a long, rifled barrel",
+ "myth": null,
+ "rev": 93719475,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "to rob, plunder, search through",
+  "to": "a firearm with a grooved barrel"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=rifle&oldid=93719475",
+ "stages": [
+  {
+   "form": "*rīfaną",
+   "lang": "Proto-Germanic",
+   "meaning": "not stated",
+   "quote": "frequentative of Proto-Germanic *rīfaną",
+   "relation": "origin"
+  },
+  {
+   "form": "riffilōn",
+   "lang": "Old High German",
+   "meaning": "not stated",
+   "quote": "from Old High German riffilōn",
+   "relation": "derived"
+  },
+  {
+   "form": "rifler",
+   "lang": "Old French",
+   "meaning": "to lightly scratch, scrape off, plunder",
+   "quote": "from Old French rifler (“to lightly scratch, scrape off, plunder”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "riflen",
+   "lang": "Middle English",
+   "meaning": "to rob, plunder, search through",
+   "quote": "From Middle English riflen (“to rob, plunder, search through”)",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "The gun's name began as a shortening of \"rifled gun\", after the spiral grooves inside its barrel. Behind it is Middle English riflen, to rob or search through, from an Old French verb meaning to scratch lightly, scrape off or plunder. That verb came from Old High German riffilōn, a frequentative of Proto-Germanic *rīfaną.",
+ "tags": [
+  {
+   "quote": "Originally short for “rifled gun”",
+   "tag": "clipping"
+  },
+  {
+   "quote": "from Old French rifler",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Originally short for “rifled gun”, referring to the spiral grooves inside the barrel.",
+   "tag": "war"
+  },
+  {
+   "quote": "Originally short for “rifled gun”, referring to the spiral grooves inside the barrel. From Middle English riflen (“to rob, plunder, search through”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "rifle"
+}

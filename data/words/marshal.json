@@ -1,0 +1,68 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "An official responsible for signalling track conditions to drivers (through use of flags), extinguishing fires, removing damaged cars from the track",
+  "text": "In motor racing, a marshal's duties include signalling with flags, putting out fires and removing damaged cars."
+ },
+ "gloss": "A high-ranking officer in the household of a medieval prince or lord",
+ "myth": null,
+ "rev": 93557007,
+ "run": "bootstrap-02",
+ "shift": {
+  "from": "horse-servant, groom",
+  "to": "high-ranking officer"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=marshal&oldid=93557007",
+ "stages": [
+  {
+   "form": "*marh + *skalk",
+   "lang": "Proto-West Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-West Germanic *marh + *skalk",
+   "relation": "origin"
+  },
+  {
+   "form": "mariscalcus",
+   "lang": "Medieval Latin",
+   "meaning": "groom, army commander, court dignitary",
+   "quote": "Medieval Latin mariscalcus (“groom, army commander, court dignitary”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "mareschal",
+   "lang": "Anglo-Norman",
+   "meaning": "farrier; military commander",
+   "quote": "from Anglo-Norman mareschal (“farrier; military commander”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "marschal",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English marschal",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "The marshal began among the horses: the word goes back to a Germanic compound meaning horse-servant, though whether it came through Frankish or Old High German is left open. In Medieval Latin, mariscalcus could be a groom, an army commander or a court dignitary. Anglo-Norman mareschal, a farrier or a military commander, then passed the word to Middle English.",
+ "tags": [
+  {
+   "quote": "marah-scalc (“horse-servant”)",
+   "tag": "animal"
+  },
+  {
+   "quote": "from Proto-West Germanic *marh + *skalk",
+   "tag": "compound"
+  },
+  {
+   "quote": "from Anglo-Norman mareschal (“farrier; military commander”)",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "mariscalcus (“groom, army commander, court dignitary”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "marshal"
+}

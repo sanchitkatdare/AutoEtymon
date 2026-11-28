@@ -1,0 +1,71 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To locate and attach to a host animal.",
+  "text": "Ticks go on quests too: in entomology, a tick quests when it locates and attaches to a host animal."
+ },
+ "gloss": "A journey or effort in pursuit of a goal",
+ "myth": null,
+ "rev": 93717631,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=quest&oldid=93717631",
+ "stages": [
+  {
+   "form": "quaerō",
+   "lang": "Latin",
+   "meaning": "to ask, seek",
+   "quote": "quaerō (“to ask, seek”)",
+   "relation": "origin"
+  },
+  {
+   "form": "quaesita",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "quaesita, the feminine past participle of quaerō",
+   "relation": "derived"
+  },
+  {
+   "form": "quaesta",
+   "lang": "Latin",
+   "meaning": "tribute, tax, inquiry, search",
+   "quote": "Latin quaesta (“tribute, tax, inquiry, search”)",
+   "relation": "derived"
+  },
+  {
+   "form": "queste",
+   "lang": "Old French",
+   "meaning": "acquisition, search, hunt",
+   "quote": "Old French queste (“acquisition, search, hunt”)",
+   "relation": "derived"
+  },
+  {
+   "form": "queste",
+   "lang": "Anglo-Norman",
+   "meaning": "not stated",
+   "quote": "partly from Anglo-Norman queste",
+   "relation": "derived"
+  },
+  {
+   "form": "quest, queste",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English quest, queste",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Quest reached Middle English by more than one path: partly through Anglo-Norman and Old French queste, and partly from their source, Latin quaesta. The Latin noun could mean a tribute or tax as well as an inquiry or search. Behind it lies quaerō, 'to ask, seek', and question is the word's doublet.",
+ "tags": [
+  {
+   "quote": "partly from Anglo-Norman queste, Old French queste",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of question.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "quest"
+}

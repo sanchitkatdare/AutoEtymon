@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Doublet of date.",
+  "text": "Data and date are doublets."
+ },
+ "gloss": "Plural of datum; recorded information used for reasoning, discussion or calculation",
+ "myth": null,
+ "rev": 95709149,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=data&oldid=95709149",
+ "stages": [
+  {
+   "form": "dō",
+   "lang": "Latin",
+   "meaning": "to give",
+   "quote": "neuter past participle of dō (“to give”)",
+   "relation": "origin"
+  },
+  {
+   "form": "datum",
+   "lang": "Latin",
+   "meaning": "that is given",
+   "quote": "nominative plural of datum (“that is given”)",
+   "relation": "derived"
+  },
+  {
+   "form": "data",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "Borrowed from Latin data",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Data was borrowed from Latin, where it was the plural of datum, \"that is given\". Datum was itself the neuter past participle of dō, \"to give\".",
+ "tags": [
+  {
+   "quote": "Borrowed from Latin data",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of date.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "data"
+}

@@ -1,0 +1,122 @@
+import argparse
+import datetime as dt
+import re
+import subprocess
+import sys
+
+from . import agents, examiner, publish, run, scout, store
+
+
+def check():
+    problems = examiner.examine(store.read_all(store.WORDS), store.read_all(store.SOURCES))
+    problems += examiner.replay(store.read_all(store.CASES))
+    # Privacy scan of everything that can become public.
+    private = re.compile(r"/Users/|/home/\w|/private/tmp|[\w.+-]+@[\w-]+\.[a-z]{2,}|sk-ant-|session_id\W{1,6}[0-9a-f]{8}-|-----BEGIN")
+    done = subprocess.run(["git", "ls-files", "-co", "--exclude-standard"], cwd=store.ROOT, capture_output=True, text=True)
+    if done.returncode:
+        problems.append("privacy scan did not run: git failed")
+    for name in done.stdout.splitlines():
+        path = store.ROOT / name
+        if name in ("autoetymon/__main__.py",) or not path.is_file():
+            continue
+        for match in private.finditer(path.read_text(encoding="utf-8", errors="ignore")):
+            if match[0].startswith("git@github.com") or match[0] == "git@github.com":
+                continue
+            problems.append(f"privacy: {name}: {match[0][:40]}")
+    return problems
+
+
+def calibrate():
+    data = store.read(store.CALIBRATION)
+    sources = {w: store.read(store.SOURCES / f"{w}.json") for w in {c["word"] for c in data["claims"]}}
+    items = [(f"c{i}", sources[c["word"]], {"word": c["word"], "story": c["claim"]}) for i, c in enumerate(data["claims"])]
+    verdicts, _ = agents.skeptic(items)
+    flagged = [not verdicts[i]["supported"] for i, _, _ in items]
+    bad = [not c["supported"] for c in data["claims"]]
+    hit = sum(f and b for f, b in zip(flagged, bad))
+    data["result"] = {"claims": len(bad), "unsupported": sum(bad), "caught": hit,
+                      "false_alarms": sum(f and not b for f, b in zip(flagged, bad)),
+                      "recall": round(hit / sum(bad), 3), "precision": round(hit / max(1, sum(flagged)), 3),
+                      "date": dt.date.today().isoformat()}
+    store.write(store.CALIBRATION, data)
+    for claim, f in zip(data["claims"], flagged):
+        if f == claim["supported"]:
+            print("wrong:", claim)
+    print(data["result"])
+
+
+def weekly(force, commit):
+    year, week, _ = dt.date.today().isocalendar()
+    run_id = f"{year}-W{week:02d}"
+    done = [r for r in store.read_all(store.RUNS) if r == run_id or r.startswith(run_id + "-")]
+    promoted = [r for r in done if store.read(store.RUNS / f"{r}.json")["promoted"]]
+    if promoted and not force:
+        sys.exit(f"{run_id} already ran. Use --force to run again.")
+    if done:
+        run_id += f"-{len(done) + 1}"
+    result = store.read(store.CALIBRATION).get("result") if store.CALIBRATION.exists() else None
+    if not result or result["recall"] < 0.8:
+        sys.exit("The Skeptic is not calibrated (recall below 0.80). Run: calibrate")
+    record = run.execute(run_id, "weekly", 7, 6.0)
+    if record["promoted"]:
+        run.propose_lesson(record)
+    publish.build()
+    problems = check()
+    print(record["score"], *record["problems"], *problems, sep="\n")
+    if not record["promoted"] or problems:
+        sys.exit(1)
+    if commit:
+        subprocess.run(["git", "add", "data", "evals", "harness", "site"], cwd=store.ROOT, check=True)
+        subprocess.run(["git", "commit", "-m", f"{run_id}: add 7 words"], cwd=store.ROOT, check=True)
+
+
+def decide(name, accept):
+    path = store.PROPOSALS / f"{name}.json"
+    proposal = store.read(path)
+    if proposal["status"] != "pending":
+        sys.exit("This proposal already has a decision.")
+    if accept:
+        if len(agents._lessons().splitlines()) >= 12:
+            sys.exit("12 lessons exist. Retire one first.")
+        text = store.LESSONS.read_text(encoding="utf-8") if store.LESSONS.exists() else "# Accepted lessons\n\n"
+        store.LESSONS.write_text(text + f"- {proposal['lesson']}\n", encoding="utf-8")
+    store.write(path, {**proposal, "status": "accepted" if accept else "rejected"})
+
+
+def main():
+    parser = argparse.ArgumentParser(prog="autoetymon")
+    sub = parser.add_subparsers(dest="command", required=True)
+    boot = sub.add_parser("bootstrap")
+    boot.add_argument("--count", type=int, default=200)
+    week = sub.add_parser("weekly")
+    week.add_argument("--force", action="store_true")
+    week.add_argument("--commit", action="store_true")
+    for name in ("pool", "site", "check", "calibrate"):
+        sub.add_parser(name)
+    for name in ("accept", "reject"):
+        sub.add_parser(name).add_argument("proposal")
+    args = parser.parse_args()
+    if args.command == "bootstrap":
+        while need := args.count - len(list(store.WORDS.glob("*.json"))):
+            # Each chunk promotes on its own, so a crash keeps earlier words.
+            number = len([r for r in store.read_all(store.RUNS) if r.startswith("bootstrap")]) + 1
+            if not run.execute(f"bootstrap-{number:02d}", "bootstrap", min(need, 40), 8.0)["promoted"]:
+                sys.exit(1)
+        publish.build()
+    elif args.command == "weekly":
+        weekly(args.force, args.commit)
+    elif args.command == "pool":
+        print(len(scout.build_pool()), "candidates")
+    elif args.command == "site":
+        print(len(publish.build()["words"]), "words")
+    elif args.command == "check":
+        problems = check()
+        print(*problems or ["OK"], sep="\n")
+        sys.exit(bool(problems))
+    elif args.command == "calibrate":
+        calibrate()
+    else:
+        decide(args.proposal, args.command == "accept")
+
+
+main()

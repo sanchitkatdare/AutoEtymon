@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "any state of the system associated with certain behaviours",
+  "text": "In computing, a mode can be any state of a system associated with certain behaviours."
+ },
+ "gloss": "A particular means of accomplishing something",
+ "myth": null,
+ "rev": 95889197,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "measure, due measure, rhythm, melody",
+  "to": "a particular means of accomplishing something"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=mode&oldid=95889197",
+ "stages": [
+  {
+   "form": "modus",
+   "lang": "Latin",
+   "meaning": "measure, due measure, rhythm, melody",
+   "quote": "from Latin modus (“measure, due measure, rhythm, melody”)",
+   "relation": "origin"
+  },
+  {
+   "form": "mode",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "From Old French mode (masculine)",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Mode came from the Old French masculine noun mode, which goes back to Latin modus. The Latin word covered measure and due measure, as well as rhythm and melody.",
+ "tags": [
+  {
+   "quote": "From Old French mode (masculine), from Latin modus",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of modus.",
+   "tag": "doublet"
+  },
+  {
+   "quote": "from Latin modus (“measure, due measure, rhythm, melody”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "mode"
+}

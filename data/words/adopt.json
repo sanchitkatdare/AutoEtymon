@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To beat an opponent ten times in a row.",
+  "text": "In chess slang, to adopt an opponent is to beat them ten times in a row."
+ },
+ "gloss": "To take by choice into a relationship, as a child or heir",
+ "myth": null,
+ "rev": 95708725,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=adopt&oldid=95708725",
+ "stages": [
+  {
+   "form": "optō",
+   "lang": "Latin",
+   "meaning": "to choose, desire",
+   "quote": "ad +‎ optō (“to choose, desire”)",
+   "relation": "origin"
+  },
+  {
+   "form": "adoptō",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin adoptō",
+   "relation": "affixed"
+  },
+  {
+   "form": "adopter",
+   "lang": "Middle French",
+   "meaning": "not stated",
+   "quote": "From Middle French adopter",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Choice is built into adopt. Latin adoptō joins ad to optō, meaning to choose or desire. The verb reached English through Middle French adopter.",
+ "tags": [
+  {
+   "quote": "From Middle French adopter",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "ad +‎ optō (“to choose, desire”)",
+   "tag": "affixed"
+  }
+ ],
+ "word": "adopt"
+}

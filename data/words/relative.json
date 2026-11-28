@@ -1,0 +1,57 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A type of adjective that inflects like a relative clause, rather than a true adjective, in certain Bantu languages.",
+  "text": "In linguistics, a relative can be a type of adjective in certain Bantu languages that inflects like a relative clause."
+ },
+ "gloss": "Connected to or depending on something else; comparative",
+ "myth": null,
+ "rev": 95643978,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=relative&oldid=95643978",
+ "stages": [
+  {
+   "form": "referō",
+   "lang": "Latin",
+   "meaning": "to carry back, to ascribe",
+   "quote": "referō (“to carry back, to ascribe”)",
+   "relation": "origin"
+  },
+  {
+   "form": "relātus",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "Latin relātus, perfect passive participle of referō",
+   "relation": "derived"
+  },
+  {
+   "form": "relātīvus",
+   "lang": "Late Latin",
+   "meaning": "not stated",
+   "quote": "from Late Latin relātīvus",
+   "relation": "derived"
+  },
+  {
+   "form": "relatif",
+   "lang": "Middle French",
+   "meaning": "not stated",
+   "quote": "From Middle French relatif",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Behind relative lies the Latin verb referō, \"to carry back, to ascribe\", built from re- (\"again\") and ferō (\"to bear or carry\"). Its participle relātus led to Late Latin relātīvus, which passed through Middle French relatif into English. As a noun, the word also names someone in the same family.",
+ "tags": [
+  {
+   "quote": "From Middle French relatif, from Late Latin relātīvus",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "from re- (“again”) + ferō (“to bear or carry”)",
+   "tag": "affixed"
+  }
+ ],
+ "word": "relative"
+}

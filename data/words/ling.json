@@ -1,0 +1,29 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": null,
+ "gloss": "A codlike saltwater fish of the genus Molva, often eaten as food",
+ "myth": null,
+ "rev": 95739568,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=ling&oldid=95739568",
+ "stages": [
+  {
+   "form": "lenge",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English lenge",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "This codlike fish was lenge in Middle English, a name of Germanic origin. It has a cognate in Old Norse langa, and it is probably related to the word long.",
+ "tags": [
+  {
+   "quote": "Any of various codlike saltwater fish often used as food by humans",
+   "tag": "animal"
+  }
+ ],
+ "word": "ling"
+}

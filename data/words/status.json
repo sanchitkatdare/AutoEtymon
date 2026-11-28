@@ -1,0 +1,36 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "plural statuses or status or (hypercorrect) stati",
+  "text": "The plural can be statuses or simply status, while stati is labelled hypercorrect."
+ },
+ "gloss": "A person's condition, position or standing relative to others",
+ "myth": null,
+ "rev": 95869572,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=status&oldid=95869572",
+ "stages": [
+  {
+   "form": "status",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "A learned borrowing from Latin status.",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Status is a learned borrowing, taken from Latin with its spelling unchanged. English has the same word in two other guises, its doublets state and estate. Its arrival displaced a native Old English word, hād, meaning rank or status.",
+ "tags": [
+  {
+   "quote": "A learned borrowing from Latin status.",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "A doublet of state and estate.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "status"
+}

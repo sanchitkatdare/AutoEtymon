@@ -1,0 +1,46 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Of or relating to a prince; princely.",
+  "text": "In an obsolete Latinate sense, principal could mean princely."
+ },
+ "gloss": "Primary; most important",
+ "myth": null,
+ "rev": 93716462,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=principal&oldid=93716462",
+ "stages": [
+  {
+   "form": "prīncipālis",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin prīncipālis",
+   "relation": "origin"
+  },
+  {
+   "form": "principal",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French principal",
+   "relation": "uncertain"
+  },
+  {
+   "form": "principal",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English principal",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Principal has kept a steady shape on its way into English. Behind it stands Latin prīncipālis, then Old French principal, and Middle English had the word in that very same spelling.",
+ "tags": [
+  {
+   "quote": "From Middle English principal, from Old French principal",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "principal"
+}

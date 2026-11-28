@@ -1,0 +1,64 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To cause (someone or something) to become, or appear to become, longer and thinner; to stretch.",
+  "text": "Spaghetti is also a verb: to spaghetti something can mean to stretch it longer and thinner, or to make it tangled."
+ },
+ "gloss": "A type of pasta made in long thin strings",
+ "myth": null,
+ "rev": 95637081,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=spaghetti&oldid=95637081",
+ "stages": [
+  {
+   "form": "σφάκος",
+   "lang": "Ancient Greek",
+   "meaning": "apple sage (Salvia pomifera)",
+   "quote": "probably from Ancient Greek σφάκος (sphákos, “apple sage (Salvia pomifera)”)",
+   "relation": "origin"
+  },
+  {
+   "form": "spagus",
+   "lang": "Latin",
+   "meaning": "twine",
+   "quote": "derived from Latin spagus (“twine”)",
+   "relation": "uncertain"
+  },
+  {
+   "form": "spago",
+   "lang": "Italian",
+   "meaning": "cord, string, twine; thread",
+   "quote": "from spago (“cord, string, twine; thread”)",
+   "relation": "derived"
+  },
+  {
+   "form": "spaghetto",
+   "lang": "Italian",
+   "meaning": "strand of spaghetti",
+   "quote": "spaghetto (“strand of spaghetti”), from spago (“cord, string, twine; thread”) + -etto (diminutive suffix)",
+   "relation": "affixed"
+  },
+  {
+   "form": "spaghetti",
+   "lang": "Italian",
+   "meaning": "not stated",
+   "quote": "borrowed from Italian spaghetti, the plural of spaghetto",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Spaghetti is an Italian plural: one strand is a spaghetto, built from spago, meaning cord, string or twine, and a diminutive suffix. Spago comes from Latin spagus, twine. Beyond that, the trail leads probably to an Ancient Greek word for apple sage, itself probably from Pre-Greek.",
+ "tags": [
+  {
+   "quote": "The noun is borrowed from Italian spaghetti",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "spaghetto (“strand of spaghetti”)",
+   "tag": "food"
+  }
+ ],
+ "word": "spaghetti"
+}

@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1830",
+  "quote": "Attested in English since 1830."
+ },
+ "fun_fact": {
+  "quote": "word, humour, companion, speech, account, rumour, fable",
+  "text": "The Greek source word could also mean humour or companion."
+ },
+ "gloss": "A traditional, often sacred story embodying a belief about the world",
+ "myth": null,
+ "rev": 93709149,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=myth&oldid=93709149",
+ "stages": [
+  {
+   "form": "μῦθος",
+   "lang": "Ancient Greek",
+   "meaning": "word, humour, companion, speech, account, rumour, fable",
+   "quote": "From Ancient Greek μῦθος (mûthos, “word, humour, companion, speech, account, rumour, fable”)",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Myth comes from Ancient Greek mûthos, a roomy word that covered word, speech, account, rumour and fable. English has had myth since 1830, and mythos is its doublet.",
+ "tags": [
+  {
+   "quote": "From Ancient Greek μῦθος",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of mythos.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "myth"
+}

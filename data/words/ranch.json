@@ -1,0 +1,42 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1808",
+  "quote": "Recorded since 1808, farm sense since 1831."
+ },
+ "fun_fact": {
+  "quote": "Cognate with English rank.",
+  "text": "Ranch is a cognate of English rank."
+ },
+ "gloss": "A large plot of land used for raising cattle, sheep or other livestock",
+ "myth": null,
+ "rev": 93970209,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "group of people who eat together",
+  "to": "a large plot of land used for raising livestock"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=ranch&oldid=93970209",
+ "stages": [
+  {
+   "form": "rancho",
+   "lang": "American Spanish",
+   "meaning": "small farm, group of farm huts",
+   "quote": "From American Spanish rancho (“small farm, group of farm huts”)",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Ranch came into English from American Spanish rancho, a small farm or group of farm huts. In Spanish the word originally meant a group of people who eat together. English has recorded it since 1808, with the farm sense following in 1831.",
+ "tags": [
+  {
+   "quote": "From American Spanish rancho",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "in Spanish originally “group of people who eat together.",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "ranch"
+}

@@ -1,0 +1,53 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A low-lying depression that fills with water after rain.",
+  "text": "In Australia, a soak is a low-lying depression that fills with water after rain."
+ },
+ "gloss": "To be saturated with liquid by being immersed in it",
+ "myth": null,
+ "rev": 95587905,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=soak&oldid=95587905",
+ "stages": [
+  {
+   "form": "*sūkaną",
+   "lang": "Proto-Germanic",
+   "meaning": "to suck",
+   "quote": "causative of Proto-Germanic *sūkaną (“to suck”)",
+   "relation": "origin"
+  },
+  {
+   "form": "*sukōną",
+   "lang": "Proto-Germanic",
+   "meaning": "to soak",
+   "quote": "from Proto-Germanic *sukōną (“to soak”)",
+   "relation": "derived"
+  },
+  {
+   "form": "socian",
+   "lang": "Old English",
+   "meaning": "to soak, steep",
+   "quote": "from Old English socian (“to soak, steep”",
+   "relation": "inherited"
+  },
+  {
+   "form": "soken",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English soken",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "To soak something is, at root, to make it suck. Old English socian literally meant \"to cause to suck (up)\", and it goes back to a Proto-Germanic verb formed as the causative of *sūkaną, \"to suck\". A Middle Dutch cognate kept that meaning, \"to cause to suck\".",
+ "tags": [
+  {
+   "quote": "From Middle English soken, from Old English socian",
+   "tag": "inherited"
+  }
+ ],
+ "word": "soak"
+}

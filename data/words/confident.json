@@ -1,0 +1,46 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(obsolete, derogatory) Forward, impudent.",
+  "text": "Calling someone confident could once be an insult: an obsolete, derogatory sense meant forward or impudent."
+ },
+ "gloss": "Very sure of something; self-assured",
+ "myth": null,
+ "rev": 93686068,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=confident&oldid=93686068",
+ "stages": [
+  {
+   "form": "confidere",
+   "lang": "Latin",
+   "meaning": "to trust fully, confide",
+   "quote": "present participle of confidere (“to trust fully, confide”)",
+   "relation": "origin"
+  },
+  {
+   "form": "confidens",
+   "lang": "Latin",
+   "meaning": "confident, i.e. self-confident, in a good or bad sense, bold, daring, audacious, impudent",
+   "quote": "from Latin confidens (“confident, i.e. self-confident, in a good or bad sense, bold, daring, audacious, impudent”)",
+   "relation": "derived"
+  },
+  {
+   "form": "confident",
+   "lang": "Middle French",
+   "meaning": "not stated",
+   "quote": "From Middle French confident, from Latin",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Confident came through Middle French from Latin confidens, the present participle of confidere, to trust fully. The Latin word described self-confidence in a good or bad sense, running from bold and daring to audacious and impudent.",
+ "tags": [
+  {
+   "quote": "From Middle French confident",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "confident"
+}

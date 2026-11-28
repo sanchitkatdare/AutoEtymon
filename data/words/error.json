@@ -1,0 +1,67 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(airzjan, “to lead astray”)",
+  "text": "Gothic has a related verb, airzjan, meaning \"to lead astray\"."
+ },
+ "gloss": "A mistake; the state or condition of being wrong",
+ "myth": null,
+ "rev": 95837540,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "wandering about",
+  "to": "a mistake or the state of being wrong"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=error&oldid=95837540",
+ "stages": [
+  {
+   "form": "errō",
+   "lang": "Latin",
+   "meaning": "to wander, to err",
+   "quote": "derived from the verb errō (“to wander, to err”)",
+   "relation": "origin"
+  },
+  {
+   "form": "error",
+   "lang": "Latin",
+   "meaning": "wandering about",
+   "quote": "from Latin error (“wandering about”, noun)",
+   "relation": "derived"
+  },
+  {
+   "form": "error",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "borrowed from Old French error",
+   "relation": "derived"
+  },
+  {
+   "form": "errour",
+   "lang": "Anglo-Norman",
+   "meaning": "not stated",
+   "quote": "from Anglo-Norman errour",
+   "relation": "borrowed"
+  },
+  {
+   "form": "errour",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English errour",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "To be in error was once to stray: Latin error meant \"wandering about\", from errō, \"to wander, to err\". The word moved through Old French and Anglo-Norman into Middle English as errour. There it displaced the native Old English dwield.",
+ "tags": [
+  {
+   "quote": "from Anglo-Norman errour, borrowed from Old French error",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "from Latin error (“wandering about”, noun)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "error"
+}

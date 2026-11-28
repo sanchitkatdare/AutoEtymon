@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "The general Old English word denoting \"traitor\" was lǣwa or lǣwend.",
+  "text": "The general Old English word for a traitor was lǣwa or lǣwend."
+ },
+ "gloss": "Someone who violates an allegiance and betrays their country",
+ "myth": null,
+ "rev": 95799419,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=traitor&oldid=95799419",
+ "stages": [
+  {
+   "form": "trāditor",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin trāditor",
+   "relation": "origin"
+  },
+  {
+   "form": "traïtor",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French traïtor",
+   "relation": "uncertain"
+  },
+  {
+   "form": "traitor",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English traitor, traitour, traytour",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Traitor runs from Latin trāditor through Old French traïtor into Middle English. It displaced the native word swike, from Old English swica, along with proditour and traditour, two rivals borrowed directly from Latin.",
+ "tags": [
+  {
+   "quote": "From Middle English traitor, traitour, traytour, from Old French traïtor",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of traditor and treason.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "traitor"
+}

@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "The space at the mouth of a level next to the shaft, widened to permit wagons to pass, or ore to be deposited for hoisting",
+  "text": "In mining, a lodge is the widened space beside a shaft where wagons pass or ore waits to be hoisted."
+ },
+ "gloss": "A building for recreational use, such as a hunting lodge or summer cabin",
+ "myth": null,
+ "rev": 94561090,
+ "run": "bootstrap-03",
+ "shift": {
+  "from": "an arbour or covered walk-way",
+  "to": "a building for recreational use, such as a summer cabin"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=lodge&oldid=94561090",
+ "stages": [
+  {
+   "form": "loge",
+   "lang": "Old French",
+   "meaning": "an arbour, a covered walk-way",
+   "quote": "from Old French loge (“an arbour, a covered walk-way”)",
+   "relation": "origin"
+  },
+  {
+   "form": "logge",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English logge",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Lodge comes from Old French loge, an arbour or covered walk-way, by way of Middle English logge. The source also points to Medieval Latin lobia and laubia, and to Old High German words for a porch and for a leaf. Loggia and lobby are its doublets.",
+ "tags": [
+  {
+   "quote": "from Old French loge",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of loggia and lobby.",
+   "tag": "doublet"
+  },
+  {
+   "quote": "an arbour, a covered walk-way",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "lodge"
+}

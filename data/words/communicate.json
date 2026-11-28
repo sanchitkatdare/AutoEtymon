@@ -1,0 +1,46 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "16th century",
+  "quote": "[from 16th c.]"
+ },
+ "fun_fact": {
+  "quote": "To receive the bread and wine at a celebration of the Eucharist",
+  "text": "In Christianity, to communicate can mean to receive the bread and wine at the Eucharist."
+ },
+ "gloss": "To impart or transmit information or knowledge to someone; to make known",
+ "myth": null,
+ "rev": 93685801,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=communicate&oldid=93685801",
+ "stages": [
+  {
+   "form": "commūnis",
+   "lang": "Latin",
+   "meaning": "common",
+   "quote": "from commūnis (“common”) +‎ -icō",
+   "relation": "origin"
+  },
+  {
+   "form": "commūnicō",
+   "lang": "Latin",
+   "meaning": "share, impart; make common",
+   "quote": "commūnicō (“share, impart; make common”)",
+   "relation": "affixed"
+  }
+ ],
+ "status": "attested",
+ "story": "To communicate is, at its root, to make something common. English adapted the word from the past participial stem of Latin commūnicō, meaning to share, impart or make common, and added the verb ending -ate. The Latin verb was itself built on commūnis, meaning common.",
+ "tags": [
+  {
+   "quote": "Adapted borrowing of Latin",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "-ate (verb-forming suffix)",
+   "tag": "affixed"
+  }
+ ],
+ "word": "communicate"
+}

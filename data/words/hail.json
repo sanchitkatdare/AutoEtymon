@@ -1,0 +1,57 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Root-cognates outside of Germanic include Ancient Greek κάχληξ (kákhlēx, “pebble”)",
+  "text": "If the pebble theory is right, hail has a root-cognate in Ancient Greek kákhlēx, pebble."
+ },
+ "gloss": "Balls or pieces of ice falling as precipitation",
+ "myth": null,
+ "rev": 95708056,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=hail&oldid=95708056",
+ "stages": [
+  {
+   "form": "*haglaz",
+   "lang": "Proto-Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-Germanic *haglaz, of uncertain origin",
+   "relation": "origin"
+  },
+  {
+   "form": "*hagl",
+   "lang": "Proto-West Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-West Germanic *hagl, from",
+   "relation": "inherited"
+  },
+  {
+   "form": "hæġl, hæġel, hagol",
+   "lang": "Old English",
+   "meaning": "hail",
+   "quote": "from Old English hæġl, hæġel, hagol (“hail”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "hayl, haul",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English hayl, haul",
+   "relation": "inherited"
+  }
+ ],
+ "status": "disputed",
+ "story": "Hail can be followed back through Old English and Proto-West Germanic to Proto-Germanic *haglaz, but there the origin becomes uncertain. One proposal takes it from a Proto-Indo-European word for pebble. The other sees a reduplication of a root meaning cold.",
+ "tags": [
+  {
+   "quote": "from Proto-West Germanic *hagl, from Proto-Germanic *haglaz",
+   "tag": "inherited"
+  },
+  {
+   "quote": "from Old English hæġl, hæġel, hagol (“hail”)",
+   "tag": "nature"
+  }
+ ],
+ "word": "hail"
+}

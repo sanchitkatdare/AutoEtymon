@@ -1,0 +1,53 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "To win the entire pot in a hand in which the pot was split.",
+  "text": "In poker slang, to scoop is to win the entire pot in a hand where the pot was split."
+ },
+ "gloss": "A cup-shaped or bowl-shaped tool, usually with a handle, for lifting loose or soft material",
+ "myth": null,
+ "rev": 95634086,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=scoop&oldid=95634086",
+ "stages": [
+  {
+   "form": "*(s)kep-",
+   "lang": "Proto-Indo-European",
+   "meaning": "to cut, to scrape, to hack",
+   "quote": "from Proto-Indo-European *(s)kep- (“to cut, to scrape, to hack”)",
+   "relation": "origin"
+  },
+  {
+   "form": "*skuppǭ, *skuppijǭ",
+   "lang": "Proto-Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-Germanic *skuppǭ, *skuppijǭ",
+   "relation": "inherited"
+  },
+  {
+   "form": "scoep, scuep, schope, schoepe",
+   "lang": "Middle Dutch",
+   "meaning": "bucket for bailing water",
+   "quote": "Middle Dutch scoep, scuep, schope, schoepe (“bucket for bailing water”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "scope, schoupe",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English scope, schoupe, a borrowing from Middle Dutch",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Middle English borrowed scope or schoupe from Middle Dutch, where one set of forms meant a bucket for bailing water and another meant a scoop or shovel. Behind them stand Proto-Germanic forms and a Proto-Indo-European root meaning to cut, scrape or hack. The word is related to English shovel.",
+ "tags": [
+  {
+   "quote": "a borrowing from Middle Dutch",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "scoop"
+}

@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A collective noun for a group of squid.",
+  "text": "Squad is also an informal collective noun for a group of squid."
+ },
+ "gloss": "A group of people organized for some common purpose, usually about ten members",
+ "myth": null,
+ "rev": 93724441,
+ "run": "bootstrap-02",
+ "shift": {
+  "from": "square",
+  "to": "a group of people organized for some common purpose"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=squad&oldid=93724441",
+ "stages": [
+  {
+   "form": "squadra",
+   "lang": "Italian",
+   "meaning": "square",
+   "quote": "Italian squadra (“square”)",
+   "relation": "origin"
+  },
+  {
+   "form": "escouade",
+   "lang": "French",
+   "meaning": "not stated",
+   "quote": "From French escouade, from Italian squadra",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "A squad is, at root, a square. English took the word from French escouade, which came from Italian squadra, meaning \"square\". That makes squad and square a pair of doublets, joined by squadra itself.",
+ "tags": [
+  {
+   "quote": "From French escouade, from Italian squadra",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of squadra and square.",
+   "tag": "doublet"
+  },
+  {
+   "quote": "Italian squadra (“square”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "squad"
+}

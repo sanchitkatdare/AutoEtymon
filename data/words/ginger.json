@@ -1,0 +1,93 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "West of Scotland, especially Glasgow, countable and uncountable) Any fizzy soft drink",
+  "text": "In the west of Scotland, especially Glasgow, ginger can mean any fizzy soft drink."
+ },
+ "gloss": "The pungent aromatic rhizome of Zingiber officinale, used as a spice",
+ "myth": null,
+ "rev": 95458782,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=ginger&oldid=95458782",
+ "stages": [
+  {
+   "form": "𑀇𑀜𑁆𑀘𑀺𑀯𑁂𑀭𑁆 (iñcivēr)",
+   "lang": "Old Tamil",
+   "meaning": "compound of “ginger” and “root”",
+   "quote": "ultimately from Old Tamil 𑀇𑀜𑁆𑀘𑀺𑀯𑁂𑀭𑁆 (iñcivēr)",
+   "relation": "origin"
+  },
+  {
+   "form": "𑀲𑀺𑀁𑀕𑀺𑀯𑁂𑀭 (siṃgivera)",
+   "lang": "Sauraseni Prakrit",
+   "meaning": "not stated",
+   "quote": "from Sauraseni Prakrit 𑀲𑀺𑀁𑀕𑀺𑀯𑁂𑀭 (siṃgivera)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "ζιγγίβερις (zingíberis)",
+   "lang": "Late Ancient Greek",
+   "meaning": "not stated",
+   "quote": "from Late Ancient Greek ζιγγίβερις (zingíberis)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "zingiberi",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin zingiberi, from Late Ancient Greek",
+   "relation": "borrowed"
+  },
+  {
+   "form": "gingiber, zingiber",
+   "lang": "Medieval Latin",
+   "meaning": "not stated",
+   "quote": "from Medieval Latin gingiber, zingiber, from Latin",
+   "relation": "inherited"
+  },
+  {
+   "form": "gingifer, gingiber",
+   "lang": "Old English",
+   "meaning": "not stated",
+   "quote": "from Old English gingifer, gingiber (influenced by Old French gingembre)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "gingivere",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "alteration of gingivere, from Old English",
+   "relation": "inherited"
+  },
+  {
+   "form": "gingere",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "Inherited from Middle English gingere, alteration of gingivere",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "Ginger began as an Old Tamil compound, iñcivēr, joining the word for ginger to the word for root. It passed through Sauraseni Prakrit, Late Ancient Greek and Latin before reaching Old English. Old French gingembre influenced the Old English form, and Middle English altered gingivere to gingere.",
+ "tags": [
+  {
+   "quote": "(iñci, “ginger”) and 𑀯𑁂𑀭𑁆 (vēr, “root”)",
+   "tag": "plant"
+  },
+  {
+   "quote": "a compound of",
+   "tag": "compound"
+  },
+  {
+   "quote": "from Medieval Latin gingiber, zingiber",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Inherited from Middle English gingere",
+   "tag": "inherited"
+  }
+ ],
+ "word": "ginger"
+}

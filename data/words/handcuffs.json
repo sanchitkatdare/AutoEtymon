@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1775",
+  "quote": "1775, from hand +‎ cuff"
+ },
+ "fun_fact": {
+  "quote": "Any abstract constraint, such as rules, regulations, or lack of resources.",
+  "text": "Handcuffs can also be figurative, meaning any abstract constraint such as rules or lack of resources."
+ },
+ "gloss": "Two connected metal rings designed to fasten around a person's wrists",
+ "myth": null,
+ "rev": 95847436,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=handcuffs&oldid=95847436",
+ "stages": [
+  {
+   "form": "hand +‎ cuff",
+   "lang": "English",
+   "meaning": "cuff: end of shirtsleeve",
+   "quote": "from hand +‎ cuff (“end of shirtsleeve”)",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Dated to 1775, handcuffs joins hand to cuff, the end of a shirtsleeve. Old English had a similar word, handcops, from hand and cops, 'fetter, chains', and it possibly influenced the modern one. But with centuries between the two, handcuffs is generally analyzed as a re-invention.",
+ "tags": [
+  {
+   "quote": "from hand +‎ cuff (“end of shirtsleeve”)",
+   "tag": "compound"
+  },
+  {
+   "quote": "from hand +‎ cuff",
+   "tag": "body"
+  }
+ ],
+ "word": "handcuffs"
+}

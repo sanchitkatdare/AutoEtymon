@@ -1,0 +1,74 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "c. 1480",
+  "quote": "[from c. 1480]"
+ },
+ "fun_fact": {
+  "quote": "(intransitive, rare) To compile a dictionary.",
+  "text": "Dictionary can be a verb, meaning to look something up in a dictionary, to add it to one, or, rarely, to compile one."
+ },
+ "gloss": "A reference work listing words, usually alphabetically, and explaining their meanings",
+ "myth": null,
+ "rev": 93780484,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=dictionary&oldid=93780484",
+ "stages": [
+  {
+   "form": "dīcō",
+   "lang": "Latin",
+   "meaning": "to speak",
+   "quote": "perfect past participle of dīcō (“to speak”)",
+   "relation": "origin"
+  },
+  {
+   "form": "dictus",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from dictus, perfect past participle of dīcō",
+   "relation": "derived"
+  },
+  {
+   "form": "dictiō",
+   "lang": "Latin",
+   "meaning": "a speaking",
+   "quote": "from dictiō (“a speaking”)",
+   "relation": "derived"
+  },
+  {
+   "form": "dictiōnārius",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin dictiōnārius, from dictiō",
+   "relation": "affixed"
+  },
+  {
+   "form": "dictiōnārium",
+   "lang": "Medieval Latin",
+   "meaning": "not stated",
+   "quote": "Medieval Latin dictiōnārium, from Latin dictiōnārius",
+   "relation": "derived"
+  },
+  {
+   "form": "dixionare",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English dixionare, a learned borrowing from Medieval Latin dictiōnārium",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "This book of written words has its roots in speech. Latin dīcō, to speak, had the participle dictus, which led to dictiō, a speaking, and on to dictiōnārius. Medieval Latin dictiōnārium then entered Middle English as dixionare, a learned borrowing.",
+ "tags": [
+  {
+   "quote": "a learned borrowing from Medieval Latin dictiōnārium",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "By surface analysis, diction +‎ -ary.",
+   "tag": "affixed"
+  }
+ ],
+ "word": "dictionary"
+}

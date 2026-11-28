@@ -1,0 +1,67 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "14th century",
+  "quote": "A large construction used in warfare, such as a battering ram, catapult etc. [from 14th c.]"
+ },
+ "fun_fact": {
+  "quote": "(transitive, obsolete) To assault with an engine.",
+  "text": "To engine once meant to attack with an engine, a sense now obsolete."
+ },
+ "gloss": "A complex mechanical device that converts energy into useful motion or physical effects",
+ "myth": null,
+ "rev": 95798166,
+ "run": "bootstrap-03",
+ "shift": {
+  "from": "innate quality, genius, an invention",
+  "to": "a device that converts energy into useful motion"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=engine&oldid=95798166",
+ "stages": [
+  {
+   "form": "ingenium",
+   "lang": "Latin",
+   "meaning": "innate or natural quality, nature, genius, an invention, (Late Latin) a war-engine, battering-ram",
+   "quote": "from Latin ingenium (“innate or natural quality, nature, genius, a genius, an invention, (in Late Latin) a war-engine, battering-ram”)",
+   "relation": "origin"
+  },
+  {
+   "form": "engin",
+   "lang": "Old French",
+   "meaning": "skill, cleverness, war machine",
+   "quote": "Old French engin (“skill, cleverness, war machine”)",
+   "relation": "inherited"
+  },
+  {
+   "form": "engine",
+   "lang": "Anglo-Norman",
+   "meaning": "not stated",
+   "quote": "from Anglo-Norman engine",
+   "relation": "inherited"
+  },
+  {
+   "form": "engyn",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English engyn",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "The engine began in the mind. Latin ingenium meant an inborn quality, nature or genius, and also an invention, and in Late Latin it could be a battering-ram. Old French engin kept both sides, meaning skill and cleverness as well as a war machine, and the word came through Anglo-Norman into Middle English.",
+ "tags": [
+  {
+   "quote": "from Anglo-Norman engine",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "a war-engine, battering-ram",
+   "tag": "war"
+  },
+  {
+   "quote": "innate or natural quality, nature, genius",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "engine"
+}

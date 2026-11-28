@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Good breeding; nobility of stock.",
+  "text": "In an archaic sense, generosity meant good breeding or nobility of stock."
+ },
+ "gloss": "The trait of being willing to donate money, resources, or time",
+ "myth": null,
+ "rev": 93696719,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=generosity&oldid=93696719",
+ "stages": [
+  {
+   "form": "generōsitās",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "from Latin generōsitās",
+   "relation": "origin"
+  },
+  {
+   "form": "generosite",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English generosite",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Generosity came into English by way of Middle English generosite, from Latin generōsitās. Its makeup is equivalent to generous plus -ity.",
+ "tags": [
+  {
+   "quote": "From Middle English generosite, from Latin generōsitās",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "generosity"
+}

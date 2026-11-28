@@ -1,0 +1,32 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A young hunting bird that can fly and is taken while it is still in its first year.",
+  "text": "In falconry, a passenger is a young hunting bird that can fly and is taken while still in its first year."
+ },
+ "gloss": "One who travels in a vehicle without operating it or being a crew member",
+ "myth": null,
+ "rev": 95587345,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=passenger&oldid=95587345",
+ "stages": [
+  {
+   "form": "passagier",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "From Old French passagier with intrusive n",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Passenger comes from Old French passagier, but English slipped in an extra n that has no place in the French form. The source calls it an intrusive n and points to messenger for comparison. In an obsolete sense, a passenger was simply a passer-by or wayfarer.",
+ "tags": [
+  {
+   "quote": "From Old French passagier",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "passenger"
+}

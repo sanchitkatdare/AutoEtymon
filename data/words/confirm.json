@@ -1,0 +1,64 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "(Singlish, Manglish) For sure, definitely.",
+  "text": "In Singlish and Manglish, confirm can be an adverb meaning \"for sure\" or \"definitely\"."
+ },
+ "gloss": "To strengthen; to make firm or resolute",
+ "myth": null,
+ "rev": 93686125,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=confirm&oldid=93686125",
+ "stages": [
+  {
+   "form": "firmus",
+   "lang": "Latin",
+   "meaning": "firm",
+   "quote": "from firmus (“firm”)",
+   "relation": "origin"
+  },
+  {
+   "form": "firmāre",
+   "lang": "Latin",
+   "meaning": "to make firm",
+   "quote": "firmāre (“to make firm”)",
+   "relation": "derived"
+  },
+  {
+   "form": "cōnfirmāre",
+   "lang": "Latin",
+   "meaning": "to make firm, strengthen, establish",
+   "quote": "from Latin cōnfirmāre (“to make firm, strengthen, establish”)",
+   "relation": "affixed"
+  },
+  {
+   "form": "confermer",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French confermer",
+   "relation": "inherited"
+  },
+  {
+   "form": "confirmen",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English confirmen, confermen",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "To confirm something is, at root, to firm it up. Latin joined con-, meaning together, to a verb meaning to make firm, itself built on firmus. The result passed through Old French into Middle English.",
+ "tags": [
+  {
+   "quote": "from con- (“together”) + firmāre (“to make firm”)",
+   "tag": "affixed"
+  },
+  {
+   "quote": "from Old French confermer",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "confirm"
+}

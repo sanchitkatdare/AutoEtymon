@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1350 to 1470",
+  "quote": "First attested from 1350 to 1470"
+ },
+ "fun_fact": {
+  "quote": "No longer being acted upon by the geologic forces that formed it.",
+  "text": "In geology, something is abandoned when the geologic forces that formed it no longer act upon it."
+ },
+ "gloss": "No longer maintained by its former owners or residents; deserted",
+ "myth": null,
+ "rev": 93738019,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=abandoned&oldid=93738019",
+ "stages": [
+  {
+   "form": "abandoned",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English abandoned",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Abandoned comes from a Middle English word spelled just the same, equivalent to abandon plus -ed. Its earliest dated sense describes people given up to vice. The deserted sense is dated to the late 15th century, and the uninhibited one to the late 17th.",
+ "tags": [
+  {
+   "quote": "equivalent to abandon +‎ -ed",
+   "tag": "affixed"
+  },
+  {
+   "quote": "From Middle English abandoned",
+   "tag": "inherited"
+  }
+ ],
+ "word": "abandoned"
+}

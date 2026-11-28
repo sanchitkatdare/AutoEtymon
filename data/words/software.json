@@ -1,0 +1,39 @@
+{
+ "added": "2026-11-28",
+ "first_use": {
+  "label": "1958, John W. Tukey",
+  "quote": "Coined by John Tukey in 1958."
+ },
+ "fun_fact": {
+  "quote": "The human beings involved in warfare, as opposed to hardware",
+  "text": "In military use, software can mean the human beings involved in warfare, as opposed to hardware."
+ },
+ "gloss": "Encoded computer instructions, usually modifiable",
+ "myth": null,
+ "rev": 95568386,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=software&oldid=95568386",
+ "stages": [
+  {
+   "form": "soft",
+   "lang": "English",
+   "meaning": "not stated",
+   "quote": "Computing sense from soft +‎ -ware",
+   "relation": "origin"
+  }
+ ],
+ "status": "attested",
+ "story": "Software in the computing sense was coined by John Tukey in 1958, joining soft to -ware as a counterpart to hardware, the computer itself. The word already had an earlier life, naming tangible products with a soft texture. That use may have faded from common usage before the computing sense was created.",
+ "tags": [
+  {
+   "quote": "Coined by John Tukey in 1958.",
+   "tag": "coined"
+  },
+  {
+   "quote": "soft +‎ -ware",
+   "tag": "affixed"
+  }
+ ],
+ "word": "software"
+}

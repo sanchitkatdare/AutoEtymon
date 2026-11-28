@@ -1,0 +1,75 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Not predominantly red or blue, but having a mixture of Democrat and Republican support.",
+  "text": "In US politics, purple describes a mixture of Democrat and Republican support."
+ },
+ "gloss": "A colour between red and blue",
+ "myth": null,
+ "rev": 95823527,
+ "run": "bootstrap-02",
+ "shift": {
+  "from": "Purple-fish; purple dye, shellfish",
+  "to": "A colour between red and blue"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=purple&oldid=95823527",
+ "stages": [
+  {
+   "form": "πορφύρα",
+   "lang": "Ancient Greek",
+   "meaning": "purple-fish",
+   "quote": "from Ancient Greek πορφύρα (porphúra, “purple-fish”), perhaps of Semitic origin",
+   "relation": "origin"
+  },
+  {
+   "form": "purpura",
+   "lang": "Latin",
+   "meaning": "purple dye, shellfish",
+   "quote": "from Latin purpura (“purple dye, shellfish”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "purpure",
+   "lang": "Old English",
+   "meaning": "purple colour",
+   "quote": "taken from Old English purpure (“purple colour”, noun)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "purpul",
+   "lang": "Old English",
+   "meaning": "purple",
+   "quote": "from Old English purpul (“purple”, adjective)",
+   "relation": "derived"
+  },
+  {
+   "form": "purple",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English purple, purpel",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Purple began with a sea creature: Greek porphúra was the \"purple-fish\", a word perhaps of Semitic origin. Latin purpura meant both the dye and the shellfish, and Old English took it up as a colour word. Purple displaced the native words weolocrēad and brūnbasu, and it came to mean imperial power because emperors and kings wore the colour.",
+ "tags": [
+  {
+   "quote": "πορφύρα (porphúra, “purple-fish”)",
+   "tag": "animal"
+  },
+  {
+   "quote": "from Latin purpura (“purple dye, shellfish”)",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of purpura and purpure.",
+   "tag": "doublet"
+  },
+  {
+   "quote": "from Latin purpura (“purple dye, shellfish”), from Ancient Greek πορφύρα (porphúra, “purple-fish”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "purple"
+}

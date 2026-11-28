@@ -1,0 +1,46 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A line above or below a hanging net, to which the net is attached in order to strengthen it.",
+  "text": "In American spelling, a meter can also be a line above or below a hanging net, attached to strengthen it."
+ },
+ "gloss": "A device that measures things",
+ "myth": null,
+ "rev": 95605163,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "person who measures",
+  "to": "device that measures"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=meter&oldid=95605163",
+ "stages": [
+  {
+   "form": "metend",
+   "lang": "Old English",
+   "meaning": "one who measures or metes",
+   "quote": "perhaps (with change in suffix) from Old English metend (“one who measures or metes”)",
+   "relation": "origin"
+  },
+  {
+   "form": "metere",
+   "lang": "Middle English",
+   "meaning": "one who measures, measurer",
+   "quote": "From Middle English metere (“one who measures, measurer”)",
+   "relation": "uncertain"
+  }
+ ],
+ "status": "disputed",
+ "story": "The first meters were people: Middle English metere meant one who measures. It perhaps comes, with a change of suffix, from Old English metend, and amounts to mete, to measure, plus -er. The jump from measuring person to measuring device was probably helped along by the -meter in words like barometer.",
+ "tags": [
+  {
+   "quote": "The transference from \"person who measures\" to \"device that measures\"",
+   "tag": "meaning-shift"
+  },
+  {
+   "quote": "equivalent to mete (“to measure”) +‎ -er",
+   "tag": "affixed"
+  }
+ ],
+ "word": "meter"
+}

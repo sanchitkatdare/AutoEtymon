@@ -1,0 +1,120 @@
+"""Scout: build the candidate pool, fetch and pin sources. Code only."""
+import json
+import random
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+from . import store
+
+API = "https://en.wiktionary.org/w/api.php?"
+SEED = 20261128
+DELAY = 1.5  # seconds between requests, to respect the rate limit
+RANKS = [f"{a}-{a + 999}" for a in range(3001, 10000, 1000)]
+BLOCK = re.compile(r"fuck|shit|bitch|whore|slut|nigg|fag|cunt|dick|cock|porn|rape|rapis|retard|tits|pussy|bastard|"
+                   r"spic|chink|kike|damn|crap|piss|arse|asshole|sperm|penis|vagina|orgasm|erotic|horny|boob|hooker|"
+                   r"hell|suicid|molest|screw|butt|sex|naked|nude|whor|ass$|asses")
+WORD = re.compile(r"[a-z]{4,20}")
+
+
+def api(**params):
+    url = API + urllib.parse.urlencode({"format": "json", "formatversion": 2, "maxlag": 5, **params})
+    request = urllib.request.Request(url, headers={"User-Agent": "AutoEtymon/0.1 (word-origin demo)"})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                data = json.load(response)
+            if "error" not in data:
+                return data
+            error = data["error"]["code"]
+            wait = 5
+        except urllib.error.HTTPError as exc:
+            error, wait = str(exc), int(exc.headers.get("Retry-After") or 20)
+        except OSError as exc:
+            error, wait = str(exc), 5
+        time.sleep(min(wait, 120) + 5 * attempt)
+    raise RuntimeError(f"Wiktionary request failed: {error}")
+
+
+def build_pool():
+    words = set()
+    for ranks in RANKS:
+        page = api(action="parse", prop="links", page=f"Wiktionary:Frequency lists/TV/2006/{ranks}", redirects=1)
+        words |= {x["title"] for x in page["parse"]["links"]
+                  if x["ns"] == 0 and WORD.fullmatch(x["title"]) and not BLOCK.search(x["title"])}
+    words = sorted(words)
+    random.Random(SEED).shuffle(words)
+    store.write(store.POOL, words)
+    return words
+
+
+def parse_english(extract):
+    """Return (etymology, senses) for the first English etymology, or None."""
+    match = re.search(r"^== English ==\n(.*?)(?=^== [^=]|\Z)", extract, re.S | re.M)
+    if not match:
+        return None
+    parts = re.split(r"^={3,5} (.+?) ={3,5}$", match[1], flags=re.M)
+    sections = list(zip(parts[1::2], parts[2::2]))
+    found = next((i for i, (title, _) in enumerate(sections) if re.fullmatch(r"Etymology( 1)?", title)), None)
+    if found is None:
+        return None
+    etymology = re.sub(r"\n{2,}", "\n", sections[found][1]).strip()
+    kinds = r"(Noun|Verb|Adjective|Adverb|Interjection|Preposition|Conjunction|Pronoun|Determiner)"
+    senses = []
+    for title, body in sections[found + 1:]:
+        if title.startswith("Etymology"):
+            break
+        if re.fullmatch(kinds, title):
+            senses.append(f"{title}: " + re.sub(r"\n{2,}", "\n", body).strip()[:700])
+    return etymology[:6000], "\n".join(senses)[:1800]
+
+
+def qualifies(etymology, senses):
+    inflected = re.match(r"(plural of|\w+[- ]?person|simple past|present participle|past participle)", etymology, re.I)
+    return len(etymology) >= 60 and bool(senses) and not inflected
+
+
+def fetch(word):
+    """Return the pinned source. Fetch it once only. None if the word does not qualify."""
+    path = store.SOURCES / f"{word}.json"
+    if path.exists():
+        return store.read(path)
+    page = api(action="query", prop="extracts|revisions", explaintext=1, rvprop="ids|timestamp",
+               titles=word)["query"]["pages"][0]
+    time.sleep(DELAY)
+    parsed = parse_english(page.get("extract", ""))
+    if not parsed or not qualifies(*parsed):
+        return None
+    revision = page["revisions"][0]
+    source = {"word": word, "rev": revision["revid"], "rev_date": revision["timestamp"][:10],
+              "url": f"https://en.wiktionary.org/w/index.php?title={word}&oldid={revision['revid']}",
+              "etymology": parsed[0], "senses": parsed[1]}
+    store.write(path, source)
+    return source
+
+
+def related_form(word, taken):
+    """Reject simple inflections of words that the atlas already has."""
+    endings = ("s", "es", "d", "ed", "ing", "r", "er", "ly")
+    stems = {word[:-len(e)] for e in endings if word.endswith(e) and len(word) - len(e) >= 3}
+    return any(s in taken or s + "e" in taken for s in stems)
+
+
+def pick(count, taken, skip=()):
+    """Pick the next qualifying words from the shuffled pool."""
+    pool = store.read(store.POOL) if store.POOL.exists() else build_pool()
+    rejected = set(store.read(store.REJECTED)) if store.REJECTED.exists() else set()
+    chosen = []
+    for word in pool:
+        if len(chosen) == count:
+            break
+        if word in taken or word in skip or word in rejected or related_form(word, set(taken) | set(chosen)):
+            continue
+        if fetch(word):
+            chosen.append(word)
+        else:
+            rejected.add(word)
+            store.write(store.REJECTED, sorted(rejected))
+    return chosen

@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Used as a placeholder verb for any verb out of a set of related verbs. [from 19th c.]",
+  "text": "Anything can even be a verb, a colloquial placeholder in use since the 19th century."
+ },
+ "gloss": "Any object, act, state, event or fact whatsoever",
+ "myth": null,
+ "rev": 95855120,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=anything&oldid=95855120",
+ "stages": [
+  {
+   "form": "ǣniġ þing",
+   "lang": "Old English",
+   "meaning": "any thing",
+   "quote": "from earlier ǣniġ þing (literally “any thing”)",
+   "relation": "origin"
+  },
+  {
+   "form": "aniþing",
+   "lang": "Late Old English",
+   "meaning": "not stated",
+   "quote": "from Late Old English aniþing",
+   "relation": "compound"
+  },
+  {
+   "form": "anything",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English anything, enything, onything",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Anything began as two words, ǣniġ þing, literally \"any thing\". By Late Old English they appear joined as aniþing, and Middle English spelled the result anything, enything or onything. The modern word still matches any plus thing.",
+ "tags": [
+  {
+   "quote": "From Middle English anything, enything, onything, from Late Old English aniþing",
+   "tag": "inherited"
+  },
+  {
+   "quote": "equivalent to any +‎ thing",
+   "tag": "compound"
+  }
+ ],
+ "word": "anything"
+}

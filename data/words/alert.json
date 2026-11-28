@@ -1,0 +1,60 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "Synonym of bell (“bell character”)",
+  "text": "In computing, alert is a synonym of the bell character."
+ },
+ "gloss": "Attentive; awake; on guard",
+ "myth": null,
+ "rev": 95524647,
+ "run": "bootstrap-01",
+ "shift": {
+  "from": "to the height",
+  "to": "attentive; on guard"
+ },
+ "source_url": "https://en.wiktionary.org/w/index.php?title=alert&oldid=95524647",
+ "stages": [
+  {
+   "form": "erta",
+   "lang": "Italian",
+   "meaning": "lookout, tower",
+   "quote": "from erta (“lookout, tower”)",
+   "relation": "origin"
+  },
+  {
+   "form": "all'erta",
+   "lang": "Italian",
+   "meaning": "to the height",
+   "quote": "from Italian all'erta (“to the height”)",
+   "relation": "derived"
+  },
+  {
+   "form": "à l'erte",
+   "lang": "French",
+   "meaning": "on the watch",
+   "quote": "from the phrase à l'erte (“on the watch”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "alerte",
+   "lang": "French",
+   "meaning": "alert",
+   "quote": "From French alerte (“alert”)",
+   "relation": "derived"
+  }
+ ],
+ "status": "attested",
+ "story": "To be alert was once, quite literally, to head for high ground. Italian erta, a lookout or tower, gave the phrase all'erta, to the height. French took it up as à l'erte, on the watch, and from that came alerte, the source of the English word.",
+ "tags": [
+  {
+   "quote": "From French alerte (“alert”)",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "from Italian all'erta (“to the height”)",
+   "tag": "meaning-shift"
+  }
+ ],
+ "word": "alert"
+}

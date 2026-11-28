@@ -1,0 +1,50 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A passageway between terraced houses that provides a means of entering a back garden or yard.",
+  "text": "In the Midlands, an entry can be a passageway between terraced houses leading to a back garden or yard."
+ },
+ "gloss": "The act of entering",
+ "myth": null,
+ "rev": 92325256,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=entry&oldid=92325256",
+ "stages": [
+  {
+   "form": "intrō",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "From Latin intrō",
+   "relation": "origin"
+  },
+  {
+   "form": "entree",
+   "lang": "Old French",
+   "meaning": "not stated",
+   "quote": "from Old French entree (feminine past participle of the verb entrer",
+   "relation": "derived"
+  },
+  {
+   "form": "entre",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "Inherited from Middle English entre, from",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "Entry came in from Old French entree, the feminine past participle of the verb entrer. Middle English took it as entre, and the trail leads back to Latin intrō. English has two other words that are its doublets: entrada and entrée.",
+ "tags": [
+  {
+   "quote": "from Old French entree",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "Doublet of entrada and entrée.",
+   "tag": "doublet"
+  }
+ ],
+ "word": "entry"
+}

@@ -1,0 +1,74 @@
+{
+ "entry": {
+  "first_use": {
+   "label": "Late Middle English",
+   "quote": "Late Middle English"
+  },
+  "fun_fact": {
+   "quote": "Slang sense “public toilet” from 19th century, due to resemblance.",
+   "text": "From the 19th century, cottage was also slang for a public toilet, because of the resemblance."
+  },
+  "gloss": "A small house",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*kota",
+    "lang": "Proto-Finno-Ugric/Proto-Uralic",
+    "meaning": "hut, tent",
+    "quote": "possibly borrowed from Proto-Finno-Ugric/Proto-Uralic *kota (“hut, tent”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*kutą",
+    "lang": "Proto-Germanic",
+    "meaning": "shed",
+    "quote": "from Proto-Germanic *kutą, *kuta- (“shed”), probably of non-Indo-European origin",
+    "relation": "uncertain"
+   },
+   {
+    "form": "kot",
+    "lang": "Old Norse",
+    "meaning": "not stated",
+    "quote": "from Old Norse kot",
+    "relation": "inherited"
+   },
+   {
+    "form": "cot",
+    "lang": "Old Northern French",
+    "meaning": "cottage, hut",
+    "quote": "from Old Northern French cot, cote (“cottage, hut”)",
+    "relation": "borrowed"
+   },
+   {
+    "form": "cotage",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "from Anglo-Norman cotage and Medieval Latin cotagium",
+    "relation": "affixed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Cottage joins Old Northern French cot, a hut, with -age, here meaning surrounding property. The hut came from Old Norse kot, from a Proto-Germanic word for a shed that is probably not Indo-European. It was possibly borrowed from a Proto-Finno-Ugric or Proto-Uralic word for a hut or tent, though the source also suggests comparing Dutch and English hut.",
+  "tags": [
+   {
+    "quote": "from Anglo-Norman cotage and Medieval Latin cotagium",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "cot, cote (“cottage, hut”) + -age (“surrounding property”)",
+    "tag": "affixed"
+   }
+  ],
+  "word": "cottage"
+ },
+ "expect": "date",
+ "source": {
+  "etymology": "Late Middle English, from Anglo-Norman cotage and Medieval Latin cotagium, from Old Northern French cot, cote (“cottage, hut”) + -age (“surrounding property”), from Old Norse kot, from Proto-Germanic *kutą, *kuta- (“shed”), probably of non-Indo-European origin, possibly borrowed from Proto-Finno-Ugric/Proto-Uralic *kota (“hut, tent”), probably akin to Proto-Iranian *kátah (“house; roof”). However, also compare Dutch and English hut.\nSlang sense “public toilet” from 19th century, due to resemblance.",
+  "rev": 92755241,
+  "rev_date": "2026-09-21",
+  "senses": "Noun: cottage (plural cottages)\nA small house.\nSynonyms: cot, hut\nA seasonal home of any size or stature, a recreational home or a home in a remote location.\n(UK, slang, archaic) A public lavatory.\nSynonyms: see Thesaurus:bathroom\n(Polari) A meeting place for homosexual men.\nSynonyms: gingerbread office, tea room, tearoom, teahouse, (US) tea house\nVerb: cottage (third-person singular simple present cottages, present participle cottaging, simple past and past participle cottaged)\nTo stay at a seasonal home, to go cottaging.\n(intransitive, Polari, of men) To have homosexual sex in a public lavatory; to practice cottaging.",
+  "url": "https://en.wiktionary.org/w/index.php?title=cottage&oldid=92755241",
+  "word": "cottage"
+ }
+}

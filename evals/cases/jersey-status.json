@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Synonyms: (Australian) guernsey, (UK) shirt",
+   "text": "The team shirt that Americans call a jersey has the Australian synonym guernsey."
+  },
+  "gloss": "A knitted wool garment worn over the upper body",
+  "myth": null,
+  "shift": null,
+  "stages": [],
+  "status": "attested",
+  "story": "The jersey goes back to a typical fisherman's sweater used on the island of Jersey. The word now also covers athletes' team shirts and a type of knit fabric.",
+  "tags": [
+   {
+    "quote": "used on the island of Jersey",
+    "tag": "place"
+   },
+   {
+    "quote": "From a typical fisherman's sweater",
+    "tag": "sea"
+   }
+  ],
+  "word": "jersey"
+ },
+ "expect": "status",
+ "source": {
+  "etymology": "From a typical fisherman's sweater used on the island of Jersey.",
+  "rev": 95873269,
+  "rev_date": "2026-11-28",
+  "senses": "Noun: jersey (countable and uncountable, plural jerseys)\n(countable) A garment knitted from wool, worn over the upper body.\nSynonyms: jumper, pullover, sweater\n(countable, US) A shirt worn by a member of an athletic team, usually oversized, typically depicting the athlete's name and team number as well as the team's logotype.\nSynonyms: (Australian) guernsey, (UK) shirt\n(uncountable) A type of fabric knit.",
+  "url": "https://en.wiktionary.org/w/index.php?title=jersey&oldid=95873269",
+  "word": "jersey"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "A type of disco dance, commonly danced to the Van McCoy song The Hustle (1975).",
+  "text": "The hustle is also a disco dance, commonly danced to the Van McCoy song The Hustle (1975)."
+ },
+ "gloss": "To push someone roughly; to crowd; to jostle",
+ "myth": null,
+ "rev": 95643698,
+ "run": "bootstrap-02",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=hustle&oldid=95643698",
+ "stages": [
+  {
+   "form": "husselen",
+   "lang": "Dutch",
+   "meaning": "not stated",
+   "quote": "From Dutch husselen or by metathesis from Dutch hutselen",
+   "relation": "uncertain"
+  }
+ ],
+ "status": "disputed",
+ "story": "Hustle came from Dutch, but the source offers two routes. It is either from husselen or, by metathesis, from hutselen, \"to shake up\". Hutselen is a frequentative of hutsen, meaning to stir or to move something back and forth.",
+ "tags": [
+  {
+   "quote": "From Dutch husselen or by metathesis from Dutch hutselen",
+   "tag": "borrowed"
+  }
+ ],
+ "word": "hustle"
+}

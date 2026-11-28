@@ -1,0 +1,60 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "This belief was still regarded as commonplace until at least 1929.",
+  "text": "The belief that lightning was caused by objects hurtling from the sky was still regarded as commonplace until at least 1929."
+ },
+ "gloss": "A metal fastener with a threaded cylindrical body and a larger head on one end",
+ "myth": null,
+ "rev": 95853348,
+ "run": "bootstrap-03",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=bolt&oldid=95853348",
+ "stages": [
+  {
+   "form": "*bʰeld-",
+   "lang": "Proto-Indo-European",
+   "meaning": "to knock, strike",
+   "quote": "perhaps from Proto-Indo-European *bʰeld- (“to knock, strike”)",
+   "relation": "origin"
+  },
+  {
+   "form": "*bultaz",
+   "lang": "Proto-Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-Germanic *bultaz",
+   "relation": "uncertain"
+  },
+  {
+   "form": "*bolt",
+   "lang": "Proto-West Germanic",
+   "meaning": "not stated",
+   "quote": "from Proto-West Germanic *bolt",
+   "relation": "inherited"
+  },
+  {
+   "form": "bolt",
+   "lang": "Old English",
+   "meaning": "not stated",
+   "quote": "from Old English bolt",
+   "relation": "inherited"
+  },
+  {
+   "form": "bolt",
+   "lang": "Middle English",
+   "meaning": "not stated",
+   "quote": "From Middle English bolt",
+   "relation": "inherited"
+  }
+ ],
+ "status": "attested",
+ "story": "Bolt has kept the same form from Old English through Middle English to today. Behind it stands Proto-Germanic *bultaz, perhaps from a Proto-Indo-European root meaning to knock or strike. Lightning's link with bolts comes from an old, widespread belief that it was caused by bolts, darts or stones hurtling down from the sky.",
+ "tags": [
+  {
+   "quote": "From Middle English bolt, from Old English bolt, from Proto-West Germanic *bolt, from Proto-Germanic *bultaz",
+   "tag": "inherited"
+  }
+ ],
+ "word": "bolt"
+}

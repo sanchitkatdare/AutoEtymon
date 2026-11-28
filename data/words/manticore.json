@@ -1,0 +1,61 @@
+{
+ "added": "2026-11-28",
+ "first_use": null,
+ "fun_fact": {
+  "quote": "its voice is described as a mixture of pipes and trumpets",
+  "text": "The manticore's voice is described as a mixture of pipes and trumpets."
+ },
+ "gloss": "A mythical beast with a lion's body, a scorpion's tail and a human face",
+ "myth": null,
+ "rev": 89269237,
+ "run": "bootstrap-01",
+ "shift": null,
+ "source_url": "https://en.wiktionary.org/w/index.php?title=manticore&oldid=89269237",
+ "stages": [
+  {
+   "form": "𐎶𐎼𐎫𐎡𐎹",
+   "lang": "Old Persian",
+   "meaning": "man",
+   "quote": "from 𐎶𐎼𐎫𐎡𐎹 (m-r-t-i-y",
+   "relation": "origin"
+  },
+  {
+   "form": "*martyahvārah",
+   "lang": "Old Persian",
+   "meaning": "man-eater",
+   "quote": "from Old Persian *martyahvārah (“man-eater”)",
+   "relation": "derived"
+  },
+  {
+   "form": "μαρτιχόρας",
+   "lang": "Ancient Greek",
+   "meaning": "man-eater; tiger",
+   "quote": "from Ancient Greek μαρτιχόρας (martikhóras, “man-eater; tiger”)",
+   "relation": "borrowed"
+  },
+  {
+   "form": "mantichōras",
+   "lang": "Latin",
+   "meaning": "not stated",
+   "quote": "From Latin mantichōras",
+   "relation": "borrowed"
+  }
+ ],
+ "status": "attested",
+ "story": "The manticore's name is a warning: its Old Persian source, *martyahvārah, meant man-eater and was built on a word for man. Greek took it as martikhóras, used for a man-eater or a tiger. Latin then had mantichōras, from which English gets its monster.",
+ "tags": [
+  {
+   "quote": "From Latin mantichōras, from Ancient Greek μαρτιχόρας",
+   "tag": "borrowed"
+  },
+  {
+   "quote": "(Greek mythology) A beast with the body of a lion",
+   "tag": "mythology"
+  },
+  {
+   "quote": "“man-eater; tiger”",
+   "tag": "animal"
+  }
+ ],
+ "word": "manticore"
+}
