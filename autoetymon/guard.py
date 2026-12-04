@@ -135,7 +135,8 @@ def injection(source):
 
 def public(text):
     """Agent text for a public file: withheld when it fails the text checks."""
-    bad = text_problems(text, "") or re.search(r"</?[a-z!]|https?:|javascript:", text, re.I)
+    plain = re.sub(r"\bentry(\.\w+|\[\d+\])+", "", text)  # field paths in our own messages are not addresses
+    bad = text_problems(plain, "") or re.search(r"</?[a-z!]|https?:|javascript:", plain, re.I)
     return "[withheld: failed the text check]" if bad else text
 
 

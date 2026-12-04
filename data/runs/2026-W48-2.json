@@ -192,7 +192,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 148 characters, limit 120"
       }
      ],
      "stage": "guard"

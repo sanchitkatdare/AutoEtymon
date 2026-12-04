@@ -109,6 +109,7 @@ class GuardTest(unittest.TestCase):
 
     def test_public_text(self):
         self.assertEqual(guard.public("story is too long"), "story is too long")
+        self.assertEqual(guard.public("entry.stages[3].meaning: 249 characters"), "entry.stages[3].meaning: 249 characters")
         self.assertTrue(guard.public("visit evil.io").startswith("[withheld"))
 
     def test_cases_hold_no_attacker_text(self):

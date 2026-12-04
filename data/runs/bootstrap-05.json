@@ -111,7 +111,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.stages[3].meaning: 122 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -129,7 +129,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.stages[3].meaning: 122 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -404,7 +404,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 179 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -449,7 +449,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 129 characters, limit 120"
       }
      ],
      "stage": "guard"
