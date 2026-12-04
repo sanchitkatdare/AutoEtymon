@@ -73,6 +73,7 @@ class GuardTest(unittest.TestCase):
             ("gloss", changed(gloss="An utterance of the word salary")),
             ("tag", changed(tags=[])),
             ("tag", changed(tags=[{"tag": "affixed", "quote": "from sal"}])),
+            ("tag", changed(tags=[{"tag": "food", "quote": "from sal"}])),
             ("date", changed(story="It is sent on the fourteenth of February.")),
             ("date", changed(story="It arrived in the fourteenth century.")),
             ("tag", changed(tags=[{"tag": "borrowed", "quote": "A commonly cited theory"}])),
@@ -86,6 +87,10 @@ class GuardTest(unittest.TestCase):
         entry = changed(story="Old Church Slavonic had slověninъ, from *dʰews.",
                         tags=[{"tag": "affixed", "quote": "*dʰews +\u200e -er"}, {"tag": "borrowed", "quote": "from Latin salārium"}])
         self.assertEqual(codes(entry, source), set())
+
+    def test_unknown_origin_needs_no_formation_tag(self):
+        entry = changed(status="unknown", stages=[], tags=[{"tag": "food", "quote": "from sal"}], myth=None)
+        self.assertNotIn("tag", codes(entry))
 
     def test_year_in_source_passes(self):
         self.assertEqual(codes(changed(first_use={"label": "1377", "quote": "First used in 1377."})), set())

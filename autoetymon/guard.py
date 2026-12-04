@@ -221,7 +221,7 @@ def check(entry, source):
     names = [t["tag"] for t in entry["tags"]]
     if not names:
         fail("tag", "at least one tag is required")
-    elif not set(names) & set(TAG_GROUPS["formation"]):
+    elif not set(names) & set(TAG_GROUPS["formation"]) and entry["status"] != "unknown":  # an unknown origin has no formation
         fail("tag", "at least one formation tag is required, such as borrowed, inherited or affixed")
     for i, tag in enumerate(entry["tags"]):
         quote = norm(tag["quote"])
