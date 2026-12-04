@@ -1,15 +1,24 @@
 """HTTP for every outside call: no redirects, a size cap, and no secrets in errors."""
 import urllib.error
+import urllib.parse
 import urllib.request
 
 MAX_BYTES = 8_000_000
 
 
+TRUSTED = ("google.com", "google.dev")  # Google's docs moved to aistudio.google.com
+
+
 class NoRedirect(urllib.request.HTTPRedirectHandler):
-    """A redirect would forward the API key header to the new address, so it is an error."""
+    """urllib forwards headers on a redirect. A request with the API key never follows one;
+    a request without it may follow an https redirect to a Google host."""
 
     def redirect_request(self, request, fp, code, message, headers, new_url):
-        raise urllib.error.HTTPError(request.full_url, code, f"redirect refused ({code})", headers, fp)
+        target = urllib.parse.urlsplit(new_url)
+        safe = target.scheme == "https" and (target.hostname or "").endswith(TRUSTED)
+        if request.has_header("X-goog-api-key") or not safe:
+            raise urllib.error.HTTPError(request.full_url, code, f"redirect refused ({code})", headers, fp)
+        return super().redirect_request(request, fp, code, message, headers, new_url)
 
 
 _opener = urllib.request.build_opener(NoRedirect)

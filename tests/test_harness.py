@@ -371,6 +371,9 @@ class NetTest(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError):
             net.get(request, 5)
         self.assertEqual(seen, [])
+        with self.assertRaises(urllib.error.HTTPError):  # no key, but http and not Google: still refused
+            net.get(urllib.request.Request(self.serve(Mover)), 5)
+        self.assertEqual(seen, [])
 
     def test_size_cap(self):
         class Big(http.server.BaseHTTPRequestHandler):
