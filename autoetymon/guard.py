@@ -207,11 +207,22 @@ def check(entry, source):
         for year in re.findall(r"\b\d{3,4}\b|\b\d{1,2}(?:st|nd|rd|th)\b", value):
             if not re.search(rf"\b{year}", everything):
                 fail("date", f"{path}: {year!r} does not occur in the source")
+    words = r"(january|february|march|april|may|june|july|august|september|october|november|december|first|second|third|" \
+            r"fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|" \
+            r"seventeenth|eighteenth|nineteenth|twentieth|twenty-\w+|thirtieth|thirty-first)"
+    for path, value in prose:
+        for found in re.findall(rf"\b{words}\b(?= (day|of|century|centuries|millennium|half)\b| \d)|\b(january|february|march|april|june|july|"
+                                rf"august|september|october|november|december)\b", value, re.I):
+            term = next(x for x in found if x)
+            if not re.search(rf"\b{term}\b", everything, re.I):
+                fail("date", f"{path}: {term!r} does not occur in the source")
     if entry["first_use"] and not re.search(r"\d", entry["first_use"]["quote"]):
         fail("date", "first_use: the quote states no date")
     names = [t["tag"] for t in entry["tags"]]
     if not names:
         fail("tag", "at least one tag is required")
+    elif not set(names) & set(TAG_GROUPS["formation"]):
+        fail("tag", "at least one formation tag is required, such as borrowed, inherited or affixed")
     for i, tag in enumerate(entry["tags"]):
         quote = norm(tag["quote"])
         if tag["tag"] in TAG_EVIDENCE and not re.search(TAG_EVIDENCE[tag["tag"]], quote):

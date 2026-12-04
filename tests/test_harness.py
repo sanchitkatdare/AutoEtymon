@@ -21,7 +21,7 @@ SOURCE = {"word": "salary", "rev": 1, "url": "u", "rev_date": "2026-01-01",
 ENTRY = {"word": "salary", "gloss": "Fixed pay", "story": "It goes back to a Latin word for wages.", "status": "attested",
          "stages": [{"lang": "Latin", "form": "salārium", "meaning": "wages", "relation": "origin",
                      "quote": "from Latin salārium (“wages”)"}],
-         "first_use": None, "tags": [{"tag": "food", "quote": "from sal (“salt”)"}],
+         "first_use": None, "tags": [{"tag": "food", "quote": "from sal (“salt”)"}, {"tag": "borrowed", "quote": "from Latin salārium"}],
          "myth": {"claim": "Soldiers were paid in salt.", "truth": "No evidence supports it.",
                   "quote": "there is no evidence for this"}, "shift": None, "fun_fact": None}
 
@@ -73,6 +73,8 @@ class GuardTest(unittest.TestCase):
             ("gloss", changed(gloss="An utterance of the word salary")),
             ("tag", changed(tags=[])),
             ("tag", changed(tags=[{"tag": "affixed", "quote": "from sal"}])),
+            ("date", changed(story="It is sent on the fourteenth of February.")),
+            ("date", changed(story="It arrived in the fourteenth century.")),
             ("tag", changed(tags=[{"tag": "borrowed", "quote": "A commonly cited theory"}])),
             ("quote", changed(myth={**ENTRY["myth"], "quote": "experts agree"})),
         ]:
