@@ -1,12 +1,12 @@
 {
  "gale": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "To cry; groan; croak.",
   "myth": null,
   "rev": 95706920,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=gale&oldid=95706920",
   "stages": [
@@ -14,36 +14,36 @@
     "form": "*gʰel-",
     "lang": "Proto-Indo-European",
     "meaning": "to shout, scream, charm away",
-    "quote": "Proto-Indo-European *gʰel- (“to shout, scream, charm away”)",
+    "quote": "from Proto-Indo-European *gʰel- (“to shout, scream, charm away”)",
     "relation": "origin"
    },
    {
     "form": "*galaną",
     "lang": "Proto-Germanic",
     "meaning": "to roop, sing, charm",
-    "quote": "Proto-Germanic *galaną (“to roop, sing, charm”)",
+    "quote": "from Proto-Germanic *galaną (“to roop, sing, charm”)",
     "relation": "inherited"
    },
    {
     "form": "galan",
     "lang": "Old English",
     "meaning": "to sing, enchant, call, cry, scream; sing charms, practice incantation",
-    "quote": "Old English galan (“to sing, enchant, call, cry, scream; sing charms, practice incantation”)",
+    "quote": "from Old English galan (“to sing, enchant, call, cry, scream; sing charms, practice incantation”)",
     "relation": "inherited"
    },
    {
     "form": "galen",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "Middle English galen",
+    "quote": "From Middle English galen",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The verb gale was inherited from Middle English galen, tracing back to Old English galan ('to sing, enchant, call, cry'). It derives from Proto-Germanic *galaną and ultimately from Proto-Indo-European *gʰel-, which meant to shout, scream, or charm away.",
+  "story": "Shouting, screaming, and chanting form the oldest roots of this word. It traces back to a Proto-Indo-European root meaning to shout or charm away, evolving into Proto-Germanic *galaną and Old English galan before becoming Middle English galen.",
   "tags": [
    {
-    "quote": "From Middle English galen",
+    "quote": "from Old English galan",
     "tag": "inherited"
    }
   ],

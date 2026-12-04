@@ -39,13 +39,13 @@
   "word": "badge"
  },
  "banner": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A flag or standard used by a military commander, monarch or nation.",
   "myth": null,
   "rev": 95527849,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=banner&oldid=95527849",
   "stages": [
@@ -53,35 +53,39 @@
     "form": "baniere",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "from Old French baniere (Modern bannière), of Germanic origin.",
+    "quote": "Old French baniere",
     "relation": "origin"
    },
    {
     "form": "baner",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English baner",
+    "quote": "Middle English baner",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "The English word traces to Middle English baner. It was borrowed from Old French baniere, which modern French spells bannière. The Old French term is ultimately of Germanic origin.",
+  "story": "Military standards of the Middle Ages carried this name into modern speech. The word reached English through Middle English baner, which borrowed it from Old French baniere. That Old French noun traces back to a Germanic source.",
   "tags": [
    {
-    "quote": "From Middle English baner, from Old French baniere",
+    "quote": "flag or standard used by a military commander",
+    "tag": "war"
+   },
+   {
+    "quote": "from Old French baniere",
     "tag": "borrowed"
    }
   ],
   "word": "banner"
  },
  "bark": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "To make a short, loud, explosive noise with the vocal organs.",
+  "gloss": "To make a short, loud, explosive noise with the vocal organs (said of animals, especially dogs).",
   "myth": null,
   "rev": 95864696,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=bark&oldid=95864696",
   "stages": [
@@ -89,48 +93,48 @@
     "form": "*bʰer-",
     "lang": "Proto-Indo-European",
     "meaning": "to drone, hum, buzz",
-    "quote": "from *bʰer- (“to drone, hum, buzz”)",
+    "quote": "*bʰer- (“to drone, hum, buzz”)",
     "relation": "origin"
    },
    {
     "form": "*bʰerg-",
     "lang": "Proto-Indo-European",
     "meaning": "to make a noise, growl, bark",
-    "quote": "from Proto-Indo-European *bʰerg- (“to make a noise, growl, bark”)",
+    "quote": "*bʰerg- (“to make a noise, growl, bark”)",
     "relation": "derived"
    },
    {
     "form": "*berkan",
     "lang": "Proto-West Germanic",
     "meaning": "to bark",
-    "quote": "from the Proto-West Germanic *berkan (“to bark”)",
+    "quote": "*berkan (“to bark”)",
     "relation": "inherited"
    },
    {
     "form": "beorcan",
     "lang": "Old English",
     "meaning": "to bark",
-    "quote": "from Old English beorcan (“to bark”)",
+    "quote": "Old English beorcan (“to bark”)",
     "relation": "inherited"
    },
    {
     "form": "barken",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English barken, berken, borken",
+    "quote": "Middle English barken",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The verb bark originates from Proto-Indo-European *bʰer-, meaning to drone, hum, or buzz, which led to *bʰerg-, meaning to make a noise, growl, or bark. It passed through Proto-West Germanic *berkan into Old English beorcan. In Middle English, it was recorded as barken, berken, or borken.",
+  "story": "Ancient Indo-European roots mimicking noise lie at the foundation of this canine sound. The line travels from Proto-Indo-European *bʰer- through *bʰerg- to Proto-West Germanic *berkan. Old English inherited it as beorcan before it became Middle English barken.",
   "tags": [
    {
-    "quote": "From Middle English barken, berken, borken, from Old English beorcan",
-    "tag": "inherited"
+    "quote": "said of animals, especially dogs",
+    "tag": "animal"
    },
    {
-    "quote": "(said of animals, especially dogs)",
-    "tag": "animal"
+    "quote": "from Old English beorcan",
+    "tag": "inherited"
    }
   ],
   "word": "bark"
@@ -406,43 +410,43 @@
   "word": "bribe"
  },
  "brush": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle.",
+  "gloss": "The act of brushing something.",
   "myth": null,
   "rev": 95803171,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=brush&oldid=95803171",
   "stages": [
    {
-    "form": "*bʰrusgo-",
-    "lang": "Proto-Indo-European",
-    "meaning": "not stated",
-    "quote": "*bʰrusgo-",
+    "form": "*burstiz",
+    "lang": "Proto-Germanic",
+    "meaning": "bristle",
+    "quote": "*burstiz (“bristle”)",
     "relation": "origin"
    },
    {
-    "form": "*bruskaz",
-    "lang": "Proto-Germanic",
-    "meaning": "tuft, thicket, underbrush",
-    "quote": "*bruskaz (“tuft, thicket, underbrush”)",
+    "form": "*bursti",
+    "lang": "Frankish",
+    "meaning": "not stated",
+    "quote": "Frankish *bursti",
     "relation": "inherited"
    },
    {
-    "form": "*bruscia",
+    "form": "*brustia",
     "lang": "Vulgar Latin",
     "meaning": "not stated",
-    "quote": "*bruscia, from Proto-Germanic *bruskaz",
+    "quote": "Vulgar Latin *brustia",
     "relation": "borrowed"
    },
    {
     "form": "broisse",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "Old French broisse (Modern French brosse)",
-    "relation": "borrowed"
+    "quote": "Old French broisse",
+    "relation": "inherited"
    },
    {
     "form": "brusshe",
@@ -453,7 +457,7 @@
    }
   ],
   "status": "disputed",
-  "story": "The noun brush was brusshe in Middle English, borrowed from Old French broisse. The French term came either from Vulgar Latin *brustia (from Frankish *bursti and Proto-Germanic *burstiz, meaning bristle) or Vulgar Latin *bruscia, from Proto-Germanic *bruskaz (tuft, thicket, underbrush), which perhaps traces back to Proto-Indo-European *bʰrusgo-.",
+  "story": "Coarse bristles or underbrush gave rise to this everyday word. Middle English brusshe descended from Old French broisse, which traces to Vulgar Latin *brustia or *bruscia. These in turn derive from Proto-Germanic roots meaning bristle or tuft.",
   "tags": [
    {
     "quote": "from Old French broisse",
@@ -530,13 +534,16 @@
   "word": "bully"
  },
  "bunny": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Together with rabbit, bunny has largely displaced its former rhyme cony",
+   "text": "The words bunny and rabbit have together largely taken the place of their older rhyming word cony."
+  },
   "gloss": "A rabbit, especially a juvenile one.",
   "myth": null,
   "rev": 94548932,
-  "run": "bootstrap-07",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=bunny&oldid=94548932",
   "stages": [
@@ -570,15 +577,15 @@
    }
   ],
   "status": "disputed",
-  "story": "The word bunny was created by adding a diminutive suffix to bun, meaning rabbit. That base word probably comes from Scottish Gaelic bun, which means bottom or stump and traces back to Old Irish. However, its exact origin remains uncertain.",
+  "story": "Thick bases and stumps likely supplied the root for this affectionate word for a rabbit. It was formed by adding a diminutive suffix to bun, which probably comes from Scottish Gaelic bun. That Celtic root goes back through Old Irish bun to Proto-Celtic *bonus, though the exact lineage is uncertain.",
   "tags": [
-   {
-    "quote": "From bun (“rabbit”) +‎ -y (diminutive suffix).",
-    "tag": "affixed"
-   },
    {
     "quote": "A rabbit, especially a juvenile one.",
     "tag": "animal"
+   },
+   {
+    "quote": "bun (“rabbit”) +‎ -y",
+    "tag": "affixed"
    }
   ],
   "word": "bunny"

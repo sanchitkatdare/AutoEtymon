@@ -1,0 +1,451 @@
+{
+ "carry": {},
+ "date": "2026-12-04",
+ "deferred": [],
+ "id": "redo-05",
+ "kind": "redo",
+ "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+ "models": {
+  "judge": "gemini-3.1-flash-lite",
+  "writer": "gemini-3.5-flash-lite"
+ },
+ "problems": [],
+ "promoted": true,
+ "prompt": "753bd2bfd1b8",
+ "score": {
+  "accepted": 2,
+  "agent_calls": 5,
+  "agent_seconds": 95.9,
+  "cost_usd": 0,
+  "first_pass": 0,
+  "held": 6,
+  "tokens_in": 18603,
+  "tokens_out": 11346,
+  "violations": {
+   "form": 1,
+   "quote": 3,
+   "schema": 1,
+   "style": 3,
+   "tag": 13,
+   "unsupported": 2
+  },
+  "words": 8
+ },
+ "spans": [
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.8,
+   "start": 1796414469.4,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.7,
+   "start": 1796414470.2,
+   "tokens_in": 10,
+   "tokens_out": 122
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 16.0,
+   "start": 1796414477.9,
+   "tokens_in": 3420,
+   "tokens_out": 3539
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 10.2,
+   "start": 1796414493.9,
+   "tokens_in": 6599,
+   "tokens_out": 3483
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.5,
+   "start": 1796414504.1,
+   "tokens_in": 2488,
+   "tokens_out": 2135
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 60.4,
+   "start": 1796414511.6,
+   "tokens_in": 4880,
+   "tokens_out": 2006
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.8,
+   "start": 1796414572.0,
+   "tokens_in": 1216,
+   "tokens_out": 183
+  }
+ ],
+ "started": "2026-12-04T15:01:07",
+ "total_words": 197,
+ "traces": {
+  "junk": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "ling": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show inherited"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show compound"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "rabbit": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[2]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[2]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The entry tags the word as \"inherited\", but the source text explicitly states that there is no inherited Germanic word for rabbits and that the word was borrowed from Middle English/Anglo-Latin/French origins, not inherited."
+      }
+     ],
+     "stage": "skeptic"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "raid": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      },
+      {
+       "code": "quote",
+       "detail": "tags[1]: quote is not verbatim in the source: 'Inherited from Middle English'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The entry applies the tag 'inherited' to the word 'raid', whereas the source text only uses the word 'inherited' to describe the unrelated word 'road' and explicitly describes 'raid' as a revival by Walter Scott, rather than a word inherited through continuous transmission."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "retrieve": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'from Old French retrover (“to find again”, modern retrouver), itself from re- (“again”) + '"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "sauce": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      },
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'from saliō (“to salt”), from sal.'"
+      },
+      {
+       "code": "form",
+       "detail": "stages[2]: form 'salsus' does not occur in its quote"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": [
+     "Latin|sal",
+     "Latin|salsus"
+    ]
+   }
+  },
+  "valentine": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "yikes": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show imitative"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show coined"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 16.0,
+   "start": 1796414477.9,
+   "tokens_in": 3420,
+   "tokens_out": 3539
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 10.2,
+   "start": 1796414493.9,
+   "tokens_in": 6599,
+   "tokens_out": 3483
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.5,
+   "start": 1796414504.1,
+   "tokens_in": 2488,
+   "tokens_out": 2135
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 60.4,
+   "start": 1796414511.6,
+   "tokens_in": 4880,
+   "tokens_out": 2006
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.8,
+   "start": 1796414572.0,
+   "tokens_in": 1216,
+   "tokens_out": 183
+  }
+ ]
+}

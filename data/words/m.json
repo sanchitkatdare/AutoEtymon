@@ -404,19 +404,19 @@
   "word": "mode"
  },
  "morgue": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
    "quote": "The second sense developed from the first, via \"a prison examination room\", probably with reference to the haughty attitude of the jailers.",
-   "text": "The meaning of a place to keep dead bodies probably developed from a word for arrogance via a prison examination room, referencing the haughty attitude of jailers."
+   "text": "The meaning shifted to a place for dead bodies via a prison examination room, likely referring to jailers' arrogance."
   },
-  "gloss": "A supercilious or haughty attitude; arrogance.",
+  "gloss": "A building or room where dead bodies are kept before their proper burial or cremation",
   "myth": null,
   "rev": 95587032,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": {
-   "from": "a supercilious or haughty attitude; arrogance",
-   "to": "a building or room where dead bodies are kept before their proper burial or cremation"
+   "from": "A supercilious or haughty attitude; arrogance.",
+   "to": "A building or room where dead bodies are kept before their proper burial or cremation"
   },
   "source_url": "https://en.wiktionary.org/w/index.php?title=morgue&oldid=95587032",
   "stages": [
@@ -429,14 +429,14 @@
    }
   ],
   "status": "attested",
-  "story": "The term was borrowed directly from the French word morgue. The familiar modern meaning of a place where dead bodies are kept probably developed from its earlier sense of a supercilious attitude. It likely shifted via a prison examination room, with reference to the haughty posture of jailers.",
+  "story": "Arrogance and haughty attitudes lie behind the origin of this term. It was borrowed into English directly from French morgue. The modern sense for a place where dead bodies are kept developed from an older sense meaning a haughty attitude, passing through the intermediate sense of a prison examination room, probably in reference to the haughty demeanor of jailers.",
   "tags": [
    {
     "quote": "Borrowed from French morgue.",
     "tag": "borrowed"
    },
    {
-    "quote": "The second sense developed from the first, via \"a prison examination room\"",
+    "quote": "The second sense developed from the first",
     "tag": "meaning-shift"
    }
   ],

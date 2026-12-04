@@ -189,84 +189,88 @@
   "word": "pencil"
  },
  "pickle": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A cucumber preserved in a solution, usually a brine or a vinegar syrup.",
   "myth": null,
   "rev": 93714436,
-  "run": "bootstrap-06",
-  "shift": {
-   "from": "spicy sauce served with meat or fish",
-   "to": "A cucumber preserved in a solution, usually a brine or a vinegar syrup."
-  },
+  "run": "redo-02",
+  "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=pickle&oldid=93714436",
   "stages": [
    {
     "form": "pekel",
     "lang": "Middle Dutch",
     "meaning": "brine",
-    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
-    "relation": "origin"
-   },
-   {
-    "form": "pekel",
-    "lang": "Middle Low German",
-    "meaning": "brine",
-    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
+    "quote": "Middle Dutch, Middle Low German pekel (“brine”)",
     "relation": "origin"
    },
    {
     "form": "pikel",
     "lang": "Middle English",
     "meaning": "spicy sauce served with meat or fish",
-    "quote": "From Middle English pikel",
+    "quote": "Middle English pikel (“spicy sauce served with meat or fish”)",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "This word developed from Middle English pikel, which meant a spicy sauce for meat or fish. Middle English borrowed it from Middle Dutch or Middle Low German pekel, meaning brine.",
+  "story": "Spicy sauces and brine solution lie at the origin of this term. Borrowed into Middle English from Middle Dutch or Middle Low German words for brine, it extended to cover preserved foods over time. It shares close cognates across several Germanic languages.",
   "tags": [
    {
-    "quote": "borrowed from Middle Dutch, Middle Low German pekel",
-    "tag": "borrowed"
+    "quote": "A cucumber preserved in a solution",
+    "tag": "food"
    },
    {
-    "quote": "spicy sauce served with meat or fish",
-    "tag": "food"
+    "quote": "borrowed from Middle Dutch",
+    "tag": "borrowed"
    }
   ],
   "word": "pickle"
  },
  "pier": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "A raised platform built from the shore out over water, supported on piles; a jetty.",
+  "gloss": "A raised platform built from the shore out over water, supported on piles; used to secure or provide access to shipping",
   "myth": null,
   "rev": 95699391,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=pier&oldid=95699391",
   "stages": [
    {
+    "form": "petra",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "Latin petra",
+    "relation": "origin"
+   },
+   {
+    "form": "pere",
+    "lang": "Anglo-Norman",
+    "meaning": "stone",
+    "quote": "Anglo-Norman pere (“stone”, from Latin petra)",
+    "relation": "derived"
+   },
+   {
     "form": "pere",
     "lang": "Middle English",
     "meaning": "bridge pillar, breakwater",
-    "quote": "Inherited from Middle English pere",
-    "relation": "origin"
+    "quote": "Middle English pere (“bridge pillar, breakwater”)",
+    "relation": "borrowed"
    }
   ],
   "status": "disputed",
-  "story": "The word is inherited from Middle English pere, which meant a bridge pillar or breakwater. Middle English borrowed the term from either Anglo-Norman pere or Old French *piere.",
+  "story": "Bridge pillars and stones mark the history of this structure's name. Middle English inherited the word as pere, meaning a bridge pillar or breakwater. That form was borrowed either from Anglo-Norman pere meaning stone, derived from Latin petra, or from Old French *piere.",
   "tags": [
-   {
-    "quote": "Inherited from Middle English pere",
-    "tag": "inherited"
-   },
    {
     "quote": "borrowed from either Anglo-Norman pere",
     "tag": "borrowed"
+   },
+   {
+    "quote": "built from the shore out over water, supported on piles; used to secure, or provide access to shipping",
+    "tag": "sea"
    }
   ],
   "word": "pier"
@@ -318,16 +322,13 @@
   "word": "pill"
  },
  "pint": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": {
-   "quote": "Doublet of pinto and Pinto.",
-   "text": "The word pint is etymologically related to pinto and Pinto."
-  },
-  "gloss": "A unit of volume equal to one eighth of a gallon.",
+  "fun_fact": null,
+  "gloss": "A unit of volume, equivalent to: one eighth of a gallon",
   "myth": null,
   "rev": 95739209,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=pint&oldid=95739209",
   "stages": [
@@ -335,40 +336,40 @@
     "form": "pingō",
     "lang": "Latin",
     "meaning": "paint",
-    "quote": "from Latin pingō (“paint”, verb)",
+    "quote": "Latin pingō (“paint”, verb)",
     "relation": "origin"
    },
    {
     "form": "picta",
     "lang": "Latin",
     "meaning": "painted",
-    "quote": "from Latin picta (“painted”)",
+    "quote": "Latin picta (“painted”)",
     "relation": "derived"
    },
    {
     "form": "*pincta",
     "lang": "Vulgar Latin",
     "meaning": "a mark used to indicate a level of quantity against a larger measure",
-    "quote": "from Vulgar Latin *pincta (“a mark used to indicate a level of quantity against a larger measure”)",
+    "quote": "Vulgar Latin *pincta (“a mark used to indicate a level of quantity against a larger measure”)",
     "relation": "derived"
    },
    {
     "form": "pinte",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "from Old French pinte",
-    "relation": "derived"
+    "quote": "Old French pinte",
+    "relation": "inherited"
    },
    {
     "form": "pinte",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English pinte",
+    "quote": "Middle English pinte",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "The term pint reached Middle English via Old French pinte. It is assumed to come from Vulgar Latin *pincta, which referred to a mark denoting a quantity level against a larger measure. This Vulgar Latin term traces back to Latin picta and ultimately pingō, meaning to paint.",
+  "story": "Measurement marks on painted containers lie behind this everyday volume unit. It entered English from Old French, which derived it from a Vulgar Latin mark used to show liquid level against a larger measure. This Vulgar Latin term traces back to the Latin word for painted.",
   "tags": [
    {
     "quote": "From Middle English pinte, from Old French pinte",
@@ -411,29 +412,22 @@
   "word": "political"
  },
  "precaution": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Previous caution or care; caution previously employed to prevent misfortune or to secure good.",
   "myth": null,
   "rev": 92643434,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=precaution&oldid=92643434",
   "stages": [
    {
-    "form": "cavere",
-    "lang": "Latin",
-    "meaning": "be on one's guard",
-    "quote": "cavere (“be on one's guard”)",
-    "relation": "origin"
-   },
-   {
     "form": "praecavere",
     "lang": "Latin",
     "meaning": "to guard against beforehand",
-    "quote": "from praecavere, praecautum (“to guard against beforehand”)",
-    "relation": "compound"
+    "quote": "praecavere, praecautum (“to guard against beforehand”)",
+    "relation": "origin"
    },
    {
     "form": "praecautio",
@@ -447,12 +441,21 @@
     "lang": "French",
     "meaning": "not stated",
     "quote": "From French précaution",
-    "relation": "borrowed"
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The term comes from French precaution and Latin praecautio. These stem from the verb praecavere or praecautum, meaning to guard against beforehand. This verb is formed from prae, meaning before, and cavere, meaning be on one's guard.",
-  "tags": [],
+  "story": "Guarding against harm beforehand is the central idea behind this word. It entered English from French and Latin, built from elements meaning before and to be on one's guard. It has long referred to measures taken to head off misfortune.",
+  "tags": [
+   {
+    "quote": "prae (“before”) + cavere (“be on one's guard”)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "From French précaution",
+    "tag": "borrowed"
+   }
+  ],
   "word": "precaution"
  },
  "principal": {

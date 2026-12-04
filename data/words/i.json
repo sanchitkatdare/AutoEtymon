@@ -1,27 +1,30 @@
 {
  "identify": {
-  "added": "2026-11-28",
-  "first_use": null,
+  "added": "2026-12-04",
+  "first_use": {
+   "label": "18 February, 1780",
+   "quote": "18 February, 1780, Edmund Burke, Speech on Economical Reform"
+  },
   "fun_fact": null,
   "gloss": "To establish the identity of someone or something.",
   "myth": null,
   "rev": 95865354,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=identify&oldid=95865354",
   "stages": [
    {
-    "form": "identicus",
-    "lang": "Medieval Latin",
-    "meaning": "not stated",
-    "quote": "from Medieval Latin identicus",
-    "relation": "origin"
-   },
-   {
     "form": "faciō",
     "lang": "Latin",
     "meaning": "not stated",
-    "quote": "Latin faciō",
+    "quote": "from Medieval Latin identicus + Latin faciō.",
+    "relation": "origin"
+   },
+   {
+    "form": "identicus",
+    "lang": "Medieval Latin",
+    "meaning": "not stated",
+    "quote": "from Medieval Latin identicus + Latin faciō.",
     "relation": "compound"
    },
    {
@@ -29,12 +32,21 @@
     "lang": "French",
     "meaning": "not stated",
     "quote": "From French identifier",
-    "relation": "borrowed"
+    "relation": "derived"
    }
   ],
   "status": "attested",
-  "story": "The English verb derives from French identifier. The French term combines Medieval Latin identicus and Latin facio.",
-  "tags": [],
+  "story": "French identifier gave rise to this term in English. That French verb was formed by combining Medieval Latin identicus with the Latin verb faciō.",
+  "tags": [
+   {
+    "quote": "From French identifier",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "from Medieval Latin identicus + Latin faciō.",
+    "tag": "compound"
+   }
+  ],
   "word": "identify"
  },
  "immature": {
@@ -80,13 +92,13 @@
   "word": "immature"
  },
  "impress": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "To affect (someone) strongly and often favourably; to inspire admiration from (someone).",
   "myth": null,
   "rev": 93701196,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=impress&oldid=93701196",
   "stages": [
@@ -94,49 +106,49 @@
     "form": "premere",
     "lang": "Latin",
     "meaning": "to press",
-    "quote": "premere (“to press”)",
+    "quote": "from in (“in, upon”) + premere (“to press”).",
     "relation": "origin"
    },
    {
     "form": "imprimere",
     "lang": "Latin",
     "meaning": "to press into or upon, stick, stamp, or dig into",
-    "quote": "imprimere (“to press into or upon, stick, stamp, or dig into”), from in (“in, upon”) + premere (“to press”)",
-    "relation": "compound"
+    "quote": "perfect passive participle of imprimere (“to press into or upon, stick, stamp, or dig into”)",
+    "relation": "affixed"
    },
    {
     "form": "impressus",
     "lang": "Latin",
     "meaning": "not stated",
-    "quote": "impressus, perfect passive participle of imprimere",
+    "quote": "from Latin impressus, perfect passive participle of imprimere",
     "relation": "derived"
    },
    {
     "form": "impressen",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "Middle English impressen, from Latin impressus",
-    "relation": "borrowed"
+    "quote": "From Middle English impressen",
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The English verb traces back to Middle English impressen. This was derived from Latin impressus, the perfect passive participle of imprimere, meaning to press into or upon, stick, stamp, or dig into. That Latin verb was built from the prefix in- combined with premere, which meant to press.",
+  "story": "Pressing into or stamping something with force forms the original foundation of this term. It stems from Latin impressus, the participle of imprimere, which combined in- with premere. It passed into English by way of Middle English impressen.",
   "tags": [
    {
-    "quote": "From Middle English impressen, from Latin impressus",
-    "tag": "borrowed"
+    "quote": "from in (“in, upon”) + premere (“to press”).",
+    "tag": "affixed"
    }
   ],
   "word": "impress"
  },
  "income": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Money one earns by working or by capitalising on the work of others.",
   "myth": null,
   "rev": 95586737,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": {
    "from": "A coming in; arrival; entrance; introduction.",
    "to": "Money one earns by working or by capitalising on the work of others."
@@ -147,7 +159,7 @@
     "form": "incyme",
     "lang": "Old English",
     "meaning": "an in-coming, entrance",
-    "quote": "Old English incyme",
+    "quote": "perhaps continuing (in altered form) Old English incyme (“an in-coming, entrance”)",
     "relation": "origin"
    },
    {
@@ -158,12 +170,16 @@
     "relation": "inherited"
    }
   ],
-  "status": "disputed",
-  "story": "This word comes from Middle English income. It perhaps continues an altered form of Old English incyme, meaning an in-coming or entrance, and is equivalent to the combination of in- and come.",
+  "status": "attested",
+  "story": "An incoming or entrance was the original sense of this word. It reached Middle English as income, perhaps continuing an altered form of Old English incyme, built from the elements in- and come.",
   "tags": [
    {
-    "quote": "equivalent to in- +‎ come",
+    "quote": "equivalent to in- +‎ come.",
     "tag": "compound"
+   },
+   {
+    "quote": "A coming in; arrival; entrance; introduction.",
+    "tag": "meaning-shift"
    }
   ],
   "word": "income"

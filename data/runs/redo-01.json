@@ -1,0 +1,154 @@
+{
+ "carry": {},
+ "date": "2026-12-04",
+ "deferred": [
+  "accidental",
+  "agenda",
+  "anybody",
+  "assumption",
+  "banner",
+  "bark",
+  "brush",
+  "bunny"
+ ],
+ "id": "redo-01",
+ "kind": "redo",
+ "model": "gemini-4-hydrogen + gemini-3.8-flash",
+ "models": {
+  "judge": "gemini-3.8-flash",
+  "writer": "gemini-4-hydrogen"
+ },
+ "problems": [
+  "only 0 of 16 words passed"
+ ],
+ "promoted": false,
+ "prompt": "753bd2bfd1b8",
+ "score": {
+  "accepted": 0,
+  "agent_calls": 0,
+  "agent_seconds": 0,
+  "cost_usd": 0,
+  "first_pass": 0,
+  "held": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "violations": {},
+  "words": 8
+ },
+ "spans": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": true,
+   "retries": 1,
+   "seconds": 35.6,
+   "start": 1796411883.4,
+   "tokens_in": 3720,
+   "tokens_out": 5294
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": true,
+   "retries": 1,
+   "seconds": 18.7,
+   "start": 1796411919.0,
+   "tokens_in": 2502,
+   "tokens_out": 652
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 1,
+   "seconds": 186.2,
+   "start": 1796411937.7,
+   "tokens_in": 8627,
+   "tokens_out": 1006
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.8-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 163.6,
+   "start": 1796412123.9,
+   "tokens_in": 9795,
+   "tokens_out": 1097
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    429
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 1,
+   "seconds": 15.5,
+   "start": 1796412287.5,
+   "tokens_in": 0,
+   "tokens_out": 0
+  }
+ ],
+ "started": "2026-12-04T14:18:01",
+ "total_words": 187,
+ "traces": {
+  "accidental": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "agenda": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "anybody": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "assumption": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "banner": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "bark": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "brush": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  },
+  "bunny": {
+   "attempts": [],
+   "chosen": "rewrite",
+   "result": "deferred"
+  }
+ },
+ "usage": []
+}

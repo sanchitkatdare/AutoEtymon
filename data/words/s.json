@@ -40,25 +40,39 @@
   "word": "sacred"
  },
  "sauce": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Doublet of salsa.",
+   "text": "The word is a doublet of salsa."
+  },
   "gloss": "A liquid (often thickened) condiment or accompaniment to food.",
   "myth": null,
   "rev": 95670682,
-  "run": "bootstrap-04",
-  "shift": {
-   "from": "salted",
-   "to": "A liquid (often thickened) condiment or accompaniment to food."
-  },
+  "run": "redo-05",
+  "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=sauce&oldid=95670682",
   "stages": [
+   {
+    "form": "sal",
+    "lang": "Latin",
+    "meaning": "not stated",
+    "quote": "from sal.",
+    "relation": "origin"
+   },
+   {
+    "form": "saliō",
+    "lang": "Latin",
+    "meaning": "to salt",
+    "quote": "saliō (“to salt”)",
+    "relation": "derived"
+   },
    {
     "form": "salsus",
     "lang": "Latin",
     "meaning": "salted",
-    "quote": "Latin salsus (“salted”)",
-    "relation": "origin"
+    "quote": "salsus (“salted”)",
+    "relation": "derived"
    },
    {
     "form": "*salsa",
@@ -83,11 +97,15 @@
    }
   ],
   "status": "attested",
-  "story": "Sauce traces back to Latin salsus, meaning salted, which came from the verb to salt and ultimately from sal. It entered Vulgar Latin as a feminine noun form before passing into Old French as sause and then Middle English.",
+  "story": "Latin sal gave rise to saliō, meaning to salt, whose past participle salsus means salted. Vulgar Latin *salsa formed a noun use of the feminine form of salsus, which passed into Old French sause and then Middle English sauce. This term is a doublet of salsa.",
   "tags": [
    {
     "quote": "A liquid (often thickened) condiment or accompaniment to food.",
     "tag": "food"
+   },
+   {
+    "quote": "from Old French sause",
+    "tag": "borrowed"
    },
    {
     "quote": "Doublet of salsa.",
@@ -225,13 +243,13 @@
   "word": "scoop"
  },
  "sequence": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A set of things next to each other in a set order; a series.",
   "myth": null,
   "rev": 93721566,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=sequence&oldid=93721566",
   "stages": [
@@ -239,51 +257,56 @@
     "form": "sequī",
     "lang": "Latin",
     "meaning": "to follow",
-    "quote": "from sequī (“to follow”)",
+    "quote": "sequī (“to follow”)",
     "relation": "origin"
    },
    {
     "form": "sequēns",
     "lang": "Latin",
     "meaning": "following",
-    "quote": "from Latin sequēns (“following”)",
+    "quote": "Latin sequēns (“following”)",
     "relation": "derived"
    },
    {
     "form": "sequentia",
     "lang": "Late Latin",
     "meaning": "a following",
-    "quote": "from Late Latin sequentia (“a following”)",
+    "quote": "Late Latin sequentia (“a following”)",
     "relation": "derived"
    },
    {
     "form": "sequence",
     "lang": "Old French",
     "meaning": "a sequence of cards, answering verses",
-    "quote": "from Old French sequence (“a sequence of cards, answering verses”)",
-    "relation": "borrowed"
+    "quote": "Old French sequence (“a sequence of cards, answering verses”)",
+    "relation": "inherited"
    },
    {
     "form": "sequence",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English sequence",
+    "quote": "Middle English sequence",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "The word comes from Middle English sequence, tracing back to Old French sequence. This derived from Late Latin sequentia, meaning a following. Further back, it stems from Latin sequens, meaning following, ultimately rooted in sequi, meaning to follow.",
-  "tags": [],
+  "story": "Following a path through card games and liturgical verses, this term traces back to the Latin verb sequī, meaning to follow. It evolved through Latin sequēns and Late Latin sequentia before being adopted into Old French as a term for card sequences and answering verses.",
+  "tags": [
+   {
+    "quote": "From Middle English sequence, from Old French sequence",
+    "tag": "borrowed"
+   }
+  ],
   "word": "sequence"
  },
  "shepherd": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A person who tends sheep, especially a grazing flock.",
   "myth": null,
   "rev": 95642091,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=shepherd&oldid=95642091",
   "stages": [
@@ -291,22 +314,22 @@
     "form": "sċēaphierde",
     "lang": "Old English",
     "meaning": "not stated",
-    "quote": "from Old English sċēaphierde",
+    "quote": "Old English sċēaphierde",
     "relation": "origin"
    },
    {
     "form": "schepherde",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English schepherde",
+    "quote": "Middle English schepherde",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "This word develops from Middle English schepherde, which originates from Old English sċēaphierde. It is formed as a compound of the Old English words sċēap, meaning sheep, and hierde, meaning herdsman.",
+  "story": "This ancient word combines the basic concepts of sheep and herder. Formed as an Old English compound of sċēap and hierde, it survived into Middle English before taking its modern English form.",
   "tags": [
    {
-    "quote": "From Middle English schepherde",
+    "quote": "From Middle English schepherde, from Old English sċēaphierde",
     "tag": "inherited"
    },
    {
@@ -321,13 +344,16 @@
   "word": "shepherd"
  },
  "shine": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Cognate with Dutch schijnen, German scheinen, Danish and Norwegian Bokmål skinne",
+   "text": "It has direct cognates in Danish, Norwegian, Swedish, Faroese, and Icelandic."
+  },
   "gloss": "To emit light, so as to glow.",
   "myth": null,
   "rev": 93907155,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=shine&oldid=93907155",
   "stages": [
@@ -335,36 +361,36 @@
     "form": "*skīnaną",
     "lang": "Proto-Germanic",
     "meaning": "to shine",
-    "quote": "from Proto-Germanic *skīnaną (“to shine”)",
+    "quote": "*skīnaną",
     "relation": "origin"
    },
    {
     "form": "*skīnan",
     "lang": "Proto-West Germanic",
     "meaning": "to shine",
-    "quote": "from Proto-West Germanic *skīnan (“to shine”)",
+    "quote": "*skīnan",
     "relation": "inherited"
    },
    {
     "form": "sċīnan",
     "lang": "Old English",
     "meaning": "to shine, flash; be resplendent",
-    "quote": "from Old English sċīnan (“to shine, flash; be resplendent”; preterite sċān, past participle sċinen)",
+    "quote": "sċīnan",
     "relation": "inherited"
    },
    {
     "form": "schynen",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English schynen, schinen",
+    "quote": "schynen",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The word comes from Middle English schynen or schinen, which traces back to Old English sċīnan, meaning to shine, flash, or be resplendent. That form descended from Proto-West Germanic *skīnan, which in turn developed from the Proto-Germanic verb *skīnaną.",
+  "story": "Tracing its ancestry all the way back to early Germanic tongues, this verb descends from Proto-Germanic and Proto-West Germanic forms. It moved through Old English sċīnan and Middle English schynen to become the modern term. It has numerous ancient cognates across Germanic languages like Dutch and German.",
   "tags": [
    {
-    "quote": "From Middle English schynen, schinen (preterite schon, past participle schynen), from Old English sċīnan",
+    "quote": "From Middle English schynen",
     "tag": "inherited"
    }
   ],
@@ -527,22 +553,35 @@
   "word": "slide"
  },
  "snitch": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
    "quote": "(slang, UK) A nose.",
-   "text": "In UK slang, a snitch can also be a nose."
+   "text": "A secondary British slang sense of the noun refers to a nose."
   },
-  "gloss": "To inform on someone, especially in betrayal of others",
+  "gloss": "To inform on someone, especially in betrayal of others.",
   "myth": null,
   "rev": 93723372,
-  "run": "bootstrap-01",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=snitch&oldid=93723372",
-  "stages": [],
-  "status": "disputed",
-  "story": "The origin of snitch is uncertain. It may be an alteration of Middle English snacche, a trap or snare, and snacchen, to seize prey, the source of modern snatch. Alternatively, it may come from a dialectal variant of sneak, which goes back to an Old English verb meaning to creep or crawl.",
-  "tags": [],
+  "stages": [
+   {
+    "form": "snacche",
+    "lang": "Middle English",
+    "meaning": "a trap, snare",
+    "quote": "snacche",
+    "relation": "origin"
+   }
+  ],
+  "status": "unknown",
+  "story": "The precise origin remains uncertain, though experts propose a few compelling possibilities. Perhaps it stems from an alteration of Middle English snacche, meaning a trap or snare. Alternatively, it might derive from a dialectal variant of sneak.",
+  "tags": [
+   {
+    "quote": "Origin uncertain.",
+    "tag": "craft"
+   }
+  ],
   "word": "snitch"
  },
  "soak": {
@@ -852,16 +891,16 @@
   "word": "status"
  },
  "steak": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
-   "quote": "The modern pronunciation shows an irregular change of Early Modern English /ɛː/ to /eɪ/ in the standard language (present also in break); contrast this with the development of other words such as speak and wreak.",
-   "text": "The modern pronunciation of steak reflects an irregular vowel change from Early Modern English /ɛː/ to /eɪ/, similar to break but unlike speak or wreak."
+   "quote": "present also in break",
+   "text": "The modern pronunciation exhibits an irregular shift also found in break."
   },
-  "gloss": "A slice of beef or other meat broiled or cut for broiling.",
+  "gloss": "Beefsteak: a slice of beef, broiled or cut for broiling.",
   "myth": null,
   "rev": 95853432,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=steak&oldid=95853432",
   "stages": [
@@ -869,27 +908,27 @@
     "form": "steik",
     "lang": "Old Norse",
     "meaning": "roast; meat roasted on a stick",
-    "quote": "from Old Norse steik (“roast; meat roasted on a stick”)",
+    "quote": "steik",
     "relation": "origin"
    },
    {
     "form": "steike",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English steike",
-    "relation": "borrowed"
+    "quote": "steike",
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The noun steak entered English through Middle English steike, which was borrowed from Old Norse steik, meaning roast or meat roasted on a stick. Modern standard English exhibits an irregular pronunciation shift from Early Modern English /ɛː/ to /eɪ/ in this word.",
+  "story": "Rooted in Old Norse, the term originally referred to meat roasted on a stick. The modern pronunciation shows an irregular change of Early Modern English vowels in the standard language. The verb form developed either from the noun or directly from Old Norse.",
   "tags": [
-   {
-    "quote": "From Middle English steike, from Old Norse steik",
-    "tag": "borrowed"
-   },
    {
     "quote": "Beefsteak: a slice of beef, broiled or cut for broiling.",
     "tag": "food"
+   },
+   {
+    "quote": "From Middle English steike, from Old Norse steik",
+    "tag": "borrowed"
    }
   ],
   "word": "steak"
@@ -1084,51 +1123,44 @@
   "word": "strongly"
  },
  "substitute": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
    "quote": "Displaced native Old English spala (“a substitute”) and spelian (“to substitute”).",
-   "text": "The arrival of this Latin-derived word displaced native Old English terms such as spala, which meant a substitute."
+   "text": "It completely displaced the native Old English terms spala and spelian."
   },
   "gloss": "To use in place of something else, with the same function.",
   "myth": null,
   "rev": 93998383,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=substitute&oldid=93998383",
   "stages": [
    {
-    "form": "substituō",
-    "lang": "Latin",
-    "meaning": "not stated",
-    "quote": "substituō, from sub- (“under; beneath”) + statuō (“to put up; establish”)",
-    "relation": "origin"
-   },
-   {
     "form": "substitutus",
     "lang": "Latin",
-    "meaning": "not stated",
-    "quote": "Latin substitutus, past participle of substituō",
-    "relation": "derived"
+    "meaning": "past participle of substituō",
+    "quote": "substitutus",
+    "relation": "origin"
    },
    {
     "form": "substituten",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English substituten, from Latin substitutus",
-    "relation": "borrowed"
+    "quote": "substituten",
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The word comes from Middle English substituten, which traces back to Latin substitutus, the past participle of substituō. The Latin verb is formed from sub-, meaning under or beneath, and statuō, which means to put up or establish. It eventually displaced native Old English words like spala and spelian.",
+  "story": "Built from Latin elements meaning under and to establish, the term travelled into Middle English from Latin. Its arrival successfully displaced native Old English words like spala and spelian. It retains its foundational sense of putting something in place of another.",
   "tags": [
+   {
+    "quote": "sub- (“under; beneath”) + statuō (“to put up; establish”)",
+    "tag": "affixed"
+   },
    {
     "quote": "From Middle English substituten, from Latin substitutus",
     "tag": "borrowed"
-   },
-   {
-    "quote": "from sub- (“under; beneath”) + statuō (“to put up; establish”)",
-    "tag": "compound"
    }
   ],
   "word": "substitute"
@@ -1173,55 +1205,58 @@
   "word": "sucker"
  },
  "sworn": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
-  "gloss": "Given or declared under oath.",
+  "fun_fact": {
+   "quote": "past participle of Proto-Germanic *swarjaną (“to swear”), equivalent to swear +‎ -en.",
+   "text": "It shares a direct lineage with the modern English verb swear."
+  },
+  "gloss": "past participle of swear",
   "myth": null,
   "rev": 90301999,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=sworn&oldid=90301999",
   "stages": [
    {
-    "form": "*swaranaz",
+    "form": "*swarjaną",
     "lang": "Proto-Germanic",
-    "meaning": "not stated",
-    "quote": "from Proto-Germanic *swaranaz",
+    "meaning": "to swear",
+    "quote": "*swarjaną",
     "relation": "origin"
    },
    {
     "form": "*swaran",
     "lang": "Proto-West Germanic",
     "meaning": "not stated",
-    "quote": "from Proto-West Germanic *swaran",
+    "quote": "*swaran",
     "relation": "inherited"
    },
    {
     "form": "sworen",
     "lang": "Old English",
     "meaning": "not stated",
-    "quote": "from Old English sworen",
+    "quote": "sworen",
     "relation": "inherited"
    },
    {
     "form": "sworen",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English sworen",
+    "quote": "sworen",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "This word comes from Middle English sworen or isworen, derived from Old English sworen or ġesworen. These are forms of Proto-West Germanic *swaran or *giswaran, which ultimately trace back to Proto-Germanic *swaranaz, the past participle of Proto-Germanic *swarjaną, meaning to swear.",
+  "story": "Derived from the ancient Germanic past participle forms, this term traces back to Proto-West Germanic and Proto-Germanic. It entered Middle English directly from Old English descendants. It operates both as a standard verb form and as a standalone adjective.",
   "tags": [
-   {
-    "quote": "From Middle English sworen, isworen, from Old English sworen",
-    "tag": "inherited"
-   },
    {
     "quote": "equivalent to swear +‎ -en.",
     "tag": "affixed"
+   },
+   {
+    "quote": "From Middle English sworen",
+    "tag": "inherited"
    }
   ],
   "word": "sworn"

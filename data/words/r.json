@@ -1,18 +1,18 @@
 {
  "rabbit": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
-   "quote": "rabbits were introduced from France in the late Middle Ages, likely after the Norman Invasion",
-   "text": "Rabbits were introduced from France in the late Middle Ages, as hares were the only native leporids in Britain."
+   "quote": "Note that there is no inherited Germanic word for rabbits, since hares are the only leporids native to Britain (as with all of Europe outside the Iberian Peninsula and southwest France); rabbits were introduced from France in the late Middle Ages, likely after the Norman Invasion.",
+   "text": "Rabbits were introduced to Britain from France in the late Middle Ages, which is why English lacks an inherited native Germanic word for them."
   },
   "gloss": "A mammal of most genera of the family Leporidae, with long ears, long hind legs and a short, fluffy tail.",
   "myth": null,
   "rev": 95425229,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": {
    "from": "young rabbit",
-   "to": "general term for the animal"
+   "to": "general term replacing cony"
   },
   "source_url": "https://en.wiktionary.org/w/index.php?title=rabbit&oldid=95425229",
   "stages": [
@@ -27,7 +27,7 @@
     "form": "rabotte",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "Old French rabotte",
+    "quote": "dialectal Old French rabotte",
     "relation": "derived"
    },
    {
@@ -35,22 +35,26 @@
     "lang": "Anglo-Latin",
     "meaning": "not stated",
     "quote": "Anglo-Latin rabettus",
-    "relation": "derived"
+    "relation": "borrowed"
    },
    {
     "form": "rabet",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "Middle English rabet",
+    "quote": "Middle English rabet, rabette",
     "relation": "inherited"
    }
   ],
   "status": "disputed",
-  "story": "The word comes via Middle English rabet from Anglo-Latin rabettus and Old French rabotte. This probably derives as a diminutive from Middle Dutch or West Flemish robbe ('rabbit, seal'), which is of uncertain origin. Until the 19th century, rabbit referred strictly to a young rabbit before replacing cony as the general term.",
+  "story": "This animal's name originally designated only a young rabbit until the nineteenth century. It came into Middle English via Anglo-Latin and French, likely tracing back to a Middle Dutch or West Flemish word for a rabbit or seal. It replaced the native term cony because of that word's similarity to a vulgar term.",
   "tags": [
    {
     "quote": "A mammal of most genera of the family Leporidae",
     "tag": "animal"
+   },
+   {
+    "quote": "Borrowed into German Robbe",
+    "tag": "borrowed"
    },
    {
     "quote": "Meant \"young rabbit\" until the 19th c., when it came to replace the original general term cony",
@@ -60,16 +64,16 @@
   "word": "rabbit"
  },
  "raid": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": {
-   "quote": "The use for a swift police operation appears in the later 19th century and may perhaps have been influenced by French razzia (similar in both original meaning and sound).",
-   "text": "The use of raid for a swift police operation may have been influenced by the French word razzia."
+   "quote": "whence also the inherited English road",
+   "text": "The word road comes from the same Old English root."
   },
   "gloss": "A quick hostile or predatory incursion or invasion in a battle.",
   "myth": null,
   "rev": 95806677,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=raid&oldid=95806677",
   "stages": [
@@ -77,38 +81,30 @@
     "form": "rād",
     "lang": "Old English",
     "meaning": "a riding, an expedition on horseback, road",
-    "quote": "Old English rād (“a riding, an expedition on horseback, road”)",
+    "quote": "rād",
     "relation": "origin"
    },
    {
     "form": "rade",
     "lang": "Northern Middle English",
     "meaning": "not stated",
-    "quote": "Northern Middle English rade",
+    "quote": "rade",
     "relation": "inherited"
    },
    {
     "form": "raid",
     "lang": "Scots",
     "meaning": "not stated",
-    "quote": "Scots raid",
+    "quote": "raid",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "Raid comes from Scots raid, which developed from Northern Middle English rade and Old English rād, meaning a riding or an expedition on horseback. Though these earlier senses fell into disuse in Early Modern English, the northern form raid was revived by Walter Scott in the early 19th century. Use of the word for a swift police operation emerged in the later 19th century, perhaps influenced by French razzia.",
+  "story": "The earlier senses of a riding, expedition, or raid fell into disuse in Early Modern English before being revived in the northern form by Walter Scott in the early 19th century. It traces back through Scots raid and Northern Middle English rade to Old English rad. The later use for a swift police operation appears in the later 19th century and may perhaps have been influenced by French razzia.",
   "tags": [
    {
-    "quote": "From Scots raid",
-    "tag": "borrowed"
-   },
-   {
-    "quote": "from Northern Middle English rade, from Old English rād",
-    "tag": "inherited"
-   },
-   {
-    "quote": "whence also the inherited English road (“way, street”).",
-    "tag": "doublet"
+    "quote": "A quick hostile or predatory incursion or invasion in a battle.",
+    "tag": "war"
    }
   ],
   "word": "raid"
@@ -299,44 +295,37 @@
   "word": "rational"
  },
  "rave": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "An enthusiastic review (such as of a play).",
+  "gloss": "To be mentally unclear; to be delirious; to talk or act irrationally; to be wild, furious, or raging.",
   "myth": null,
   "rev": 95879374,
-  "run": "bootstrap-06",
-  "shift": {
-   "from": "to rave; talk like a madman",
-   "to": "An enthusiastic review (such as of a play)."
-  },
+  "run": "redo-02",
+  "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=rave&oldid=95879374",
   "stages": [
    {
     "form": "raver",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "from Old French raver",
+    "quote": "Old French raver, variant of resver, of uncertain origin",
     "relation": "origin"
    },
    {
     "form": "raven",
     "lang": "Middle English",
     "meaning": "to rave; talk like a madman",
-    "quote": "From Middle English raven",
+    "quote": "Middle English raven (“to rave; talk like a madman”)",
     "relation": "borrowed"
    }
   ],
   "status": "disputed",
-  "story": "The word comes from Middle English raven, which meant to rave or talk like a madman. It was borrowed from Old French raver, a variant of resver, which is of uncertain origin.",
+  "story": "Madness and incoherent speech mark the early history of this term, which entered Middle English with senses of talking like a madman. It comes from Old French raver, a variant of resver whose ultimate origin remains uncertain. Modern uses expanded over time to include intense praise and attending dance parties.",
   "tags": [
    {
-    "quote": "from Old French raver",
+    "quote": "From Middle English raven (“to rave; talk like a madman”), from Old French raver",
     "tag": "borrowed"
-   },
-   {
-    "quote": "to rave; talk like a madman",
-    "tag": "meaning-shift"
    }
   ],
   "word": "rave"
@@ -486,13 +475,13 @@
   "word": "relative"
  },
  "reporter": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Someone or something that reports.",
   "myth": null,
   "rev": 95563716,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=reporter&oldid=95563716",
   "stages": [
@@ -500,30 +489,42 @@
     "form": "reporteur",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "from Old French reporteur",
+    "quote": "Old French reporteur",
     "relation": "origin"
    },
    {
     "form": "reportour",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English reportour",
+    "quote": "Middle English reportour",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "The term derives from Middle English reportour, coming from Old French reporteur. It is equivalent to report combined with the suffix -er.",
-  "tags": [],
+  "story": "Borrowed into Middle English from Old French, this term can also be analyzed within English as report combined with a common suffix. It expanded from describing general reporters to specifying journalists, legal opinion recorders, and even cellular genes.",
+  "tags": [
+   {
+    "quote": "From Middle English reportour, from Old French reporteur",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "equivalent to report +‎ -er",
+    "tag": "affixed"
+   }
+  ],
   "word": "reporter"
  },
  "represent": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Displaced native Old English spelian (“to represent”).",
+   "text": "The adoption of represent displaced the native Old English term spelian."
+  },
   "gloss": "To present again or anew; to present by means of something standing in the place of.",
   "myth": null,
   "rev": 95837985,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=represent&oldid=95837985",
   "stages": [
@@ -543,23 +544,23 @@
    }
   ],
   "status": "attested",
-  "story": "This word comes from Old French représenter, which originates from Latin repraesentō. It ultimately displaced the native Old English verb spelian.",
+  "story": "Borrowing from Old French bring us back to the Latin verb repraesentō. As this French loan gained traction in English, it pushed aside the native Old English verb spelian.",
   "tags": [
    {
-    "quote": "From Old French représenter",
+    "quote": "From Old French représenter, from Latin repraesentō.",
     "tag": "borrowed"
    }
   ],
   "word": "represent"
  },
  "resemblance": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "The quality or state of resembling.",
   "myth": null,
   "rev": 95873573,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=resemblance&oldid=95873573",
   "stages": [
@@ -567,26 +568,26 @@
     "form": "resemblance",
     "lang": "Anglo-Norman",
     "meaning": "not stated",
-    "quote": "from Anglo-Norman resemblance",
+    "quote": "Anglo-Norman resemblance",
     "relation": "origin"
    },
    {
     "form": "resemblaunce",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "Inherited from Middle English resemblaunce",
+    "quote": "Middle English resemblaunce",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "This word was inherited from Middle English resemblaunce, which comes from Anglo-Norman resemblance. Morphologically, it is formed by combining the English verb resemble with the suffix -ance.",
+  "story": "Anglo-Norman speech gave rise to the Middle English form resemblaunce, which survives today as resemblance. Morphologically, it reflects the modern combination of the verb resemble with the suffix -ance.",
   "tags": [
    {
     "quote": "Inherited from Middle English resemblaunce",
     "tag": "inherited"
    },
    {
-    "quote": "Morphologically resemble +‎ -ance.",
+    "quote": "resemble +‎ -ance",
     "tag": "affixed"
    }
   ],
@@ -724,13 +725,13 @@
   "word": "ribbon"
  },
  "riddle": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A verbal puzzle, mystery, or other problem of an intellectual nature.",
   "myth": null,
   "rev": 93538137,
-  "run": "bootstrap-04",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=riddle&oldid=93538137",
   "stages": [
@@ -738,30 +739,34 @@
     "form": "*rādislī",
     "lang": "Proto-West Germanic",
     "meaning": "counsel, conjecture",
-    "quote": "from Proto-West Germanic *rādislī (“counsel, conjecture”)",
+    "quote": "Proto-West Germanic *rādislī (“counsel, conjecture”)",
     "relation": "origin"
    },
    {
     "form": "rǣdels",
     "lang": "Old English",
     "meaning": "counsel, opinion, imagination, riddle",
-    "quote": "from Old English rǣdels",
+    "quote": "Old English rǣdels, rǣdelse (“counsel, opinion, imagination, riddle”)",
     "relation": "inherited"
    },
    {
     "form": "redel",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English redel",
+    "quote": "Middle English redel, redels",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The word riddle originates from Proto-West Germanic *rādislī, which meant counsel or conjecture. It developed into Old English rǣdels or rǣdelse, signifying counsel, opinion, imagination, or riddle, before becoming redel or redels in Middle English.",
+  "story": "Rooted in ancient words for counsel and imagination, this word can be traced back to Proto-West Germanic. It built upon a root meaning advice and remains akin to the Old English verb rǣdan, meaning to read, advise, or interpret.",
   "tags": [
    {
-    "quote": "From Middle English redel",
+    "quote": "From Middle English redel, redels, from Old English rǣdels",
     "tag": "inherited"
+   },
+   {
+    "quote": "rede (“advice”) +‎ -le",
+    "tag": "affixed"
    }
   ],
   "word": "riddle"

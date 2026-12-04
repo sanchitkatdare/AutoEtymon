@@ -428,13 +428,13 @@
   "word": "error"
  },
  "eternal": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Lasting forever; unending.",
   "myth": null,
   "rev": 95709109,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=eternal&oldid=95709109",
   "stages": [
@@ -471,12 +471,17 @@
     "lang": "Middle English",
     "meaning": "not stated",
     "quote": "From Middle English eternal",
-    "relation": "borrowed"
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The word entered Middle English from Old French eternal. This originated from Late Latin aeternalis, which came from Latin aeternus, meaning eternal. The root of aeternus is aevum, meaning age.",
-  "tags": [],
+  "story": "Tracing back to Latin aevum, meaning age, this term eventually displaced the native Old English word ēċe. It reached English through Old French and Middle English via Late Latin aeternālis and Latin aeternus.",
+  "tags": [
+   {
+    "quote": "from Old French eternal",
+    "tag": "borrowed"
+   }
+  ],
   "word": "eternal"
  },
  "ethical": {
@@ -584,13 +589,13 @@
   "word": "exit"
  },
  "expression": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "The action of expressing thoughts, ideas, feelings, etc.",
   "myth": null,
   "rev": 94554848,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=expression&oldid=94554848",
   "stages": [
@@ -605,15 +610,15 @@
     "form": "expression",
     "lang": "Middle French",
     "meaning": "not stated",
-    "quote": "Borrowed from Middle French expression",
+    "quote": "borrowed from Middle French expression",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "This word was borrowed into English from Middle French expression. The Middle French term was derived from Late Latin expressiō, which carried the literal meaning of a pressing out. Morphologically, it aligns with express and the suffix -ion.",
+  "story": "The literal origin of this word is the physical act of pressing out. It entered Middle English by borrowing Middle French expression, which stems from the Late Latin expressio, meaning a pressing out.",
   "tags": [
    {
-    "quote": "Borrowed from Middle French expression, from Late Latin expressiō",
+    "quote": "Borrowed from Middle French expression",
     "tag": "borrowed"
    },
    {

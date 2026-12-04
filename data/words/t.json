@@ -1,12 +1,15 @@
 {
  "tease": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "To comb (originally with teasels) so that the fibres all lie in one direction.",
+   "text": "Early uses involved combing fibrous material originally with teasels."
+  },
   "gloss": "To separate the fibres of (a fibrous material).",
   "myth": null,
   "rev": 94574304,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=tease&oldid=94574304",
   "stages": [
@@ -14,42 +17,42 @@
     "form": "*taisijan",
     "lang": "Proto-West Germanic",
     "meaning": "to separate, tug, shred",
-    "quote": "from Proto-West Germanic *taisijan (“to separate, tug, shred”)",
+    "quote": "*taisijan",
     "relation": "origin"
    },
    {
     "form": "tǣsan",
     "lang": "Old English",
     "meaning": "to tease",
-    "quote": "from Old English tǣsan (“to tease”)",
+    "quote": "tǣsan",
     "relation": "inherited"
    },
    {
     "form": "tesen",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English tesen",
+    "quote": "tesen",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The term comes from Middle English tesen, which traces back to Old English tǣsan, meaning to tease. This comes from Proto-West Germanic *taisijan, which originally had the sense of separating, tugging, or shredding.",
+  "story": "Stemming from early West Germanic roots, the word originally referred to separating, tugging, or shredding materials. It moved through Old English tasan before landing in Middle English. Over time, its application expanded from combing fibers to provoking and annoying people.",
   "tags": [
    {
-    "quote": "From Middle English tesen, from Old English tǣsan (“to tease”)",
+    "quote": "From Middle English tesen",
     "tag": "inherited"
    }
   ],
   "word": "tease"
  },
  "tendency": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "A likelihood of behaving in a particular way or going in a particular direction.",
+  "gloss": "A likelihood of behaving in a particular way or going in a particular direction; a tending toward.",
   "myth": null,
   "rev": 95806596,
-  "run": "bootstrap-06",
+  "run": "redo-03",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=tendency&oldid=95806596",
   "stages": [
@@ -57,26 +60,19 @@
     "form": "tendō",
     "lang": "Latin",
     "meaning": "not stated",
-    "quote": "present participle of tendō",
+    "quote": "from tendēns, present participle of tendō.",
     "relation": "origin"
-   },
-   {
-    "form": "tendēns",
-    "lang": "Latin",
-    "meaning": "not stated",
-    "quote": "from tendēns, present participle of tendō",
-    "relation": "derived"
    },
    {
     "form": "tendentia",
     "lang": "Medieval Latin",
     "meaning": "not stated",
-    "quote": "From Medieval Latin tendentia",
+    "quote": "From Medieval Latin tendentia, from tendēns",
     "relation": "derived"
    }
   ],
   "status": "attested",
-  "story": "The English word tendency derives from Medieval Latin tendentia. This noun was formed from tendēns, which served as the present participle of the verb tendō.",
+  "story": "Derived from Medieval Latin tendentia, this ultimately roots back to tendēns, the present participle of tendō.",
   "tags": [
    {
     "quote": "From Medieval Latin tendentia",
@@ -139,27 +135,48 @@
   "word": "tender"
  },
  "therefore": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Compare Saterland Frisian deerfoar, Dutch daarvoor, German dafür, Danish and Norwegian derfor, Swedish därför.",
+   "text": "Similar formations exist in other Germanic languages such as Dutch daarvoor and German dafür."
+  },
   "gloss": "Consequently, by or in consequence of that or this cause; referring to something previously stated.",
   "myth": null,
   "rev": 95748851,
-  "run": "bootstrap-04",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=therefore&oldid=95748851",
   "stages": [
    {
     "form": "therfore",
     "lang": "Middle English",
-    "meaning": "for that (reason)",
-    "quote": "From Middle English therfore, therfor, tharfore, thorfore; synchronically a univerbation of there (pronominal adverb) +‎ for, literally “for that (reason)”.",
+    "meaning": "not stated",
+    "quote": "From Middle English therfore, therfor, tharfore, thorfore",
     "relation": "origin"
+   },
+   {
+    "form": "there",
+    "lang": "English",
+    "meaning": "pronominal adverb",
+    "quote": "synchronically a univerbation of there (pronominal adverb)",
+    "relation": "compound"
+   },
+   {
+    "form": "for",
+    "lang": "English",
+    "meaning": "not stated",
+    "quote": "for, literally “for that (reason)”",
+    "relation": "compound"
    }
   ],
   "status": "attested",
-  "story": "This word originated in Middle English as a univerbation of there and for, meaning literally for that reason. Its spelling was later altered due to a reanalysis of the word as there plus fore, which literally meant forward from that or thence.",
+  "story": "Originating in Middle English as a univerbation of an adverb and a preposition, this term literally meant for that reason. Its spelling eventually shifted due to a reanalysis connecting it with fore. Comparable formations appear across several Germanic languages.",
   "tags": [
+   {
+    "quote": "synchronically a univerbation of there (pronominal adverb) +‎ for",
+    "tag": "compound"
+   },
    {
     "quote": "The spelling has been changed due to a reanalysis as there + fore (literally “forward from that; thence”).",
     "tag": "folk-etymology"

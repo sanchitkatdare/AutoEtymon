@@ -1,15 +1,12 @@
 {
  "data": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": {
-   "quote": "Doublet of date.",
-   "text": "Data and date are doublets."
-  },
-  "gloss": "Plural of datum; recorded information used for reasoning, discussion or calculation",
+  "fun_fact": null,
+  "gloss": "Material recorded and known or assumed as facts and used as a basis for reasoning, discussion, or calculation.",
   "myth": null,
   "rev": 95709149,
-  "run": "bootstrap-01",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=data&oldid=95709149",
   "stages": [
@@ -32,18 +29,18 @@
     "lang": "Latin",
     "meaning": "not stated",
     "quote": "Borrowed from Latin data",
-    "relation": "derived"
+    "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "Data was borrowed from Latin, where it was the plural of datum, \"that is given\". Datum was itself the neuter past participle of dō, \"to give\".",
+  "story": "Ancient roots trace this word back to a Latin verb meaning to give. Its form was borrowed directly from Latin data, which was the nominative plural of datum, meaning that is given. It shares its ultimate origin with date as a doublet.",
   "tags": [
    {
     "quote": "Borrowed from Latin data",
     "tag": "borrowed"
    },
    {
-    "quote": "Doublet of date.",
+    "quote": "Doublet of date",
     "tag": "doublet"
    }
   ],
@@ -110,16 +107,19 @@
   "word": "decorate"
  },
  "deer": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
-  "gloss": "A ruminant mammal with hooves and often antlers, of the family Cervidae, or similar animals.",
+  "fun_fact": {
+   "quote": "For the semantic development compare Latin animālis (“animal”), from anima (“breath, spirit”).",
+   "text": "The semantic evolution from breath to animal parallels the history of Latin animalis from anima."
+  },
+  "gloss": "A ruminant mammal with hooves and often antlers, of the family Cervidae.",
   "myth": null,
   "rev": 95641895,
-  "run": "bootstrap-07",
+  "run": "redo-02",
   "shift": {
    "from": "animal",
-   "to": "deer (specific ruminant mammal)"
+   "to": "deer"
   },
   "source_url": "https://en.wiktionary.org/w/index.php?title=deer&oldid=95641895",
   "stages": [
@@ -127,87 +127,101 @@
     "form": "*dʰéws",
     "lang": "Proto-Indo-European",
     "meaning": "breath",
-    "quote": "*dʰéws (“breath”)",
+    "quote": "from *dʰéws (“breath”)",
     "relation": "origin"
    },
    {
     "form": "*dʰewsóm",
     "lang": "Proto-Indo-European",
     "meaning": "living thing",
-    "quote": "*dʰewsóm (“living thing”)",
+    "quote": "from Proto-Indo-European *dʰewsóm (“living thing”)",
     "relation": "derived"
    },
    {
     "form": "*deuzą",
     "lang": "Proto-Germanic",
     "meaning": "not stated",
-    "quote": "Proto-Germanic *deuzą",
+    "quote": "from Proto-Germanic *deuzą",
     "relation": "inherited"
    },
    {
     "form": "*deuʀ",
     "lang": "Proto-West Germanic",
     "meaning": "not stated",
-    "quote": "Proto-West Germanic *deuʀ",
+    "quote": "from Proto-West Germanic *deuʀ",
     "relation": "inherited"
    },
    {
     "form": "dēor",
     "lang": "Old English",
     "meaning": "animal",
-    "quote": "Old English dēor (“animal”)",
+    "quote": "from Old English dēor (“animal”)",
     "relation": "inherited"
    },
    {
     "form": "der",
     "lang": "Middle English",
     "meaning": "animal, deer",
-    "quote": "Middle English der, deer (“animal, deer”)",
+    "quote": "From Middle English der, deer (“animal, deer”)",
     "relation": "inherited"
    }
   ],
   "status": "attested",
-  "story": "The word deer traces all the way back to Proto-Indo-European *dʰewsóm, a living thing derived from a root meaning breath. This evolved into Proto-Germanic *deuzą and Proto-West Germanic *deuʀ. In Old English, as dēor, and in Middle English der, the word simply meant animal before shifting to refer specifically to the antlered creature we know today.",
+  "story": "Breath itself lies at the very origin of this animal's name. A Proto-Indo-European word for breath developed into a term for a living thing, which passed down through ancient Germanic branches. In Old English, it referred broadly to any animal before narrowing to the specific hoofed creature known today.",
   "tags": [
-   {
-    "quote": "A ruminant mammal with hooves and often antlers",
-    "tag": "animal"
-   },
    {
     "quote": "From Middle English der",
     "tag": "inherited"
    },
    {
-    "quote": "Old English dēor (“animal”)",
+    "quote": "animal, deer",
+    "tag": "animal"
+   },
+   {
+    "quote": "semantic development compare Latin animālis",
     "tag": "meaning-shift"
    }
   ],
   "word": "deer"
  },
  "delay": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
   "myth": null,
   "rev": 95709177,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=delay&oldid=95709177",
   "stages": [
    {
+    "form": "*lattjan",
+    "lang": "Old Frankish",
+    "meaning": "to delay, hinder",
+    "quote": "Old Frankish *lattjan (\"to delay, hinder",
+    "relation": "origin"
+   },
+   {
+    "form": "laier",
+    "lang": "Old French",
+    "meaning": "to leave",
+    "quote": "Old French laier (“to leave”)",
+    "relation": "derived"
+   },
+   {
     "form": "deslaier",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "Old French deslaier",
-    "relation": "origin"
+    "quote": "Old French deslaier, from des- + Old French laier",
+    "relation": "affixed"
    },
    {
     "form": "delaier",
     "lang": "Anglo-Norman",
     "meaning": "not stated",
     "quote": "borrowed from Anglo-Norman delaier",
-    "relation": "derived"
+    "relation": "inherited"
    },
    {
     "form": "delaien",
@@ -218,14 +232,18 @@
    }
   ],
   "status": "attested",
-  "story": "The word delay came into Middle English as delaien, a borrowing from Anglo-Norman delaier and Old French deslaier. The Old French verb was formed with the prefix des- and laier, meaning to leave. This latter element represents a conflation of two Old Frankish verbs: *lattjan, meaning to delay or hinder, and *laibijan, meaning to leave.",
+  "story": "Middle English borrowed delaien from Anglo-Norman delaier and Old French deslaier. This early French form combines des- with laier, which itself conflated two Old Frankish roots: *lattjan, meaning to delay or hinder, and *laibijan, meaning to leave. It is a doublet of dally.",
   "tags": [
    {
     "quote": "borrowed from Anglo-Norman delaier",
     "tag": "borrowed"
    },
    {
-    "quote": "Doublet of dally.",
+    "quote": "from des- + Old French laier",
+    "tag": "affixed"
+   },
+   {
+    "quote": "Doublet of dally",
     "tag": "doublet"
    }
   ],
@@ -449,7 +467,7 @@
   "word": "dictionary"
  },
  "dilemma": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": {
    "label": "1523",
    "quote": "First attested 1523"
@@ -458,7 +476,7 @@
   "gloss": "A circumstance in which a choice must be made between two or more alternatives that seem equally undesirable.",
   "myth": null,
   "rev": 95032110,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=dilemma&oldid=95032110",
   "stages": [
@@ -478,15 +496,15 @@
    }
   ],
   "status": "attested",
-  "story": "This word entered the language in Late Latin as dilemma, which was borrowed from Ancient Greek δίλημμα, meaning an ambiguous proposition. The Greek word was formed by combining the prefix δι-, meaning having two of, with λῆμμα, which meant a premise or proposition.",
+  "story": "Ancient Greek δίλημμα referred to an ambiguous proposition, formed by prefixing δι- (having two of) onto λῆμμα (premise, proposition). Late Latin adopted this term as dilemma, after which it entered English in 1523.",
   "tags": [
    {
-    "quote": "from Late Latin dilemma, from Ancient Greek δίλημμα",
+    "quote": "from Late Latin dilemma",
     "tag": "borrowed"
    },
    {
-    "quote": "from δι- (di-, “having two of”) + λῆμμα (lêmma, “premise, proposition”)",
-    "tag": "compound"
+    "quote": "equivalent to di- +‎ lemma",
+    "tag": "affixed"
    }
   ],
   "word": "dilemma"
@@ -602,44 +620,41 @@
   "word": "discreet"
  },
  "distract": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "To divert the attention of.",
   "myth": null,
   "rev": 95586276,
-  "run": "bootstrap-07",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=distract&oldid=95586276",
   "stages": [
    {
-    "form": "trahō",
-    "lang": "Latin",
-    "meaning": "to pull",
-    "quote": "trahō (“to pull”)",
-    "relation": "origin"
-   },
-   {
     "form": "distrahō",
     "lang": "Latin",
     "meaning": "to pull apart",
-    "quote": "distrahō (“to pull apart”)",
-    "relation": "compound"
+    "quote": "from distrahō (“to pull apart”)",
+    "relation": "origin"
    },
    {
     "form": "distractus",
     "lang": "Latin",
     "meaning": "not stated",
-    "quote": "Latin distractus",
+    "quote": "Borrowed from Latin distractus",
     "relation": "derived"
    }
   ],
   "status": "attested",
-  "story": "The word distract comes directly from Latin distractus, which is the past participle of distrahō. This verb meant to pull apart. It is built from the prefix dis- together with trahō, meaning to pull.",
+  "story": "Latin distrahō, meaning to pull apart, combined the prefix dis- with trahō, to pull. English borrowed its past participle distractus.",
   "tags": [
    {
     "quote": "Borrowed from Latin distractus",
     "tag": "borrowed"
+   },
+   {
+    "quote": "from dis- + trahō",
+    "tag": "affixed"
    }
   ],
   "word": "distract"
@@ -684,17 +699,14 @@
   "word": "distraction"
  },
  "downright": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Completely, wholly.",
   "myth": null,
   "rev": 92132872,
-  "run": "bootstrap-06",
-  "shift": {
-   "from": "Straight down; perpendicularly.",
-   "to": "Completely, wholly."
-  },
+  "run": "redo-02",
+  "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=downright&oldid=92132872",
   "stages": [
    {
@@ -706,7 +718,7 @@
    }
   ],
   "status": "disputed",
-  "story": "The adverb comes from Middle English dounright. It was derived either as an aphetic form of adounright or directly by combining the adverb doun with right. Its ultimate roots lead to Proto-West Germanic *dūnā, *dūnu (and possibly Proto-Indo-European *dʰewh₂-) along with Proto-Indo-European *h₃reǵ-.",
+  "story": "Middle English dounright carried meanings such as face down, vertically, or straight down. It developed either as an aphetic form of adounright or by joining doun with right. Both candidates eventually stem from Old English elements rooted in Proto-West Germanic and Proto-Indo-European.",
   "tags": [
    {
     "quote": "down (adverb) +‎ right (adjective)",

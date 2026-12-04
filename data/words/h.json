@@ -428,13 +428,13 @@
   "word": "hood"
  },
  "hush": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "To become quiet.",
   "myth": null,
   "rev": 93526849,
-  "run": "bootstrap-04",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=hush&oldid=93526849",
   "stages": [
@@ -447,10 +447,10 @@
    }
   ],
   "status": "attested",
-  "story": "The word traces back to Middle English huschen, meaning to hush. It is related to quiet interjections and verbs in several Germanic languages.",
+  "story": "Middle English huschen, meaning to hush, provided the base for this word, appearing as both a past participle and an interjection. It shares Germanic roots with terms like Low German huschen or hüssen and German huschen.",
   "tags": [
    {
-    "quote": "From Middle English huschen (“to hush”)",
+    "quote": "From Middle English huschen",
     "tag": "inherited"
    }
   ],

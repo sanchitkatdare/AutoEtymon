@@ -1,12 +1,15 @@
 {
  "valentine": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "A person to whom a valentine is given or from whom it is received, especially on February 14th.",
+   "text": "A valentine can be either the token of affection itself or the person who receives it."
+  },
   "gloss": "An expression of affection, especially romantic affection, usually in the form of greeting card, gift, or message.",
   "myth": null,
   "rev": 92013892,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=valentine&oldid=92013892",
   "stages": [
@@ -14,16 +17,20 @@
     "form": "Saint Valentine's Day",
     "lang": "English",
     "meaning": "day of celebration of romantic love",
-    "quote": "Saint Valentine's Day (“day of celebration of romantic love”)",
+    "quote": "From Saint Valentine's Day (“day of celebration of romantic love”).",
     "relation": "origin"
    }
   ],
   "status": "attested",
-  "story": "The term valentine comes from Saint Valentine's Day. The day itself is described as a day of celebration of romantic love.",
+  "story": "This sweet term comes directly from the celebration of romantic love associated with Saint Valentine's Day. It names both the message of affection and the person receiving it on the fourteenth of February. The tradition links deeply to the historical day of celebration.",
   "tags": [
    {
-    "quote": "From Saint Valentine's Day",
-    "tag": "borrowed"
+    "quote": "Saint Valentine's Day",
+    "tag": "religion"
+   },
+   {
+    "quote": "Saint Valentine",
+    "tag": "person"
    }
   ],
   "word": "valentine"

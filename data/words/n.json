@@ -1,12 +1,12 @@
 {
  "needle": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
-  "gloss": "A long, thin, sharp implement usually for piercing as in sewing, embroidery, acupuncture, tattooing",
+  "gloss": "A long, thin, sharp implement usually for piercing as in sewing, embroidery, acupuncture, tattooing, or medical use.",
   "myth": null,
   "rev": 95707451,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=needle&oldid=95707451",
   "stages": [
@@ -29,7 +29,7 @@
     "lang": "Proto-Germanic",
     "meaning": "not stated",
     "quote": "Proto-Germanic *nēþlō",
-    "relation": "derived"
+    "relation": "inherited"
    },
    {
     "form": "*nāþlu",
@@ -54,8 +54,17 @@
    }
   ],
   "status": "attested",
-  "story": "The word traces through Middle English nedle and Old English nǣdl. Going further back, it descends from Proto-West Germanic *nāþlu and Proto-Germanic *nēþlō, originating from pre-Germanic *neh₁-tleh₂. Ultimately, it goes back to the Proto-Indo-European root *(s)neh₁-, meaning to spin or twist.",
-  "tags": [],
+  "story": "Deep ancestral roots in spinning and twisting gave rise to this implement's name. It traces all the way back to a Proto-Indo-European root meaning to spin or twist. It then descended through Germanic and Old English to Middle English.",
+  "tags": [
+   {
+    "quote": "used for forming loops or knots in crafts such as darning, knitting, tatting, etc.",
+    "tag": "craft"
+   },
+   {
+    "quote": "from Proto-Germanic *nēþlō",
+    "tag": "inherited"
+   }
+  ],
   "word": "needle"
  }
 }

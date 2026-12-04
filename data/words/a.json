@@ -39,13 +39,16 @@
   "word": "abandoned"
  },
  "accidental": {
-  "added": "2026-11-28",
-  "first_use": null,
+  "added": "2026-12-04",
+  "first_use": {
+   "label": "14th c.",
+   "quote": "from 14th c."
+  },
   "fun_fact": null,
   "gloss": "Pertaining to accident and not essence; thus, inessential; incidental; secondary.",
   "myth": null,
   "rev": 93127425,
-  "run": "2026-W48-2",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=accidental&oldid=93127425",
   "stages": [
@@ -57,10 +60,17 @@
     "relation": "origin"
    },
    {
-    "form": "accidental",
+    "form": "accidentel",
     "lang": "Middle French",
     "meaning": "not stated",
-    "quote": "Middle French accidentel, accidental",
+    "quote": "Middle French accidentel",
+    "relation": "borrowed"
+   },
+   {
+    "form": "accidentel",
+    "lang": "Anglo-Norman",
+    "meaning": "not stated",
+    "quote": "Anglo-Norman accidentel",
     "relation": "borrowed"
    },
    {
@@ -72,8 +82,13 @@
    }
   ],
   "status": "attested",
-  "story": "The word comes via Middle English accidental from Anglo-Norman accidentel, Middle French accidentel, accidental, and their source, Late Latin accidēntālis. It corresponds to accident combined with the suffix -al.",
-  "tags": [],
+  "story": "The late 14th century saw the arrival of this word into English. It passed from Late Latin accidēntālis through Middle French and Anglo-Norman before settling into Middle English. Its formation directly corresponds to appending a suffix to the noun accident.",
+  "tags": [
+   {
+    "quote": "accident +‎ -al",
+    "tag": "affixed"
+   }
+  ],
   "word": "accidental"
  },
  "adios": {
@@ -160,13 +175,13 @@
   "word": "adopt"
  },
  "agenda": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A temporally organized plan for matters to be attended to.",
   "myth": null,
   "rev": 95524083,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=agenda&oldid=95524083",
   "stages": [
@@ -174,22 +189,22 @@
     "form": "agō",
     "lang": "Latin",
     "meaning": "to do, act, make",
-    "quote": "of agō (“to do, act, make”)",
+    "quote": "agō (“to do, act, make”)",
     "relation": "origin"
    },
    {
     "form": "agenda",
     "lang": "Latin",
     "meaning": "things that ought to be done",
-    "quote": "From Latin agenda (“things that ought to be done”)",
+    "quote": "Latin agenda (“things that ought to be done”)",
     "relation": "derived"
    }
   ],
   "status": "attested",
-  "story": "The term comes directly from Latin agenda, which literally means things that ought to be done. Etymologically, it is the future passive participle, or gerundive, of the Latin verb agō, meaning to do, act, or make.",
+  "story": "Ancient Rome gave us this term as a literal command to act. It was taken directly from the Latin word agenda, which translates to things that ought to be done. That word was the future passive participle form of the verb agō, meaning to do, act, or make.",
   "tags": [
    {
-    "quote": "From Latin agenda (“things that ought to be done”)",
+    "quote": "From Latin agenda",
     "tag": "borrowed"
    }
   ],
@@ -363,13 +378,13 @@
   "word": "anonymous"
  },
  "anybody": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Any one out of an indefinite number of persons; anyone; any person.",
   "myth": null,
   "rev": 92202890,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=anybody&oldid=92202890",
   "stages": [
@@ -377,16 +392,16 @@
     "form": "ani-bodi",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English ani-bodi, anybodi, eny body.",
+    "quote": "Middle English ani-bodi",
     "relation": "origin"
    }
   ],
   "status": "attested",
-  "story": "The word anybody entered the language in Middle English as ani-bodi, anybodi, or eny body. Surface analysis shows it forms from a combination of any and body.",
+  "story": "Middle English is where this word first came together. It developed from the spellings ani-bodi, anybodi, and eny body. On its surface, it was formed by simply joining any and body.",
   "tags": [
    {
-    "quote": "By surface analysis, any +‎ body.",
-    "tag": "compound"
+    "quote": "any +‎ body",
+    "tag": "affixed"
    }
   ],
   "word": "anybody"
@@ -481,13 +496,13 @@
   "word": "assembly"
  },
  "assumption": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "The act of assuming, or taking to or upon oneself; the act of taking up or adopting.",
   "myth": null,
   "rev": 92140391,
-  "run": "bootstrap-06",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=assumption&oldid=92140391",
   "stages": [
@@ -495,40 +510,44 @@
     "form": "assūmō",
     "lang": "Latin",
     "meaning": "not stated",
-    "quote": "from Latin assūmō",
+    "quote": "Latin assūmō",
     "relation": "origin"
    },
    {
     "form": "assūmptiō",
     "lang": "Latin",
     "meaning": "a taking up, adoption, the minor proposition of a syllogism",
-    "quote": "Latin assūmptiō",
+    "quote": "Latin assūmptiō (“a taking up, adoption, the minor proposition of a syllogism”)",
     "relation": "derived"
    },
    {
     "form": "assūmptiō",
     "lang": "Medieval Latin",
     "meaning": "a taking up (into heaven)",
-    "quote": "from Medieval Latin assūmptiō",
-    "relation": "derived"
+    "quote": "Medieval Latin assūmptiō (“a taking up (into heaven)”)",
+    "relation": "inherited"
    },
    {
     "form": "assumpcioun",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "From Middle English assumpcioun",
+    "quote": "Middle English assumpcioun",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "The term traces back from Middle English assumpcioun. It was adopted from Medieval Latin assūmptiō (meaning a taking up into heaven) and Latin assūmptiō (a taking up, adoption, or minor proposition of a syllogism), which stems from Latin assūmō.",
+  "story": "Heavenly ascents and logical syllogisms shaped this word's origins. English took it from Middle English assumpcioun, which traces back through Medieval Latin assūmptiō to classical Latin assūmptiō. These classical terms grew from Latin assūmō, combining the prefix as- with the root verb.",
   "tags": [
    {
-    "quote": "from Medieval Latin assūmptiō",
-    "tag": "borrowed"
+    "quote": "a taking up (into heaven)",
+    "tag": "religion"
    },
    {
-    "quote": "Doublet of assumptio.",
+    "quote": "as- (“assimilated form of ad-”)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "Doublet of assumptio",
     "tag": "doublet"
    }
   ],

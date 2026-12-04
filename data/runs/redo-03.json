@@ -1,0 +1,721 @@
+{
+ "carry": {},
+ "date": "2026-12-04",
+ "deferred": [],
+ "id": "redo-03",
+ "kind": "redo",
+ "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+ "models": {
+  "judge": "gemini-3.1-flash-lite",
+  "writer": "gemini-3.5-flash-lite"
+ },
+ "problems": [],
+ "promoted": true,
+ "prompt": "753bd2bfd1b8",
+ "score": {
+  "accepted": 2,
+  "agent_calls": 9,
+  "agent_seconds": 119.7,
+  "cost_usd": 0,
+  "first_pass": 0,
+  "held": 10,
+  "tokens_in": 26522,
+  "tokens_out": 13360,
+  "violations": {
+   "date": 3,
+   "quote": 17,
+   "schema": 2,
+   "status": 2,
+   "style": 1,
+   "tag": 18,
+   "unsupported": 3
+  },
+  "words": 12
+ },
+ "spans": [
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.8,
+   "start": 1796414024.2,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 7.8,
+   "start": 1796414025.0,
+   "tokens_in": 10,
+   "tokens_out": 300
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.0,
+   "start": 1796414032.9,
+   "tokens_in": 3659,
+   "tokens_out": 2841
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.4,
+   "start": 1796414045.9,
+   "tokens_in": 7125,
+   "tokens_out": 3509
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 8.9,
+   "start": 1796414059.3,
+   "tokens_in": 2520,
+   "tokens_out": 2057
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.2,
+   "start": 1796414068.2,
+   "tokens_in": 6068,
+   "tokens_out": 2220
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.0,
+   "start": 1796414073.3,
+   "tokens_in": 1528,
+   "tokens_out": 921
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.5,
+   "start": 1796414078.4,
+   "tokens_in": 2412,
+   "tokens_out": 868
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.2,
+   "start": 1796414087.8,
+   "tokens_in": 523,
+   "tokens_out": 139
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 55.2,
+   "start": 1796414091.0,
+   "tokens_in": 2013,
+   "tokens_out": 553
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.3,
+   "start": 1796414146.2,
+   "tokens_in": 674,
+   "tokens_out": 252
+  }
+ ],
+ "started": "2026-12-04T14:53:42",
+ "total_words": 193,
+ "traces": {
+  "clause": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'claudere (‐to shut, close‐)'"
+      },
+      {
+       "code": "quote",
+       "detail": "fun_fact: quote is not verbatim in the source: 'claudere (‐to shut, close‐)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "fink": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'German Fink (‐finch; frivolous or dissolute person; informer‐)'"
+      },
+      {
+       "code": "quote",
+       "detail": "tags[0]: quote is not verbatim in the source: 'German Fink (‐finch; frivolous or dissolute person; informer‐)'"
+      },
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "status",
+       "detail": "unknown cannot claim inherited or borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "junk": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      },
+      {
+       "code": "status",
+       "detail": "unknown cannot claim inherited or borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "ling": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show inherited"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show inherited"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "rabbit": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'Middle Dutch or West Frisian robbe (‐rabbit, seal‐)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The tag 'borrowed' with the quote 'borrowed into German' incorrectly attributes the borrowing of the word 'Robbe' (meaning seal) to the word 'rabbit', which contradicts the source's description of 'rabbit's' etymology."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "raid": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'Old English rād (‐a riding, an expedition on horseback, road‐)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The entry labels 'raid' as 'inherited' with the quote 'from Northern Middle English rade, from Old English rād', whereas the source explicitly states that 'raid' fell into disuse and was revived (unlike the word 'road', which it notes as inherited)."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "retrieve": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'Vulgar Latin *tropāre (‐to compose‐)'"
+      },
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'Old French retrover (‐to find again‐)'"
+      },
+      {
+       "code": "quote",
+       "detail": "tags[1]: quote is not verbatim in the source: 're‐ (‐again‐) + trover (‐to find‐)'"
+      },
+      {
+       "code": "date",
+       "detail": "story: '17th' does not occur in the source"
+      },
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "tags[0]: quote is not verbatim in the source: 'borrowed from Old French'"
+      },
+      {
+       "code": "quote",
+       "detail": "tags[1]: quote is not verbatim in the source: 're- + trover'"
+      },
+      {
+       "code": "date",
+       "detail": "story: '17th' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "tags[0]: quote is not verbatim in the source: 're- + trover'"
+      },
+      {
+       "code": "date",
+       "detail": "story: '17th' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "sauce": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[1]: quote is not verbatim in the source: 'Latin salsus (‐salted‐)'"
+      },
+      {
+       "code": "quote",
+       "detail": "tags[0]: quote is not verbatim in the source: 'borrowed from Old French sause'"
+      },
+      {
+       "code": "quote",
+       "detail": "fun_fact: quote is not verbatim in the source: 'ultimately from Proto-Indo-European *swe₂dus (whence also English sweet).'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "tags[0]: quote is not verbatim in the source: 'borrowed from Old French sause'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "fun_fact: quote is not verbatim in the source: 'ultimately from Proto-Indo-European *sw©h₂dus (whence also English sweet).'"
+      },
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "snitch": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show imitative"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show imitative"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "tendency": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "valentine": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "yikes": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show imitative"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The entry includes a tag \"affixed\" with the claim \"with the -p adding onto it in the same way as yep and nope.\" While this appears in the source text, the source text introduces this explanation specifically within the context of the etymology of \"yipes,\" not \"yikes.\" Applying this as a tag for \"yikes\" implies a direct morphological process for the entry word itself, which the source does not justify."
+      }
+     ],
+     "stage": "skeptic"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.0,
+   "start": 1796414032.9,
+   "tokens_in": 3659,
+   "tokens_out": 2841
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 13.4,
+   "start": 1796414045.9,
+   "tokens_in": 7125,
+   "tokens_out": 3509
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 8.9,
+   "start": 1796414059.3,
+   "tokens_in": 2520,
+   "tokens_out": 2057
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.2,
+   "start": 1796414068.2,
+   "tokens_in": 6068,
+   "tokens_out": 2220
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.0,
+   "start": 1796414073.3,
+   "tokens_in": 1528,
+   "tokens_out": 921
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.5,
+   "start": 1796414078.4,
+   "tokens_in": 2412,
+   "tokens_out": 868
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.2,
+   "start": 1796414087.8,
+   "tokens_in": 523,
+   "tokens_out": 139
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 55.2,
+   "start": 1796414091.0,
+   "tokens_in": 2013,
+   "tokens_out": 553
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.3,
+   "start": 1796414146.2,
+   "tokens_in": 674,
+   "tokens_out": 252
+  }
+ ]
+}

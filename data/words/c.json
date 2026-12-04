@@ -58,13 +58,13 @@
   "word": "cardiac"
  },
  "challenging": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "Difficult, hard to do.",
   "myth": null,
   "rev": 93683981,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=challenging&oldid=93683981",
   "stages": [
@@ -77,14 +77,10 @@
    }
   ],
   "status": "attested",
-  "story": "The term stems from Middle English chalengynge. Morphologically, it is formed by attaching the suffix -ing to the base word challenge.",
+  "story": "Middle English gave rise to this term, formed by pairing challenge with the suffix -ing.",
   "tags": [
    {
-    "quote": "From Middle English chalengynge",
-    "tag": "inherited"
-   },
-   {
-    "quote": "equivalent to challenge +‎ -ing.",
+    "quote": "equivalent to challenge +‎ -ing",
     "tag": "affixed"
    }
   ],
@@ -223,13 +219,13 @@
   "word": "ciao"
  },
  "clamp": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
   "fun_fact": null,
   "gloss": "A brace, band, or clasp for strengthening or holding things that are apart together.",
   "myth": null,
   "rev": 93684919,
-  "run": "bootstrap-05",
+  "run": "redo-02",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=clamp&oldid=93684919",
   "stages": [
@@ -249,23 +245,26 @@
    }
   ],
   "status": "attested",
-  "story": "The word clamp derives from Middle Dutch clamp or klampe, which meant a clamp or hook. This traces back to Proto-Germanic *klampō, meaning clamp, clasp, or cramp, which is related to Proto-West Germanic *klammjan.",
+  "story": "Middle Dutch provided the initial form clamp or klampe, referring to a clamp or hook. This traces back to Proto-Germanic *klampō, meaning clamp, clasp, or cramp, which connects to Proto-West Germanic *klammjan.",
   "tags": [
    {
-    "quote": "From Middle Dutch clamp, klampe (“a clamp, hook”)",
+    "quote": "From Middle Dutch clamp",
     "tag": "borrowed"
    }
   ],
   "word": "clamp"
  },
  "clause": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
-  "gloss": "A group of words that contains a subject and a verb.",
+  "fun_fact": {
+   "quote": "claudere",
+   "text": "The Latin verb claudere means to shut or close."
+  },
+  "gloss": "A group of words that contains a subject and a verb (one of which may sometimes be implicit rather than explicit)",
   "myth": null,
   "rev": 95672158,
-  "run": "bootstrap-05",
+  "run": "redo-03",
   "shift": null,
   "source_url": "https://en.wiktionary.org/w/index.php?title=clause&oldid=95672158",
   "stages": [
@@ -273,41 +272,45 @@
     "form": "claudere",
     "lang": "Latin",
     "meaning": "to shut, close",
-    "quote": "claudere (“to shut, close”)",
+    "quote": "claudere",
     "relation": "origin"
    },
    {
     "form": "clausus",
     "lang": "Latin",
-    "meaning": "not stated",
-    "quote": "Latin clausus",
+    "meaning": "past participle",
+    "quote": "clausus",
     "relation": "derived"
    },
    {
     "form": "clausa",
     "lang": "Medieval Latin",
-    "meaning": "not stated",
-    "quote": "Medieval Latin clausa",
+    "meaning": "close, end; a clause, close of a period",
+    "quote": "clausa",
     "relation": "derived"
    },
    {
     "form": "clause",
     "lang": "Old French",
     "meaning": "not stated",
-    "quote": "Old French clause",
+    "quote": "clause",
     "relation": "borrowed"
    },
    {
     "form": "clause",
     "lang": "Middle English",
     "meaning": "not stated",
-    "quote": "Middle English clause",
+    "quote": "clause",
     "relation": "borrowed"
    }
   ],
   "status": "attested",
-  "story": "Clause comes from Middle English clause or claus, borrowed from Old French clause. It originates from Medieval Latin clausa, derived from Latin clausus, which is the past participle of claudere, meaning to shut or close.",
+  "story": "Tracing back to Middle English clause and claus, this term was borrowed from Old French clause. It ultimately stems from Medieval Latin clausa and Latin clausus, the past participle of claudere meaning to shut or close. This shared origin makes it a doublet of close.",
   "tags": [
+   {
+    "quote": "borrowed from Old French clause",
+    "tag": "borrowed"
+   },
    {
     "quote": "See close, its doublet.",
     "tag": "doublet"

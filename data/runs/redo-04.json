@@ -1,0 +1,442 @@
+{
+ "carry": {},
+ "date": "2026-12-04",
+ "deferred": [],
+ "id": "redo-04",
+ "kind": "redo",
+ "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+ "models": {
+  "judge": "gemini-3.1-flash-lite",
+  "writer": "gemini-3.5-flash-lite"
+ },
+ "problems": [
+  "case fink-tag: expected tag, got ['form', 'quote']",
+  "case junk-tag: expected tag, got []"
+ ],
+ "promoted": false,
+ "prompt": "753bd2bfd1b8",
+ "score": {
+  "accepted": 3,
+  "agent_calls": 4,
+  "agent_seconds": 81.7,
+  "cost_usd": 0,
+  "first_pass": 2,
+  "held": 5,
+  "tokens_in": 11877,
+  "tokens_out": 7107,
+  "violations": {
+   "agent": 6,
+   "date": 1,
+   "form": 2,
+   "quote": 1,
+   "schema": 1,
+   "style": 4,
+   "tag": 7,
+   "unsupported": 1
+  },
+  "words": 8
+ },
+ "spans": [
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.8,
+   "start": 1796414172.4,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 27.5,
+   "start": 1796414173.2,
+   "tokens_in": 10,
+   "tokens_out": 137
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 62.4,
+   "start": 1796414200.7,
+   "tokens_in": 3420,
+   "tokens_out": 3195
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.2,
+   "start": 1796414263.2,
+   "tokens_in": 2608,
+   "tokens_out": 1545
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503,
+    503,
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": false,
+   "retries": 4,
+   "seconds": 161.0,
+   "start": 1796414268.3,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 11.0,
+   "start": 1796414429.4,
+   "tokens_in": 4886,
+   "tokens_out": 2222
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.1,
+   "start": 1796414440.4,
+   "tokens_in": 963,
+   "tokens_out": 145
+  }
+ ],
+ "started": "2026-12-04T14:56:10",
+ "total_words": 195,
+ "traces": {
+  "junk": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      },
+      {
+       "code": "quote",
+       "detail": "fun_fact: quote is not verbatim in the source: 'Noun: junk (usually uncountable, plural junks) ... (nautical) Salt beef.'"
+      },
+      {
+       "code": "tag",
+       "detail": "at least one formation tag is required, such as borrowed, inherited or affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[2]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "ling": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show inherited"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "rabbit": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "unsupported",
+       "detail": "The status 'disputed' is not mentioned or supported by the source text."
+      }
+     ],
+     "stage": "skeptic"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "raid": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "retrieve": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "sauce": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "valentine": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      },
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "yikes": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "form",
+       "detail": "stages[0]: omit the modern headword, code adds it"
+      },
+      {
+       "code": "form",
+       "detail": "stages[0]: form 'yikes' does not occur in its quote"
+      },
+      {
+       "code": "date",
+       "detail": "fun_fact.text: '18th' does not occur in the source"
+      },
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote does not show imitative"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "agent",
+       "detail": "status 503"
+      }
+     ],
+     "stage": "etymologist"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[0]: the quote names no source language for borrowed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 62.4,
+   "start": 1796414200.7,
+   "tokens_in": 3420,
+   "tokens_out": 3195
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.2,
+   "start": 1796414263.2,
+   "tokens_in": 2608,
+   "tokens_out": 1545
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 11.0,
+   "start": 1796414429.4,
+   "tokens_in": 4886,
+   "tokens_out": 2222
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.1,
+   "start": 1796414440.4,
+   "tokens_in": 963,
+   "tokens_out": 145
+  }
+ ]
+}

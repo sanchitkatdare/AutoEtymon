@@ -1,40 +1,46 @@
 {
  "ulterior": {
-  "added": "2026-11-28",
+  "added": "2026-12-04",
   "first_use": null,
-  "fun_fact": null,
+  "fun_fact": {
+   "quote": "Antonym: citerior",
+   "text": "The word has a direct antonym in Latin called citerior."
+  },
   "gloss": "Situated beyond, or on the farther side.",
   "myth": null,
   "rev": 93729976,
-  "run": "bootstrap-05",
-  "shift": null,
+  "run": "redo-02",
+  "shift": {
+   "from": "further, more distant",
+   "to": "Beyond what is obvious or evident"
+  },
   "source_url": "https://en.wiktionary.org/w/index.php?title=ulterior&oldid=93729976",
   "stages": [
-   {
-    "form": "ulter",
-    "lang": "Latin",
-    "meaning": "that is beyond",
-    "quote": "from ulter (“that is beyond”) + -ior (“more”)",
-    "relation": "origin"
-   },
    {
     "form": "ulterior",
     "lang": "Latin",
     "meaning": "further, more distant",
     "quote": "From Latin ulterior (“further, more distant”)",
+    "relation": "origin"
+   },
+   {
+    "form": "ulter",
+    "lang": "Latin",
+    "meaning": "that is beyond",
+    "quote": "from ulter (“that is beyond”) + -ior (“more”)",
     "relation": "affixed"
    }
   ],
   "status": "attested",
-  "story": "This word was borrowed from Latin ulterior, meaning further or more distant. It was built from the Latin word ulter, which means that is beyond, combined with the comparative suffix -ior, meaning more.",
+  "story": "This Latin-derived adjective breaks down into a base meaning that is beyond combined with a comparative suffix. It originally described something further or more distant. Over time, the meaning expanded beyond the obvious or physical scope.",
   "tags": [
-   {
-    "quote": "From Latin ulterior (“further, more distant”)",
-    "tag": "borrowed"
-   },
    {
     "quote": "from ulter (“that is beyond”) + -ior (“more”)",
     "tag": "affixed"
+   },
+   {
+    "quote": "Beyond what is obvious or evident.",
+    "tag": "meaning-shift"
    }
   ],
   "word": "ulterior"

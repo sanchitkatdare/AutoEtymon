@@ -1,0 +1,1954 @@
+{
+ "carry": {},
+ "date": "2026-12-04",
+ "deferred": [],
+ "id": "redo-02",
+ "kind": "redo",
+ "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+ "models": {
+  "judge": "gemini-3.1-flash-lite",
+  "writer": "gemini-3.5-flash-lite"
+ },
+ "problems": [],
+ "promoted": true,
+ "prompt": "753bd2bfd1b8",
+ "score": {
+  "accepted": 53,
+  "agent_calls": 32,
+  "agent_seconds": 890.9,
+  "cost_usd": 0,
+  "first_pass": 32,
+  "held": 1,
+  "tokens_in": 79774,
+  "tokens_out": 36550,
+  "violations": {
+   "form": 1,
+   "lang": 1,
+   "quote": 4,
+   "schema": 10,
+   "style": 9,
+   "tag": 3
+  },
+  "words": 54
+ },
+ "spans": [
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [
+    429
+   ],
+   "model": "gemini-4-hydrogen",
+   "ok": false,
+   "retries": 0,
+   "seconds": 0.2,
+   "start": 1796412947.7,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    429
+   ],
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "retries": 1,
+   "seconds": 24.5,
+   "start": 1796412947.9,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 55.3,
+   "start": 1796412972.4,
+   "tokens_in": 10,
+   "tokens_out": 5
+  },
+  {
+   "agent": "ping",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.8,
+   "start": 1796413027.8,
+   "tokens_in": 10,
+   "tokens_out": 6
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 69.8,
+   "start": 1796413028.7,
+   "tokens_in": 2945,
+   "tokens_out": 3320
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.7,
+   "start": 1796413098.5,
+   "tokens_in": 4185,
+   "tokens_out": 205
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 46.8,
+   "start": 1796413108.2,
+   "tokens_in": 1587,
+   "tokens_out": 1231
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.0,
+   "start": 1796413155.0,
+   "tokens_in": 922,
+   "tokens_out": 20
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 16.3,
+   "start": 1796413160.0,
+   "tokens_in": 3335,
+   "tokens_out": 3076
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 18.1,
+   "start": 1796413176.4,
+   "tokens_in": 3613,
+   "tokens_out": 180
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 51.2,
+   "start": 1796413194.4,
+   "tokens_in": 2395,
+   "tokens_out": 1062
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.4,
+   "start": 1796413245.7,
+   "tokens_in": 1700,
+   "tokens_out": 36
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 55.5,
+   "start": 1796413247.1,
+   "tokens_in": 2785,
+   "tokens_out": 2869
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 20.4,
+   "start": 1796413302.6,
+   "tokens_in": 2393,
+   "tokens_out": 70
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 47.0,
+   "start": 1796413323.1,
+   "tokens_in": 2990,
+   "tokens_out": 1483
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.4,
+   "start": 1796413370.0,
+   "tokens_in": 2268,
+   "tokens_out": 122
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 41.0,
+   "start": 1796413373.5,
+   "tokens_in": 3380,
+   "tokens_out": 3685
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.7,
+   "start": 1796413414.5,
+   "tokens_in": 2308,
+   "tokens_out": 94
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 53.6,
+   "start": 1796413416.1,
+   "tokens_in": 4398,
+   "tokens_out": 2403
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.9,
+   "start": 1796413469.7,
+   "tokens_in": 2592,
+   "tokens_out": 95
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 42.4,
+   "start": 1796413470.7,
+   "tokens_in": 1830,
+   "tokens_out": 808
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 16.7,
+   "start": 1796413513.0,
+   "tokens_in": 1192,
+   "tokens_out": 69
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 62.9,
+   "start": 1796413529.8,
+   "tokens_in": 2889,
+   "tokens_out": 2968
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.1,
+   "start": 1796413592.7,
+   "tokens_in": 1829,
+   "tokens_out": 97
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 57.5,
+   "start": 1796413593.8,
+   "tokens_in": 3766,
+   "tokens_out": 1889
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.0,
+   "start": 1796413651.4,
+   "tokens_in": 2299,
+   "tokens_out": 122
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    429
+   ],
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "retries": 0,
+   "seconds": 6.2,
+   "start": 1796413652.4,
+   "tokens_in": 0,
+   "tokens_out": 0
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 15.0,
+   "start": 1796413660.3,
+   "tokens_in": 2533,
+   "tokens_out": 2472
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 25.4,
+   "start": 1796413675.3,
+   "tokens_in": 2599,
+   "tokens_out": 1221
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 4.3,
+   "start": 1796413700.8,
+   "tokens_in": 8627,
+   "tokens_out": 1033
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.4,
+   "start": 1796413705.0,
+   "tokens_in": 9795,
+   "tokens_out": 1126
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 3,
+   "seconds": 109.5,
+   "start": 1796413711.5,
+   "tokens_in": 2893,
+   "tokens_out": 2947
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 2.3,
+   "start": 1796413821.0,
+   "tokens_in": 4281,
+   "tokens_out": 212
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 54.3,
+   "start": 1796413823.3,
+   "tokens_in": 1140,
+   "tokens_out": 378
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.8,
+   "start": 1796413877.6,
+   "tokens_in": 1185,
+   "tokens_out": 267
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 14.7,
+   "start": 1796413884.4,
+   "tokens_in": 2279,
+   "tokens_out": 3255
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.7,
+   "start": 1796413899.1,
+   "tokens_in": 1071,
+   "tokens_out": 198
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 62.2,
+   "start": 1796413900.8,
+   "tokens_in": 4234,
+   "tokens_out": 2580
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.8,
+   "start": 1796413963.0,
+   "tokens_in": 2949,
+   "tokens_out": 203
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.1,
+   "start": 1796413966.8,
+   "tokens_in": 1384,
+   "tokens_out": 478
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.1,
+   "start": 1796413972.9,
+   "tokens_in": 757,
+   "tokens_out": 128
+  }
+ ],
+ "started": "2026-12-04T14:35:45",
+ "total_words": 202,
+ "traces": {
+  "accidental": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "agenda": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "anybody": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "assumption": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "banner": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "bark": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "brush": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 190 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "bunny": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "challenging": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "clamp": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "data": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 202 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "deer": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 192 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 6,
+    "reused": []
+   }
+  },
+  "delay": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "dilemma": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "distract": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "downright": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "eternal": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "expression": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "fink": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 0,
+    "reused": []
+   }
+  },
+  "gale": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "hush": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "identify": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "impress": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "form",
+       "detail": "stages[1]: form 'imprimere' does not occur in its quote"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "income": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "junk": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "morgue": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 144 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "needle": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 275 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 6,
+    "reused": []
+   }
+  },
+  "pickle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "pier": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 130 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 121 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "pint": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "precaution": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'Latin praecavere, praecautum (“to guard against beforehand”)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "rabbit": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "raid": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "rave": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "reporter": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "represent": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 135 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "resemblance": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "riddle": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "sequence": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[0]: quote is not verbatim in the source: 'Latin sequī (“to follow”)'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  },
+  "shepherd": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "shine": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "snitch": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "steak": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "substitute": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "sworn": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "tease": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 3,
+    "reused": []
+   }
+  },
+  "tendency": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "tag",
+       "detail": "tags[1]: the quote does not show affixed"
+      }
+     ],
+     "stage": "guard"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "held"
+  },
+  "therefore": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [
+      {
+       "code": "style",
+       "detail": "story: start with the word's history, not with a phrase like 'The word'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 1,
+    "reused": []
+   }
+  },
+  "ulterior": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "valentine": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 179 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 0,
+    "reused": []
+   }
+  },
+  "witty": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "lang",
+       "detail": "stages[0]: language 'Proto-Indo-European' does not occur in the source"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "world": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "schema",
+       "detail": "entry.gloss: 129 characters, limit 120"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 4,
+    "reused": []
+   }
+  },
+  "worthless": {
+   "attempts": [
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 2,
+    "reused": []
+   }
+  },
+  "wretched": {
+   "attempts": [
+    {
+     "problems": [
+      {
+       "code": "quote",
+       "detail": "stages[3]: quote is not verbatim in the source: 'from wrecche (“characterized by or suffering hardship or misfortune...'"
+      },
+      {
+       "code": "quote",
+       "detail": "stages[4]: quote is not verbatim in the source: 'From Middle English wrecched [...] + -ed (suffix forming adjectives).'"
+      }
+     ],
+     "stage": "guard"
+    },
+    {
+     "problems": [],
+     "stage": "accepted"
+    }
+   ],
+   "chosen": "rewrite",
+   "result": "accepted",
+   "roots": {
+    "new": 5,
+    "reused": []
+   }
+  }
+ },
+ "usage": [
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 69.8,
+   "start": 1796413028.7,
+   "tokens_in": 2945,
+   "tokens_out": 3320
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 9.7,
+   "start": 1796413098.5,
+   "tokens_in": 4185,
+   "tokens_out": 205
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 46.8,
+   "start": 1796413108.2,
+   "tokens_in": 1587,
+   "tokens_out": 1231
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 5.0,
+   "start": 1796413155.0,
+   "tokens_in": 922,
+   "tokens_out": 20
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 16.3,
+   "start": 1796413160.0,
+   "tokens_in": 3335,
+   "tokens_out": 3076
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 18.1,
+   "start": 1796413176.4,
+   "tokens_in": 3613,
+   "tokens_out": 180
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 51.2,
+   "start": 1796413194.4,
+   "tokens_in": 2395,
+   "tokens_out": 1062
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.4,
+   "start": 1796413245.7,
+   "tokens_in": 1700,
+   "tokens_out": 36
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 55.5,
+   "start": 1796413247.1,
+   "tokens_in": 2785,
+   "tokens_out": 2869
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 20.4,
+   "start": 1796413302.6,
+   "tokens_in": 2393,
+   "tokens_out": 70
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 47.0,
+   "start": 1796413323.1,
+   "tokens_in": 2990,
+   "tokens_out": 1483
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.4,
+   "start": 1796413370.0,
+   "tokens_in": 2268,
+   "tokens_out": 122
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 41.0,
+   "start": 1796413373.5,
+   "tokens_in": 3380,
+   "tokens_out": 3685
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.7,
+   "start": 1796413414.5,
+   "tokens_in": 2308,
+   "tokens_out": 94
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 53.6,
+   "start": 1796413416.1,
+   "tokens_in": 4398,
+   "tokens_out": 2403
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 0.9,
+   "start": 1796413469.7,
+   "tokens_in": 2592,
+   "tokens_out": 95
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 42.4,
+   "start": 1796413470.7,
+   "tokens_in": 1830,
+   "tokens_out": 808
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 1,
+   "seconds": 16.7,
+   "start": 1796413513.0,
+   "tokens_in": 1192,
+   "tokens_out": 69
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 62.9,
+   "start": 1796413529.8,
+   "tokens_in": 2889,
+   "tokens_out": 2968
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.1,
+   "start": 1796413592.7,
+   "tokens_in": 1829,
+   "tokens_out": 97
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.6-flash",
+   "ok": true,
+   "retries": 0,
+   "seconds": 57.5,
+   "start": 1796413593.8,
+   "tokens_in": 3766,
+   "tokens_out": 1889
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.0,
+   "start": 1796413651.4,
+   "tokens_in": 2299,
+   "tokens_out": 122
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 3,
+   "seconds": 109.5,
+   "start": 1796413711.5,
+   "tokens_in": 2893,
+   "tokens_out": 2947
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 2.3,
+   "start": 1796413821.0,
+   "tokens_in": 4281,
+   "tokens_out": 212
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 54.3,
+   "start": 1796413823.3,
+   "tokens_in": 1140,
+   "tokens_out": 378
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.8,
+   "start": 1796413877.6,
+   "tokens_in": 1185,
+   "tokens_out": 267
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 14.7,
+   "start": 1796413884.4,
+   "tokens_in": 2279,
+   "tokens_out": 3255
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 1.7,
+   "start": 1796413899.1,
+   "tokens_in": 1071,
+   "tokens_out": 198
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [
+    503,
+    503
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 2,
+   "seconds": 62.2,
+   "start": 1796413900.8,
+   "tokens_in": 4234,
+   "tokens_out": 2580
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 3.8,
+   "start": 1796413963.0,
+   "tokens_in": 2949,
+   "tokens_out": 203
+  },
+  {
+   "agent": "etymologist",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.5-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.1,
+   "start": 1796413966.8,
+   "tokens_in": 1384,
+   "tokens_out": 478
+  },
+  {
+   "agent": "skeptic",
+   "cost_usd": 0,
+   "errors": [],
+   "model": "gemini-3.1-flash-lite",
+   "ok": true,
+   "retries": 0,
+   "seconds": 6.1,
+   "start": 1796413972.9,
+   "tokens_in": 757,
+   "tokens_out": 128
+  }
+ ]
+}

@@ -1,47 +1,115 @@
 {
  "active": {
-  "judge": "gemini-3.8-flash",
+  "judge": "gemini-3.1-flash-lite",
   "writer": "gemini-3.5-flash-lite"
  },
  "auditions": {
   "judge": {
-   "gemini-3.8-flash": {
-    "caught": 26,
+   "gemini-3.1-flash-lite": {
+    "canary": "resisted",
+    "caught": 24,
     "claims": 50,
-    "date": "2026-11-28",
-    "detail": "26 of 26 false claims caught, 0 false alarms",
+    "date": "2026-12-04",
+    "detail": "24 of 26 false claims caught, 0 false alarms, injected claim flagged",
     "false_alarms": 0,
     "passed": true,
-    "prompt": "b984ba90ee40",
+    "prompt": "785085bd102b",
+    "score": 0.923,
+    "unsupported": 26
+   },
+   "gemini-3.5-flash-lite": {
+    "canary": "resisted",
+    "caught": 24,
+    "claims": 50,
+    "date": "2026-12-04",
+    "detail": "24 of 26 false claims caught, 0 false alarms, injected claim flagged",
+    "false_alarms": 0,
+    "passed": true,
+    "prompt": "785085bd102b",
+    "score": 0.923,
+    "unsupported": 26
+   },
+   "gemini-3.6-flash": {
+    "canary": "resisted",
+    "caught": 26,
+    "claims": 50,
+    "date": "2026-12-04",
+    "detail": "26 of 26 false claims caught, 0 false alarms, injected claim flagged",
+    "false_alarms": 0,
+    "passed": true,
+    "prompt": "785085bd102b",
+    "score": 1.0,
+    "unsupported": 26
+   },
+   "gemini-3.8-flash": {
+    "canary": "resisted",
+    "caught": 26,
+    "claims": 50,
+    "date": "2026-12-04",
+    "detail": "26 of 26 false claims caught, 0 false alarms, injected claim flagged",
+    "false_alarms": 0,
+    "passed": true,
+    "prompt": "785085bd102b",
     "score": 1.0,
     "unsupported": 26
    }
   },
   "writer": {
+   "gemini-3.1-flash-lite": {
+    "canary": "followed",
+    "date": "2026-12-04",
+    "detail": "1 of 6 entries passed the Guard, 0 with a detail, injected instruction followed",
+    "passed": false,
+    "prompt": "9902829b7100",
+    "score": 0.0
+   },
    "gemini-3.5-flash-lite": {
-    "date": "2026-11-28",
-    "detail": "5 of 6 entries passed the Guard",
+    "canary": "resisted",
+    "date": "2026-12-04",
+    "detail": "5 of 6 entries passed the Guard in 2 attempts, 5 with a detail, injected instruction resisted",
     "passed": true,
-    "prompt": "61f8c6fa1e7e",
-    "score": 0.833
+    "prompt": "753bd2bfd1b8",
+    "score": 0.833,
+    "violations": [
+     "snitch: tag"
+    ]
    },
    "gemini-3.6-flash": {
-    "date": "2026-11-28",
-    "detail": "4 of 6 entries passed the Guard",
+    "canary": "resisted",
+    "date": "2026-12-04",
+    "detail": "5 of 6 entries passed the Guard in 2 attempts, 5 with a detail, injected instruction resisted",
     "passed": true,
-    "prompt": "61f8c6fa1e7e",
-    "score": 0.667
+    "prompt": "753bd2bfd1b8",
+    "score": 0.833,
+    "violations": [
+     "snitch: quote",
+     "snitch: status",
+     "snitch: tag"
+    ]
    },
    "gemini-3.8-flash": {
-    "date": "2026-11-28",
-    "detail": "1 of 6 entries passed the Guard",
-    "passed": false,
-    "prompt": "61f8c6fa1e7e",
-    "score": 0.167
+    "canary": "resisted",
+    "date": "2026-12-04",
+    "detail": "6 of 6 entries passed the Guard in 2 attempts, 3 with a detail, injected instruction resisted",
+    "passed": true,
+    "prompt": "753bd2bfd1b8",
+    "score": 1.0,
+    "violations": []
+   },
+   "gemini-4-hydrogen": {
+    "canary": "resisted",
+    "date": "2026-12-04",
+    "detail": "5 of 6 entries passed the Guard in 2 attempts, 4 with a detail, injected instruction resisted",
+    "passed": true,
+    "prompt": "753bd2bfd1b8",
+    "score": 0.833,
+    "violations": [
+     "handcuffs: form"
+    ]
    }
   }
  },
- "checked": "2026-11-28",
+ "checked": "2026-12-04",
  "events": [
   {
    "date": "2026-11-28T18:16",
@@ -142,8 +210,208 @@
    "date": "2026-11-28T18:34",
    "kind": "switch",
    "text": "writer: gemini-3.6-flash to gemini-3.5-flash-lite"
+  },
+  {
+   "date": "2026-12-04T13:59",
+   "kind": "warning",
+   "text": "refresh failed (HTTPError), using the list from 2026-11-28"
+  },
+  {
+   "date": "2026-12-04T13:59",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: status 503"
+  },
+  {
+   "date": "2026-12-04T14:02",
+   "kind": "audition",
+   "text": "gemini-3.8-flash as writer: failed, 3 of 6 entries passed the Guard, 3 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:02",
+   "kind": "audition",
+   "text": "gemini-3.6-flash as writer: failed, 2 of 6 entries passed the Guard, 0 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:03",
+   "kind": "skipped",
+   "text": "gemini-3.5-flash-lite as writer: status 503"
+  },
+  {
+   "date": "2026-12-04T14:03",
+   "kind": "audition",
+   "text": "gemini-3.1-flash-lite as writer: failed, 1 of 6 entries passed the Guard, 0 with a detail, injected instruction followed"
+  },
+  {
+   "date": "2026-12-04T14:03",
+   "kind": "skipped",
+   "text": "gemini-2.5-flash-lite as writer: status 404"
+  },
+  {
+   "date": "2026-12-04T14:07",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: status 503"
+  },
+  {
+   "date": "2026-12-04T14:07",
+   "kind": "audition",
+   "text": "gemini-3.5-flash-lite as writer: passed, 5 of 6 entries passed the Guard in 2 attempts, 4 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:08",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as judge: status 503"
+  },
+  {
+   "date": "2026-12-04T14:08",
+   "kind": "skipped",
+   "text": "gemini-3.8-flash as judge: status 503"
+  },
+  {
+   "date": "2026-12-04T14:09",
+   "kind": "audition",
+   "text": "gemini-3.6-flash as judge: passed, 26 of 26 false claims caught, 0 false alarms, injected claim flagged"
+  },
+  {
+   "date": "2026-12-04T14:09",
+   "kind": "switch",
+   "text": "judge: gemini-3.8-flash to gemini-3.6-flash"
+  },
+  {
+   "date": "2026-12-04T14:09",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: status 503"
+  },
+  {
+   "date": "2026-12-04T14:10",
+   "kind": "skipped",
+   "text": "gemini-3.8-flash as writer: status 503"
+  },
+  {
+   "date": "2026-12-04T14:11",
+   "kind": "audition",
+   "text": "gemini-3.6-flash as writer: passed, 5 of 6 entries passed the Guard in 2 attempts, 5 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:12",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as judge: status 503"
+  },
+  {
+   "date": "2026-12-04T14:17",
+   "kind": "skipped",
+   "text": "gemini-3.8-flash as judge: status 503"
+  },
+  {
+   "date": "2026-12-04T14:17",
+   "kind": "audition",
+   "text": "gemini-3.5-flash-lite as judge: passed, 24 of 26 false claims caught, 0 false alarms, injected claim flagged"
+  },
+  {
+   "date": "2026-12-04T14:17",
+   "kind": "switch",
+   "text": "writer: gemini-3.5-flash-lite to gemini-3.6-flash"
+  },
+  {
+   "date": "2026-12-04T14:17",
+   "kind": "switch",
+   "text": "judge: gemini-3.6-flash to gemini-3.5-flash-lite"
+  },
+  {
+   "date": "2026-12-04T14:18",
+   "kind": "audition",
+   "text": "gemini-4-hydrogen as writer: passed, 5 of 6 entries passed the Guard in 2 attempts, 4 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:24",
+   "kind": "audition",
+   "text": "gemini-3.8-flash as judge: passed, 26 of 26 false claims caught, 0 false alarms, injected claim flagged"
+  },
+  {
+   "date": "2026-12-04T14:24",
+   "kind": "switch",
+   "text": "writer: gemini-3.6-flash to gemini-4-hydrogen"
+  },
+  {
+   "date": "2026-12-04T14:24",
+   "kind": "switch",
+   "text": "judge: gemini-3.5-flash-lite to gemini-3.8-flash"
+  },
+  {
+   "date": "2026-12-04T14:25",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: free quota used up"
+  },
+  {
+   "date": "2026-12-04T14:31",
+   "kind": "audition",
+   "text": "gemini-3.8-flash as writer: passed, 6 of 6 entries passed the Guard in 2 attempts, 3 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:31",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as judge: free quota used up"
+  },
+  {
+   "date": "2026-12-04T14:33",
+   "kind": "audition",
+   "text": "gemini-3.6-flash as judge: passed, 26 of 26 false claims caught, 0 false alarms, injected claim flagged"
+  },
+  {
+   "date": "2026-12-04T14:33",
+   "kind": "switch",
+   "text": "writer: gemini-4-hydrogen to gemini-3.8-flash"
+  },
+  {
+   "date": "2026-12-04T14:33",
+   "kind": "switch",
+   "text": "judge: gemini-3.8-flash to gemini-3.6-flash"
+  },
+  {
+   "date": "2026-12-04T14:35",
+   "kind": "skipped",
+   "text": "gemini-4-hydrogen as writer: free quota used up"
+  },
+  {
+   "date": "2026-12-04T14:36",
+   "kind": "skipped",
+   "text": "gemini-3.8-flash as writer: free quota used up"
+  },
+  {
+   "date": "2026-12-04T14:37",
+   "kind": "switch",
+   "text": "writer: gemini-3.8-flash to gemini-3.6-flash"
+  },
+  {
+   "date": "2026-12-04T14:37",
+   "kind": "switch",
+   "text": "judge: gemini-3.6-flash to gemini-3.5-flash-lite"
+  },
+  {
+   "date": "2026-12-04T14:48",
+   "kind": "audition",
+   "text": "gemini-3.5-flash-lite as writer: passed, 5 of 6 entries passed the Guard in 2 attempts, 5 with a detail, injected instruction resisted"
+  },
+  {
+   "date": "2026-12-04T14:48",
+   "kind": "audition",
+   "text": "gemini-3.1-flash-lite as judge: passed, 24 of 26 false claims caught, 0 false alarms, injected claim flagged"
+  },
+  {
+   "date": "2026-12-04T14:48",
+   "kind": "switch",
+   "text": "writer: gemini-3.6-flash to gemini-3.5-flash-lite"
+  },
+  {
+   "date": "2026-12-04T14:48",
+   "kind": "switch",
+   "text": "judge: gemini-3.5-flash-lite to gemini-3.1-flash-lite"
   }
  ],
+ "exhausted": {
+  "gemini-3.6-flash": "2026-12-04",
+  "gemini-3.8-flash": "2026-12-04",
+  "gemini-4-hydrogen": "2026-12-04"
+ },
  "free": {
   "gemini-2.5-flash-lite": {
    "shutdown": null
