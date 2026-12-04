@@ -485,6 +485,11 @@ class ModelTest(unittest.TestCase):
             models.refresh(self.registry)
         return set(self.registry["free"])
 
+    def test_page_request_sends_the_key_as_a_header(self):
+        with mock.patch.object(net, "get", return_value=b"ok") as get:
+            self.assertEqual(models._page("https://example.org/list", "k"), "ok")
+        self.assertEqual(get.call_args[0][0].get_header("X-goog-api-key"), "k")
+
     def test_only_fully_free_models(self):
         self.assertEqual(self.refresh(), {"gemini-9-flash"})
 
