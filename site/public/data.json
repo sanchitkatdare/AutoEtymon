@@ -46,6 +46,7 @@
    "status": "rejected"
   }
  ],
+ "quarantined": 0,
  "redo": [
   "accidental",
   "agenda",
@@ -457,7 +458,7 @@
        "problems": [
         {
          "code": "schema",
-         "detail": "[withheld: failed the text check]"
+         "detail": "entry.stages[3].meaning: 122 characters, limit 120"
         }
        ],
        "stage": "guard"
@@ -475,7 +476,7 @@
        "problems": [
         {
          "code": "schema",
-         "detail": "[withheld: failed the text check]"
+         "detail": "entry.stages[3].meaning: 122 characters, limit 120"
         }
        ],
        "stage": "guard"
@@ -8781,7 +8782,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 148 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -9234,7 +9235,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 130 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -13486,7 +13487,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 179 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -14211,7 +14212,7 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.gloss: 129 characters, limit 120"
       }
      ],
      "stage": "guard"
@@ -14349,11 +14350,11 @@
      "problems": [
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.stages[3].meaning: 249 characters, limit 120"
       },
       {
        "code": "schema",
-       "detail": "[withheld: failed the text check]"
+       "detail": "entry.stages[4].meaning: 179 characters, limit 120"
       }
      ],
      "stage": "guard"

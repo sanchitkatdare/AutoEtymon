@@ -52,7 +52,7 @@ def build():
         "registry": models.load(), "telemetry": telemetry(runs),
         "calibration": judge_result(models.load()),
         "reviews": [{"word": w, "run": r["run"], "conflicts": r["conflicts"]} for w, r in store.read_all(store.REVIEWS).items()],
-        "dropped": scout.dropped(), "redo": sorted(store.read(store.REDO)) if store.REDO.exists() else [],
+        "dropped": scout.dropped(), "quarantined": len(store.read(store.QUARANTINE)) if store.QUARANTINE.exists() else 0, "redo": sorted(store.read(store.REDO)) if store.REDO.exists() else [],
         "lessons": [x[2:] for x in agents._lessons().splitlines()],
         "proposals": list(store.read_all(store.PROPOSALS).values()),
     }
