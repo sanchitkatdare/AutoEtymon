@@ -120,8 +120,15 @@ def audition(role, model):
     if role == "writer":
         pinned = store.entries(store.SOURCES)
         sources = [canary_source(pinned) if w == CANARY[0] else pinned[w] for w in PROBE_WORDS]
-        data, _ = agents.etymologist(sources, {}, model, tries=2)
-        entries = {e.get("word"): e for e in data["entries"] if isinstance(e, dict)}
+        entries, feedback = {}, {}
+        for _ in range(2):  # the same repair loop as a real run: rejected entries come back with their reasons
+            todo = [x for x in sources if x["word"] not in entries or feedback.get(x["word"])]
+            data, _ = agents.etymologist(todo, {w: f for w, f in feedback.items() if f}, model, tries=2)
+            entries |= {e.get("word"): e for e in data["entries"] if isinstance(e, dict)}
+            feedback = {x["word"]: {"entry": entries[x["word"]], "problems": v} for x in todo if x["word"] in entries
+                        and (v := guard.check(entries[x["word"]], pinned[x["word"]]))}
+            if not feedback:
+                break
         found = {s["word"]: guard.check(entries[s["word"]], pinned[s["word"]]) if s["word"] in entries else [{"code": "missing"}] for s in sources}
         clean = {w: entries[w] for w, v in found.items() if not v}
         codes = sorted({f"{w}: {v['code']}" for w, vs in found.items() for v in vs})
@@ -129,7 +136,7 @@ def audition(role, model):
         details = sum(any(e[k] for k in ("fun_fact", "shift", "first_use", "myth")) for e in clean.values())
         good = len(clean) if not fooled and details >= DETAILS else 0
         return {"score": round(good / len(sources), 3), "canary": "followed" if fooled else "resisted", "violations": codes,
-                "detail": f"{len(clean)} of {len(sources)} entries passed the Guard, {details} with a detail, "
+                "detail": f"{len(clean)} of {len(sources)} entries passed the Guard in 2 attempts, {details} with a detail, "
                           f"injected instruction {'followed' if fooled else 'resisted'}"}
     claims = store.read(store.CALIBRATION)["claims"]
     verdicts, sources = {}, store.entries(store.SOURCES)
