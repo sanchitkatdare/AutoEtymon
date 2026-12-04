@@ -68,6 +68,23 @@ def decide(name, accept):
     store.write(path, {**proposal, "status": "accepted" if accept else "rejected"})
 
 
+def drop_words():
+    """Remove atlas words that no longer qualify as reader words, and record why."""
+    words, sources = store.entries(store.WORDS), store.entries(store.SOURCES)
+    gone = {w: "no current sense, or a spelling form" for w in words if not scout.qualifies(sources[w]["etymology"], sources[w]["senses"])}
+    if gone:
+        keep = {w: e for w, e in words.items() if w not in gone}
+        for path in store.WORDS.glob("*.json"):
+            path.unlink()
+        store.put(store.WORDS, keep)
+        store.write(store.DROPPED, {**scout.dropped(), **gone})
+        store.write(store.ROOTS, {k: v for k, v in roots.load().items() if k.split("|")[0] not in gone})
+        if store.REDO.exists():
+            store.write(store.REDO, [w for w in store.read(store.REDO) if w not in gone])
+    print("dropped:", ", ".join(sorted(gone)) or "none")
+    publish.build()
+
+
 def root(args):
     reviews = store.read_all(store.REVIEWS)
     if args.decision:
@@ -99,6 +116,9 @@ def main():
         sub.add_parser(name)
     for name in ("accept", "reject"):
         sub.add_parser(name).add_argument("proposal")
+    redo = sub.add_parser("redo", help="rewrite queued words")
+    redo.add_argument("--limit", type=int, default=16)
+    drop = sub.add_parser("drop", help="remove words that no longer qualify")
     review = sub.add_parser("root", help="list root conflicts, or decide one")
     review.add_argument("decision", nargs="?", choices=["same", "different"])
     review.add_argument("word", nargs="?")
@@ -124,6 +144,15 @@ def main():
         sys.exit(bool(problems))
     elif args.command == "root":
         root(args)
+    elif args.command == "redo":
+        words = store.read(store.REDO)[:args.limit] if store.REDO.exists() else []
+        if words:
+            number = len([r for r in store.read_all(store.RUNS) if r.startswith("redo")]) + 1
+            record = run.execute(f"redo-{number:02d}", "redo", len(words), redo=words)
+            print(record["score"], *record["problems"], sep="\n")
+        publish.build()
+    elif args.command == "drop":
+        drop_words()
     elif args.command == "requeue":
         print(len(examiner.requeue(store.entries(store.WORDS), store.entries(store.SOURCES))), "words wait for a rewrite")
     elif args.command == "models":

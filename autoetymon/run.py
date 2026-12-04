@@ -68,9 +68,9 @@ def _ingest(words, sources, accepted, traces, usage):
                     feedback[word] = {"entry": entries[word], "problems": problems}
 
 
-def promote(new, existing, run_id, book=None):
+def promote(new, existing, run_id, book=None, replace=()):
     """Librarian: stage in memory, examine, then write. A failed check writes nothing."""
-    clash = set(new) & set(existing)
+    clash = set(new) & set(existing) - set(replace)
     if clash:
         raise SystemExit(f"overwrite rejected: {sorted(clash)}")
     sources = store.entries(store.SOURCES)
@@ -82,6 +82,8 @@ def promote(new, existing, run_id, book=None):
     if book:
         store.write(store.ROOTS, book)
     store.put(store.WORDS, staged)
+    if store.REDO.exists():
+        store.write(store.REDO, [w for w in store.read(store.REDO) if w not in staged])
     for word in staged:
         (store.REVIEWS / f"{word}.json").unlink(missing_ok=True)
     return []
@@ -132,26 +134,41 @@ def carry_over(existing):
             if w not in existing and w in sources and not guard.check(c["entry"], sources[w])}
 
 
-def execute(run_id, kind, target):
-    """Accept words, then promote them together. A weekly run needs exactly `target` words."""
+RELATED = 2  # of the 7 weekly words, how many share a root with the atlas
+
+
+def execute(run_id, kind, target, redo=()):
+    """Accept words, then promote them together. A weekly run needs exactly `target` words.
+
+    A redo run rewrites the given words, which already exist, and draws no new words."""
     agents.spans.clear()
     started = dt.datetime.now().isoformat(timespec="seconds")
     chosen = models.select()
-    existing = store.entries(store.WORDS)
+    existing = {w: e for w, e in store.entries(store.WORDS).items() if w not in redo}
     held_before = {w for r in store.read_all(store.RUNS).values() for w, t in r["traces"].items() if t["result"] == "held"}
-    carried = {**(carry_over(existing) if kind == "weekly" else {}), **reviewed(existing)}
-    book, traces, usage, problems = roots.load(), {}, [], []
+    carried = {**(carry_over(existing) if kind == "weekly" else {}), **(reviewed(existing) if not redo else {})}
+    book = {k: v for k, v in roots.load().items() if k.split("|")[0] not in redo}  # a rewrite decides its roots again
+    traces, usage, problems, reasons = {}, [], [], {}
     accepted = match_roots({w: c["entry"] for w, c in list(carried.items())[:target]}, {}, existing, book, carried, run_id)
     for _ in range(ROUNDS):
         need = target - len(accepted)
         if need <= 0:
             break
-        words = scout.pick(need, set(existing) | set(accepted), held_before | set(traces) | set(carried) | set(store.read_all(store.REVIEWS)), run_id)
+        skip = held_before | set(traces) | set(carried) | set(store.read_all(store.REVIEWS))
+        if redo:
+            words = [w for w in redo if w not in accepted and w not in traces]
+        else:
+            found = scout.related(min(RELATED, need), set(existing) | set(accepted), skip, run_id, examiner.graph(existing)) \
+                if kind == "weekly" and not traces else []
+            reasons.update({w: f"shares {via} with the atlas" for w, via in found})
+            words = [w for w, _ in found] + scout.pick(need - len(found), set(existing) | set(accepted) | {w for w, _ in found}, skip, run_id)
         sources = {w: scout.fetch(w) for w in words}
         batches = [words[i:i + BATCH] for i in range(0, len(words), BATCH)]
         for batch in batches:
             got, trace, used = ingest(batch, sources)
             accepted.update(match_roots(got, accepted, existing, book, {w: {"trace": t} for w, t in trace.items()}, run_id))
+            for word, t in trace.items():
+                t["chosen"] = "rewrite" if redo else reasons.get(word, "random draw")
             traces.update(trace)
             usage += used
             print(f"{len(accepted)}/{target} accepted", flush=True)
@@ -162,7 +179,7 @@ def execute(run_id, kind, target):
     if len(accepted) < target and (kind == "weekly" or not accepted):
         problems = [f"only {len(accepted)} of {target} words passed"]
     else:
-        problems = promote(accepted, existing, run_id, book)
+        problems = promote(accepted, existing, run_id, book, replace=set(redo))
     score = scorecard(traces, usage)  # carried words were scored in their own run
     kept = {w: {"entry": e, "trace": traces.get(w) or carried[w]["trace"]} for w, e in accepted.items()}
     if problems and kind == "weekly":

@@ -1,7 +1,7 @@
 """Build site/data.json from accepted data, runs, and evals. Code only."""
 from collections import Counter
 
-from . import agents, examiner, guard, models, store
+from . import agents, examiner, guard, models, scout, store
 
 
 def judge_result(registry):
@@ -37,7 +37,8 @@ def build():
                     "source_text": sources[word]["etymology"],
                     "relatives": [{"word": o, "via": v} for o, v in sorted(related[word].items())],
                     "trace": runs[entry["run"]]["traces"][word]["attempts"],
-                    "roots": runs[entry["run"]]["traces"][word].get("roots")})
+                    "roots": runs[entry["run"]]["traces"][word].get("roots"),
+                    "chosen": runs[entry["run"]]["traces"][word].get("chosen")})
     ancestors = [{"lang": lang, "form": form.split("#")[0], "words": sorted(members)}
                  for (lang, form), members in examiner.graph(words).items() if len(members) > 1]
     data = {
@@ -51,6 +52,7 @@ def build():
         "registry": models.load(), "telemetry": telemetry(runs),
         "calibration": judge_result(models.load()),
         "reviews": [{"word": w, "run": r["run"], "conflicts": r["conflicts"]} for w, r in store.read_all(store.REVIEWS).items()],
+        "dropped": scout.dropped(), "redo": sorted(store.read(store.REDO)) if store.REDO.exists() else [],
         "lessons": [x[2:] for x in agents._lessons().splitlines()],
         "proposals": list(store.read_all(store.PROPOSALS).values()),
     }

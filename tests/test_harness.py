@@ -135,7 +135,7 @@ class ScoutTest(unittest.TestCase):
         self.assertEqual(scout.parse_english(self.PAGE), ("From Old English x.", "Noun: sense one"))
 
     def draw(self, seed):
-        with mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(store, "REJECTED", Path("none")), \
+        with mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(store, "REJECTED", Path("none")), mock.patch.object(store, "DROPPED", Path("none")), \
              mock.patch.object(store, "POOL", mock.Mock()), mock.patch.object(store, "read", return_value=[f"word{c}" for c in "abcdefghijklmnop"]):
             return scout.pick(7, {"worda"}, {"wordb"}, seed)
 
@@ -146,6 +146,19 @@ class ScoutTest(unittest.TestCase):
 
     def test_no_english(self):
         self.assertIsNone(scout.parse_english("\n== French ==\n\n=== Etymology ===\nx\n"))
+
+    def test_reader_words_only(self):
+        good = "From Latin x, a long enough etymology for the scout to accept it."
+        self.assertTrue(scout.qualifies(good, "Noun: data\n plural of datum\n(computing) A representation of information."))
+        self.assertFalse(scout.qualifies(good, "Verb: brian\n(dialectal, obsolete) To keep fire."))
+        self.assertFalse(scout.qualifies(good, "Adjective: backwards\nSynonym of backward; see usage notes there."))
+        self.assertFalse(scout.qualifies("Written form of an informal pronunciation of don't know, long enough.", "Noun: x\nA thing."))
+
+    def test_related_words_share_a_root(self):
+        sources = {"sauce": {"word": "sauce", "etymology": "From Latin salsus, salted."}, "other": {"word": "other", "etymology": "From Old Norse x."}}
+        with mock.patch.object(store, "read", return_value=["other", "sauce"]), mock.patch.object(scout, "fetch_for_scan", sources.get), \
+             mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(scout, "rejected_words", return_value=set()):
+            self.assertEqual(scout.related(2, set(), set(), "s", {("Latin", "salsus"): {"sausage"}}), [("sauce", "Latin salsus")])
 
     def test_inflections(self):
         self.assertTrue(scout.related_form("walked", {"walk"}))
@@ -203,6 +216,7 @@ class LoopTest(unittest.TestCase):
              mock.patch.object(models, "fingerprint", return_value="p"), \
              mock.patch.object(scout, "pick", side_effect=[["salary", "other"], [], []] if not accepted else [["salary"], [], []]), \
              mock.patch.object(scout, "fetch", return_value=SOURCE), mock.patch("builtins.print"), \
+             mock.patch.object(scout, "related", return_value=[]), \
              mock.patch.object(run, "ingest", return_value=(accepted, trace, [])):
             return run.execute(run_id, "weekly", 2)
 

@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES, WORDS, RUNS = ROOT / "data/sources", ROOT / "data/words", ROOT / "data/runs"
 POOL, REJECTED = ROOT / "data/pool.json", ROOT / "data/rejected.json"
 CASES, CALIBRATION = ROOT / "evals/cases", ROOT / "evals/calibration.json"
+DROPPED = ROOT / "data/dropped.json"
 REDO, QUARANTINE = ROOT / "data/redo.json", ROOT / "data/quarantine.json"
 ROOTS, REVIEWS = ROOT / "harness/roots.json", ROOT / "harness/reviews"
 MODELS = ROOT / "harness/models.json"

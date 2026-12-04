@@ -36,6 +36,10 @@ def api(**params):
     raise RuntimeError(f"Wiktionary request failed: {error}")
 
 
+def dropped():
+    return store.read(store.DROPPED) if store.DROPPED.exists() else {}
+
+
 def build_pool():
     words = set()
     for ranks in RANKS:
@@ -67,9 +71,18 @@ def parse_english(extract):
     return etymology[:6000], "\n".join(senses)[:1800]
 
 
+SPELLING = re.compile(r"(plural of|\w+[- ]?person|simple past|present participle|past participle|written form|eye dialect|"
+                      r"pronunciation spelling|misspelling|alternative (form|spelling))", re.I)
+NOT_A_SENSE = re.compile(r"^(\w+: |(synonyms?|antonyms?|near-synonyms?|holonyms?|hypernyms?|hyponyms?|see|coordinate terms?)\b)", re.I)
+WEAK_SENSE = re.compile(r"^\(?[^)]*\b(obsolete|archaic|dialectal|rare|nonstandard|eye dialect)\b|^(synonym of|alternative (form|"
+                        r"spelling) of|obsolete form of|misspelling of|an utterance|plural of|ellipsis of)", re.I)
+
+
 def qualifies(etymology, senses):
-    inflected = re.match(r"(plural of|\w+[- ]?person|simple past|present participle|past participle)", etymology, re.I)
-    return len(etymology) >= 60 and bool(senses) and not inflected
+    """A word for readers: a real etymology and at least one current sense of its own."""
+    lines = [x.strip() for x in senses.splitlines() if x.strip() and not NOT_A_SENSE.match(x.strip())]
+    living = [x for x in lines if not WEAK_SENSE.match(x)]
+    return len(etymology) >= 60 and bool(living) and not SPELLING.match(etymology)
 
 
 def fetch(word):
@@ -103,11 +116,46 @@ def related_form(word, taken):
     return any(s in taken or s + "e" in taken for s in stems)
 
 
+def fetch_for_scan(word):
+    """Like fetch, but a word that is only scanned is not pinned."""
+    pinned = store.entries(store.SOURCES).get(word)
+    if pinned:
+        return pinned
+    page = api(action="query", prop="extracts|revisions", explaintext=1, rvprop="ids|timestamp", titles=word)["query"]["pages"][0]
+    time.sleep(DELAY)
+    parsed = parse_english(page.get("extract", ""))
+    if not parsed or not qualifies(*parsed) or guard.injection({"etymology": parsed[0], "senses": parsed[1]}):
+        return None
+    return {"word": word, "etymology": parsed[0]}
+
+
+def related(count, taken, skip, seed, known, scan=60):
+    """Words whose source names a root that the atlas already has, so readers find families. Return [(word, via)]."""
+    pool = sorted(set(store.read(store.POOL)) - set(taken) - set(skip) - set(rejected_words()))
+    random.Random(f"{seed}-related").shuffle(pool)
+    found = []
+    for word in pool[:scan]:
+        if len(found) == count:
+            break
+        if related_form(word, set(taken) | {w for w, _ in found}):
+            continue
+        source = fetch_for_scan(word)
+        text = guard.norm(source["etymology"]) if source else ""
+        via = next((f"{lang} {form}" for lang, form in known if f"{guard.norm(lang)} {form}" in text), None)
+        if via and fetch(word):  # fetch pins the source
+            found.append((word, via))
+    return found
+
+
+def rejected_words():
+    return set(store.read(store.REJECTED)) if store.REJECTED.exists() else set()
+
+
 def pick(count, taken, skip, seed):
     """Draw random qualifying words. The run id is the seed, so a draw is random but repeatable."""
     pool = store.read(store.POOL) if store.POOL.exists() else build_pool()
     random.Random(seed).shuffle(pool)
-    rejected = set(store.read(store.REJECTED)) if store.REJECTED.exists() else set()
+    rejected = rejected_words() | set(dropped())
     chosen = []
     for word in pool:
         if len(chosen) == count:

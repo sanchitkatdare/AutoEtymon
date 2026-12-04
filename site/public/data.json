@@ -29,6 +29,12 @@
   "schema": 8,
   "status": 3
  },
+ "dropped": {
+  "backwards": "no current sense, or a spelling form",
+  "brian": "no current sense, or a spelling form",
+  "dunno": "no current sense, or a spelling form",
+  "pose": "no current sense, or a spelling form"
+ },
  "lessons": [],
  "proposals": [
   {
@@ -39,6 +45,62 @@
    "run": "2026-W48-2",
    "status": "rejected"
   }
+ ],
+ "redo": [
+  "accidental",
+  "agenda",
+  "anybody",
+  "assumption",
+  "banner",
+  "bark",
+  "brush",
+  "bunny",
+  "challenging",
+  "clamp",
+  "data",
+  "deer",
+  "delay",
+  "dilemma",
+  "distract",
+  "downright",
+  "eternal",
+  "expression",
+  "fink",
+  "gale",
+  "hush",
+  "identify",
+  "impress",
+  "income",
+  "junk",
+  "morgue",
+  "needle",
+  "pickle",
+  "pier",
+  "pint",
+  "precaution",
+  "rabbit",
+  "raid",
+  "rave",
+  "reporter",
+  "represent",
+  "resemblance",
+  "riddle",
+  "sequence",
+  "shepherd",
+  "shine",
+  "snitch",
+  "steak",
+  "substitute",
+  "sworn",
+  "tease",
+  "tendency",
+  "therefore",
+  "ulterior",
+  "valentine",
+  "witty",
+  "world",
+  "worthless",
+  "wretched"
  ],
  "registry": {
   "active": {
@@ -1039,6 +1101,7 @@
  "words": [
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1350 to 1470",
     "quote": "First attested from 1350 to 1470"
@@ -1092,6 +1155,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Pertaining to accident and not essence; thus, inessential; incidental; secondary.",
@@ -1150,6 +1214,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "(in Spanish contexts) goodbye",
@@ -1197,6 +1262,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To beat an opponent ten times in a row.",
@@ -1261,6 +1327,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A temporally organized plan for matters to be attended to.",
@@ -1310,6 +1377,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Synonym of bell (“bell character”)",
@@ -1384,6 +1452,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A broad field of study in modern mathematics (often mentioned alongside algebra) which developed out of the calculus",
@@ -1455,6 +1524,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "around 1600",
     "quote": "Borrowed into English around 1600"
@@ -1519,6 +1589,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Any one out of an indefinite number of persons; anyone; any person.",
@@ -1561,6 +1632,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Used as a placeholder verb for any verb out of a set of related verbs. [from 19th c.]",
@@ -1625,6 +1697,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A beat of the drum or sound of the bugle as a signal to troops to assemble.",
@@ -1677,6 +1750,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The act of assuming, or taking to or upon oneself; the act of taking up or adopting.",
@@ -1745,6 +1819,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The gases surrounding the Earth or any astronomical body.",
@@ -1808,6 +1883,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of effendi.",
@@ -1886,48 +1962,7 @@
   },
   {
    "added": "2026-11-28",
-   "first_use": null,
-   "fun_fact": null,
-   "gloss": "Synonym of backward",
-   "myth": null,
-   "relatives": [],
-   "rev": 95498734,
-   "rev_date": "2026-11-11",
-   "roots": null,
-   "run": "bootstrap-01",
-   "shift": null,
-   "source_text": "From backward +‎ -s. See also -s (“used in the formation of certain adverbs: backwards, downwards, inwards, etc.”).",
-   "source_url": "https://en.wiktionary.org/w/index.php?title=backwards&oldid=95498734",
-   "stages": [
-    {
-     "form": "backward",
-     "lang": "English",
-     "meaning": "not stated",
-     "quote": "From backward +‎ -s.",
-     "relation": "origin"
-    }
-   ],
-   "status": "attested",
-   "story": "Backwards is simply backward with -s added. The same ending helps form certain other adverbs, such as downwards and inwards.",
-   "tag_names": [
-    "affixed"
-   ],
-   "tags": [
-    {
-     "quote": "From backward +‎ -s.",
-     "tag": "affixed"
-    }
-   ],
-   "trace": [
-    {
-     "problems": [],
-     "stage": "accepted"
-    }
-   ],
-   "word": "backwards"
-  },
-  {
-   "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A brand on the hand of a thief, etc.",
@@ -1981,6 +2016,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A flag or standard used by a military commander, monarch or nation.",
@@ -2030,6 +2066,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To make a short, loud, explosive noise with the vocal organs.",
@@ -2105,6 +2142,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete, transitive) To conduct, manage, regulate (something).",
@@ -2177,6 +2215,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The people who decide on the verdict, collectively; the judiciary.",
@@ -2255,6 +2294,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "This belief was still regarded as commonplace until at least 1929.",
@@ -2328,6 +2368,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Used to open a conversation or call for a response on CB radio.",
@@ -2378,35 +2419,7 @@
   },
   {
    "added": "2026-11-28",
-   "first_use": null,
-   "fun_fact": null,
-   "gloss": "To keep fire at the mouth of (as of an oven), to give light or to preserve heat.",
-   "myth": null,
-   "relatives": [],
-   "rev": 95739481,
-   "rev_date": "2026-11-20",
-   "roots": null,
-   "run": "bootstrap-06",
-   "shift": null,
-   "source_text": "Uncertain; connection to Old English bryne (“burning”, from Proto-Germanic *bruniz) is phonologically impossible, while descent from Middle English briaunt (“noisily”, from Anglo-Norman bruant \"noisy\") is both semantically difficult and poses the problem of how a hapax legomenon and presumably fairly learned word only attested in Kent within the Middle English period came to be used in Northern England.",
-   "source_url": "https://en.wiktionary.org/w/index.php?title=brian&oldid=95739481",
-   "stages": [],
-   "status": "disputed",
-   "story": "The origin of the obsolete Northern English verb brian is uncertain. Proposed origins face major difficulties. A connection to Old English bryne is phonologically impossible. Meanwhile, derivation from Middle English briaunt is semantically hard to justify and fails to explain how a rare, learned Kentish word could appear in Northern England.",
-   "tag_names": [
-    "disputed"
-   ],
-   "tags": [],
-   "trace": [
-    {
-     "problems": [],
-     "stage": "accepted"
-    }
-   ],
-   "word": "brian"
-  },
-  {
-   "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "That which seduces; seduction; allurement.",
@@ -2474,6 +2487,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle.",
@@ -2545,6 +2559,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1530",
     "quote": "From 1530, as a term of endearment"
@@ -2628,6 +2643,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A rabbit, especially a juvenile one.",
@@ -2697,6 +2713,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "ultimately from Latin mercāns (“merchant, buyer”)",
@@ -2747,6 +2764,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Pertaining to the heart.",
@@ -2820,6 +2838,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Difficult, hard to do.",
@@ -2867,6 +2886,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "also Latin gingīva (“gums”)",
@@ -2940,6 +2960,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Hello, hi.",
@@ -3027,6 +3048,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A brace, band, or clasp for strengthening or holding things that are apart together.",
@@ -3085,6 +3107,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A group of words that contains a subject and a verb.",
@@ -3155,6 +3178,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "16th century",
     "quote": "[from 16th c.]"
@@ -3215,6 +3239,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete) An experiment",
@@ -3293,6 +3318,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete, derogatory) Forward, impudent.",
@@ -3352,6 +3378,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(Singlish, Manglish) For sure, definitely.",
@@ -3430,6 +3457,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "An elected head of a parish (also known as a connétable)",
@@ -3502,6 +3530,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Slang sense “public toilet” from 19th century, due to resemblance.",
@@ -3590,6 +3619,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The arts, customs, lifestyles, background, and habits that characterize humankind, or a particular society or nation.",
@@ -3660,6 +3690,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of date.",
@@ -3724,6 +3755,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To extend a method, etc. by attaching some further code item.",
@@ -3797,6 +3829,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A ruminant mammal with hooves and often antlers, of the family Cervidae, or similar animals.",
@@ -3887,6 +3920,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
@@ -3948,6 +3982,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To assign, appoint (something to someone); to designate. [16th–19th c.]",
@@ -4031,6 +4066,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Reckless fury.",
@@ -4090,6 +4126,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A device capable of registering a specific substance or physical phenomenon.",
@@ -4132,6 +4169,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "c. 1480",
     "quote": "[from c. 1480]"
@@ -4220,6 +4258,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1523",
     "quote": "First attested 1523"
@@ -4277,6 +4316,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To send away (a creditor) satisfied by payment",
@@ -4344,6 +4384,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of discrete.",
@@ -4415,6 +4456,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To divert the attention of.",
@@ -4471,6 +4513,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "It's true that the Copernican Systeme introduceth distraction in the universe of Aristotle.",
@@ -4523,6 +4566,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Completely, wholly.",
@@ -4569,6 +4613,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To humiliatingly destroy, utterly demolish (an opponent).",
@@ -4619,64 +4664,7 @@
   },
   {
    "added": "2026-11-28",
-   "first_use": null,
-   "fun_fact": null,
-   "gloss": "An utterance of the word dunno.",
-   "myth": null,
-   "relatives": [],
-   "rev": 91808710,
-   "rev_date": "2026-08-05",
-   "roots": null,
-   "run": "bootstrap-06",
-   "shift": null,
-   "source_text": "Written form of an informal pronunciation of don't know that is a reduction of do not know or does not know.",
-   "source_url": "https://en.wiktionary.org/w/index.php?title=dunno&oldid=91808710",
-   "stages": [
-    {
-     "form": "do not know",
-     "lang": "English",
-     "meaning": "not stated",
-     "quote": "reduction of do not know",
-     "relation": "origin"
-    },
-    {
-     "form": "don't know",
-     "lang": "English",
-     "meaning": "not stated",
-     "quote": "informal pronunciation of don't know",
-     "relation": "clipping"
-    }
-   ],
-   "status": "attested",
-   "story": "This word originated as a written form reflecting an informal pronunciation of don't know. That phrase itself represents a reduction of do not know or does not know.",
-   "tag_names": [
-    "clipping"
-   ],
-   "tags": [
-    {
-     "quote": "reduction of do not know or does not know.",
-     "tag": "clipping"
-    }
-   ],
-   "trace": [
-    {
-     "problems": [
-      {
-       "code": "form",
-       "detail": "stages[1]: form \"don't know\" does not occur in its quote"
-      }
-     ],
-     "stage": "guard"
-    },
-    {
-     "problems": [],
-     "stage": "accepted"
-    }
-   ],
-   "word": "dunno"
-  },
-  {
-   "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "possibly 1440",
     "quote": "found in a work possibly composed in 1440"
@@ -4749,6 +4737,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "which replaced Old English elpend (“elephant”)",
@@ -4821,6 +4810,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To interact socially.",
@@ -4898,6 +4888,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "14th century",
     "quote": "A large construction used in warfare, such as a battering ram, catapult etc. [from 14th c.]"
@@ -4980,6 +4971,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Sense of answering a phone call in Malaysian English is influenced by Malay layan “to serve, to attend to or engage with something”.",
@@ -5059,6 +5051,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A passageway between terraced houses that provides a means of entering a back garden or yard.",
@@ -5123,6 +5116,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(airzjan, “to lead astray”)",
@@ -5204,6 +5198,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Lasting forever; unending.",
@@ -5267,6 +5262,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "An ethical drug, one only dispensed on the prescription of a physician.",
@@ -5331,6 +5327,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(figuratively) death; income, revenue”",
@@ -5400,6 +5397,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The action of expressing thoughts, ideas, feelings, etc.",
@@ -5454,6 +5452,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of extraordinaire.",
@@ -5511,6 +5510,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(in combination) An event in which the act denoted by the previous noun occurs.",
@@ -5570,6 +5570,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "c. 1400",
     "quote": "Original English sense that appeared c. 1400 was “ending”."
@@ -5654,6 +5655,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1894",
     "quote": "first attested in 1894"
@@ -5689,6 +5691,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Danish foster (“fetus”), Swedish foster (“fetus”)",
@@ -5768,6 +5771,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To cry; groan; croak.",
@@ -5831,6 +5835,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1909",
     "quote": "in 1909, in a German-language publication"
@@ -5900,6 +5905,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Good breeding; nobility of stock.",
@@ -5952,6 +5958,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "West of Scotland, especially Glasgow, countable and uncountable) Any fizzy soft drink",
@@ -6061,6 +6068,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A result that one is attempting to achieve.",
@@ -6124,6 +6132,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Compare Old Frisian haha (interjection), Middle Low German hahā, hahahā (interjection)",
@@ -6181,6 +6190,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Root-cognates outside of Germanic include Ancient Greek κάχληξ (kákhlēx, “pebble”)",
@@ -6253,6 +6263,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1775",
     "quote": "1775, from hand +‎ cuff"
@@ -6306,6 +6317,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A male deer, especially the male of the red deer after his fifth year.",
@@ -6393,6 +6405,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Mostly displaced native Old English handæx, whence Modern English hand axe.",
@@ -6478,6 +6491,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "10th century",
     "quote": "[10th–19th c.]"
@@ -6543,6 +6557,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "by the influence or agency of heaven; divinely, miraculously.",
@@ -6600,6 +6615,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A head covering placed on falcons to inhibit their vision.",
@@ -6666,6 +6682,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To become quiet.",
@@ -6708,6 +6725,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A type of disco dance, commonly danced to the Van McCoy song The Hustle (1975).",
@@ -6763,6 +6781,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To establish the identity of someone or something.",
@@ -6812,6 +6831,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "16th century",
     "quote": "Occurring before the proper time; untimely, premature (especially of death). [from 16th c.]"
@@ -6868,6 +6888,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To affect (someone) strongly and often favourably; to inspire admiration from (someone).",
@@ -6931,6 +6952,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Money one earns by working or by capitalising on the work of others.",
@@ -6984,6 +7006,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To receive a characteristic from one's ancestors by genetic transmission.",
@@ -7051,6 +7074,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A case offered as an exemplification or a precedent; an illustrative example.",
@@ -7100,6 +7124,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Steadfast adherence to a strict moral or ethical code.",
@@ -7161,6 +7186,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The capacity of mind to understand, learn and apply knowledge",
@@ -7231,6 +7257,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete) Tension; straining, stretching.",
@@ -7290,6 +7317,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Impossible to resist.",
@@ -7332,6 +7360,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A diary or daily record of a person, organization, vessel etc.; daybook.",
@@ -7407,6 +7436,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Miscellaneous items of little value, especially discarded or unwanted items.",
@@ -7455,6 +7485,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "At Eton College, a student who is the captain of a sport or an activity such as drama.",
@@ -7505,6 +7536,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1852",
     "quote": "[from 1852]"
@@ -7563,6 +7595,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A chess piece, often in the shape of a horse's head, that is moved two squares in one direction and one at right angles",
@@ -7630,6 +7663,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A codlike saltwater fish of the genus Molva, often eaten as food",
@@ -7681,6 +7715,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The space at the mouth of a level next to the shaft, widened to permit wagons to pass, or ore to be deposited for hoisting",
@@ -7746,6 +7781,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Allotment; a thing allotted.",
@@ -7791,6 +7827,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete) Lustfulness; sexual desire or attraction.",
@@ -7866,6 +7903,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "is possibly partly from a West African language; compare Akan mmá, mmaa (“woman”)",
@@ -7912,6 +7950,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "obligatory; required or commanded by authority.",
@@ -7961,6 +8000,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "its voice is described as a mixture of pipes and trumpets",
@@ -8037,6 +8077,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "An official responsible for signalling track conditions to drivers (through use of flags), extinguishing fires, removing damaged cars from the track",
@@ -8121,6 +8162,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Relenting; forbearance to cause or allow harm to another.",
@@ -8189,6 +8231,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A line above or below a hanging net, to which the net is attached in order to strengthen it.",
@@ -8250,6 +8293,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A warrior of great strength and courage.",
@@ -8321,6 +8365,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "any state of the system associated with certain behaviours",
@@ -8386,6 +8431,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The second sense developed from the first, via \"a prison examination room\", probably with reference to the haughty attitude of the jailers.",
@@ -8439,6 +8485,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A coin or medal minted with obverse and reverse designs not normally seen on the same piece, either intentionally or in error.",
@@ -8522,6 +8569,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "An evergreen shrub or small tree of the genus Myrtus, native to southern Europe and north Africa.",
@@ -8613,6 +8661,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1830",
     "quote": "Attested in English since 1830."
@@ -8666,6 +8715,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A long, thin, sharp implement usually for piercing as in sewing, embroidery, acupuncture, tattooing",
@@ -8745,6 +8795,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A chamber used for baking or heating.",
@@ -8824,6 +8875,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The apartment in a monastery or nunnery where the residents are permitted to meet and converse with each other or with visitors from the outside.",
@@ -8888,6 +8940,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A young hunting bird that can fly and is taken while it is still in its first year.",
@@ -8933,6 +8986,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A brood of chicks (young chickens).",
@@ -8983,6 +9037,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "14th century, as a paintbrush",
     "quote": "A paintbrush. [from 14th c.]"
@@ -9070,6 +9125,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A cucumber preserved in a solution, usually a brine or a vinegar syrup.",
@@ -9134,6 +9190,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A raised platform built from the shore out over water, supported on piles; a jetty.",
@@ -9191,6 +9248,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To blackball (a potential club member).",
@@ -9259,6 +9317,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of pinto and Pinto.",
@@ -9337,6 +9396,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Concerning or relating to politics, the art and process of governing.",
@@ -9379,110 +9439,7 @@
   },
   {
    "added": "2026-11-28",
-   "first_use": null,
-   "fun_fact": null,
-   "gloss": "A common cold, head cold or catarrh (archaic)",
-   "myth": null,
-   "relatives": [],
-   "rev": 94567397,
-   "rev_date": "2026-10-28",
-   "roots": null,
-   "run": "bootstrap-02",
-   "shift": {
-    "from": "sneeze, snort",
-    "to": "common cold, head cold; catarrh"
-   },
-   "source_text": "From Middle English pose, from Old English ġeposu pl (“cold in the head; catarrh”, literally “(the) sneezes; (the) snorts”), from Old English pos, ġepos (“sneeze, snort”), from Proto-West Germanic *pos, from Proto-Germanic *pusą (“sneeze, snort”), from Proto-Germanic *pusōną, *pusjaną (“to snort, blow”), from *pus- (“to blow, breathe hard”), from Proto-Indo-European *bew- (“to blow, swell”). Compare Low German pusten (“to blow, puff”), German dialectal pfausen (“to sneeze, snort”), Norwegian dialectal pysa (“to blow”).",
-   "source_url": "https://en.wiktionary.org/w/index.php?title=pose&oldid=94567397",
-   "stages": [
-    {
-     "form": "*bew-",
-     "lang": "Proto-Indo-European",
-     "meaning": "to blow, swell",
-     "quote": "from Proto-Indo-European *bew- (“to blow, swell”)",
-     "relation": "origin"
-    },
-    {
-     "form": "*pus-",
-     "lang": "Proto-Germanic",
-     "meaning": "to blow, breathe hard",
-     "quote": "from *pus- (“to blow, breathe hard”)",
-     "relation": "inherited"
-    },
-    {
-     "form": "*pusōną",
-     "lang": "Proto-Germanic",
-     "meaning": "to snort, blow",
-     "quote": "from Proto-Germanic *pusōną, *pusjaną (“to snort, blow”)",
-     "relation": "derived"
-    },
-    {
-     "form": "*pusą",
-     "lang": "Proto-Germanic",
-     "meaning": "sneeze, snort",
-     "quote": "from Proto-Germanic *pusą (“sneeze, snort”)",
-     "relation": "derived"
-    },
-    {
-     "form": "*pos",
-     "lang": "Proto-West Germanic",
-     "meaning": "not stated",
-     "quote": "from Proto-West Germanic *pos,",
-     "relation": "inherited"
-    },
-    {
-     "form": "pos",
-     "lang": "Old English",
-     "meaning": "sneeze, snort",
-     "quote": "from Old English pos, ġepos (“sneeze, snort”)",
-     "relation": "inherited"
-    },
-    {
-     "form": "ġeposu",
-     "lang": "Old English",
-     "meaning": "cold in the head; catarrh",
-     "quote": "from Old English ġeposu pl (“cold in the head; catarrh”",
-     "relation": "derived"
-    },
-    {
-     "form": "pose",
-     "lang": "Middle English",
-     "meaning": "not stated",
-     "quote": "From Middle English pose,",
-     "relation": "inherited"
-    }
-   ],
-   "status": "attested",
-   "story": "This archaic pose is something you catch: a head cold. Old English ġeposu, a plural, meant literally \"the sneezes\" or \"the snorts\". Behind it lie Proto-Germanic words for snorting and blowing, and a Proto-Indo-European root meaning \"to blow, swell\".",
-   "tag_names": [
-    "inherited",
-    "medicine",
-    "meaning-shift"
-   ],
-   "tags": [
-    {
-     "quote": "from Proto-West Germanic *pos, from Proto-Germanic *pusą",
-     "tag": "inherited"
-    },
-    {
-     "quote": "cold in the head; catarrh",
-     "tag": "medicine"
-    },
-    {
-     "quote": "literally “(the) sneezes; (the) snorts”",
-     "tag": "meaning-shift"
-    }
-   ],
-   "trace": [
-    {
-     "problems": [],
-     "stage": "accepted"
-    }
-   ],
-   "word": "pose"
-  },
-  {
-   "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Previous caution or care; caution previously employed to prevent misfortune or to secure good.",
@@ -9539,6 +9496,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Of or relating to a prince; princely.",
@@ -9607,6 +9565,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(archaic) The act of testing; proof.",
@@ -9697,6 +9656,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Serving or intended to protect.",
@@ -9744,6 +9704,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Not predominantly red or blue, but having a mixture of Democrat and Republican support.",
@@ -9835,6 +9796,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To locate and attach to a host animal.",
@@ -9920,6 +9882,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "rabbits were introduced from France in the late Middle Ages, likely after the Norman Invasion",
@@ -9995,6 +9958,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The use for a swift police operation appears in the later 19th century and may perhaps have been influenced by French razzia (similar in both original meaning and sound).",
@@ -10073,6 +10037,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "In Texas hold 'em or Omaha hold 'em, a flop that contains three different suits.",
@@ -10149,6 +10114,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The operation or work of setting up the frame of a building.",
@@ -10199,6 +10165,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1808",
     "quote": "Recorded since 1808, farm sense since 1831."
@@ -10255,6 +10222,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "a number that can be expressed as the quotient of two integers.",
@@ -10314,6 +10282,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "An enthusiastic review (such as of a play).",
@@ -10381,6 +10350,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "An act of recommending.",
@@ -10442,6 +10412,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Practising something that is to be performed before an audience",
@@ -10496,6 +10467,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A type of adjective that inflects like a relative clause, rather than a true adjective, in certain Bantu languages.",
@@ -10567,6 +10539,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Someone or something that reports.",
@@ -10609,6 +10582,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To present again or anew; to present by means of something standing in the place of.",
@@ -10658,6 +10632,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "The quality or state of resembling.",
@@ -10712,6 +10687,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(transitive, obsolete) To make an exception of; to except.",
@@ -10773,6 +10749,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "c. 1410",
     "quote": "Recorded in Middle English c. 1410 as retreve"
@@ -10849,6 +10826,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(slang, dated, in the plural) Reins for a horse.",
@@ -10911,6 +10889,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A verbal puzzle, mystery, or other problem of an intellectual nature.",
@@ -10967,6 +10946,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A strip of wood covered with emery or a similar material, used for sharpening scythes.",
@@ -11051,6 +11031,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Characterized by solemn religious ceremony or religious use, especially, in a positive sense; consecrated, made holy.",
@@ -11105,6 +11086,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A liquid (often thickened) condiment or accompaniment to food.",
@@ -11192,6 +11174,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Displaced native Old English mearh.",
@@ -11289,6 +11272,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To win the entire pot in a hand in which the pot was split.",
@@ -11355,6 +11339,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A set of things next to each other in a set order; a series.",
@@ -11418,6 +11403,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A person who tends sheep, especially a grazing flock.",
@@ -11477,6 +11463,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To emit light, so as to glow.",
@@ -11540,6 +11527,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1338 (loom tool)",
     "quote": "The name for a loom weaving instrument, recorded from 1338"
@@ -11615,6 +11603,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Low moral standards.",
@@ -11657,6 +11646,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A surface of ice, snow, butter, etc. on which someone can slide for amusement or as a practical joke.",
@@ -11746,6 +11736,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(slang, UK) A nose.",
@@ -11778,6 +11769,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A low-lying depression that fills with water after rain.",
@@ -11844,6 +11836,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1958, John W. Tukey",
     "quote": "Coined by John Tukey in 1958."
@@ -11897,6 +11890,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Old Irish serg (“sickness”), Tocharian B sark (“sickness”)",
@@ -11975,6 +11969,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "To cause (someone or something) to become, or appear to become, longer and thinner; to stretch.",
@@ -12053,6 +12048,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A collective noun for a group of squid.",
@@ -12118,6 +12114,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "plural statuses or status or (hypercorrect) stati",
@@ -12168,6 +12165,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The modern pronunciation shows an irregular change of Early Modern English /ɛː/ to /eɪ/ in the standard language (present also in break); contrast this with the development of other words such as speak and wreak.",
@@ -12225,6 +12223,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A helmsman; a pilot.",
@@ -12296,6 +12295,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(transitive, slang) To bribe or corrupt.",
@@ -12341,6 +12341,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Race; lineage, pedigree.",
@@ -12411,6 +12412,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "comparative stronglier or more strongly",
@@ -12468,6 +12470,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Displaced native Old English spala (“a substitute”) and spelian (“to substitute”).",
@@ -12532,6 +12535,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "late 14th century",
     "quote": "especially a suckling animal, young mammal before it is weaned. [from late 14th century]"
@@ -12585,6 +12589,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Given or declared under oath.",
@@ -12653,6 +12658,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "To separate the fibres of (a fibrous material).",
@@ -12709,6 +12715,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A likelihood of behaving in a particular way or going in a particular direction.",
@@ -12765,6 +12772,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The inner flight muscle (pectoralis minor) of poultry.",
@@ -12840,6 +12848,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Consequently, by or in consequence of that or this cause; referring to something previously stated.",
@@ -12882,6 +12891,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "you (Northern England)",
@@ -12955,6 +12965,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "(obsolete) A jaguar.",
@@ -13040,6 +13051,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of tilde, titer/titre, titlo, tittle, and titulus.",
@@ -13104,6 +13116,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "An external local application or remedy, such as a plaster, a blister, etc.",
@@ -13171,6 +13184,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A small amount of rain, not enough to be measured.",
@@ -13223,6 +13237,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A drama in which the main character is brought to ruin",
@@ -13304,6 +13319,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "The general Old English word denoting \"traitor\" was lǣwa or lǣwend.",
@@ -13377,6 +13393,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Situated beyond, or on the farther side.",
@@ -13431,6 +13448,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "An expression of affection, especially romantic affection, usually in the form of greeting card, gift, or message.",
@@ -13491,6 +13509,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Cognate with Spanish vuelta (“turn”) and Portuguese volta (\"turn\"). Doublet of volute.",
@@ -13578,6 +13597,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "A poetic form with regular meter and a fixed rhyme scheme.",
@@ -13639,6 +13659,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A defect in the temper or behavior of a horse, such as to make the animal dangerous, to injure its health, or to diminish its usefulness.",
@@ -13707,6 +13728,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "Doublet of weever and wyvern.",
@@ -13788,6 +13810,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Relating to or characteristic of life.",
@@ -13863,6 +13886,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "That which causes vomiting; an emetic.",
@@ -13934,6 +13958,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "A written account of a journey or travel.",
@@ -13998,6 +14023,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Clever; amusingly ingenious.",
@@ -14069,6 +14095,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1530s",
     "quote": "Dates from 1530s"
@@ -14117,6 +14144,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": {
     "quote": "from Proto-Germanic *weraldiz (“lifetime, human existence, world”, literally “age/era of man”)",
@@ -14197,6 +14225,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Having no worth or use; without value.",
@@ -14251,6 +14280,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": null,
    "fun_fact": null,
    "gloss": "Characterized by or feeling deep affliction or distress; very miserable.",
@@ -14337,6 +14367,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "1976-1981, US college slang",
     "quote": "1976–1981 in US college slang."
@@ -14400,6 +14431,7 @@
   },
   {
    "added": "2026-11-28",
+   "chosen": null,
    "first_use": {
     "label": "mid-20th century",
     "quote": "Attested from mid-20th century"

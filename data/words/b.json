@@ -1,33 +1,4 @@
 {
- "backwards": {
-  "added": "2026-11-28",
-  "first_use": null,
-  "fun_fact": null,
-  "gloss": "Synonym of backward",
-  "myth": null,
-  "rev": 95498734,
-  "run": "bootstrap-01",
-  "shift": null,
-  "source_url": "https://en.wiktionary.org/w/index.php?title=backwards&oldid=95498734",
-  "stages": [
-   {
-    "form": "backward",
-    "lang": "English",
-    "meaning": "not stated",
-    "quote": "From backward +‎ -s.",
-    "relation": "origin"
-   }
-  ],
-  "status": "attested",
-  "story": "Backwards is simply backward with -s added. The same ending helps form certain other adverbs, such as downwards and inwards.",
-  "tags": [
-   {
-    "quote": "From backward +‎ -s.",
-    "tag": "affixed"
-   }
-  ],
-  "word": "backwards"
- },
  "badge": {
   "added": "2026-11-28",
   "first_use": null,
@@ -380,22 +351,6 @@
    }
   ],
   "word": "breaker"
- },
- "brian": {
-  "added": "2026-11-28",
-  "first_use": null,
-  "fun_fact": null,
-  "gloss": "To keep fire at the mouth of (as of an oven), to give light or to preserve heat.",
-  "myth": null,
-  "rev": 95739481,
-  "run": "bootstrap-06",
-  "shift": null,
-  "source_url": "https://en.wiktionary.org/w/index.php?title=brian&oldid=95739481",
-  "stages": [],
-  "status": "disputed",
-  "story": "The origin of the obsolete Northern English verb brian is uncertain. Proposed origins face major difficulties. A connection to Old English bryne is phonologically impossible. Meanwhile, derivation from Middle English briaunt is semantically hard to justify and fails to explain how a rare, learned Kentish word could appear in Northern England.",
-  "tags": [],
-  "word": "brian"
  },
  "bribe": {
   "added": "2026-11-28",

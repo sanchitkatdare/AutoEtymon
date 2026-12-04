@@ -750,41 +750,5 @@
    }
   ],
   "word": "dumpster"
- },
- "dunno": {
-  "added": "2026-11-28",
-  "first_use": null,
-  "fun_fact": null,
-  "gloss": "An utterance of the word dunno.",
-  "myth": null,
-  "rev": 91808710,
-  "run": "bootstrap-06",
-  "shift": null,
-  "source_url": "https://en.wiktionary.org/w/index.php?title=dunno&oldid=91808710",
-  "stages": [
-   {
-    "form": "do not know",
-    "lang": "English",
-    "meaning": "not stated",
-    "quote": "reduction of do not know",
-    "relation": "origin"
-   },
-   {
-    "form": "don't know",
-    "lang": "English",
-    "meaning": "not stated",
-    "quote": "informal pronunciation of don't know",
-    "relation": "clipping"
-   }
-  ],
-  "status": "attested",
-  "story": "This word originated as a written form reflecting an informal pronunciation of don't know. That phrase itself represents a reduction of do not know or does not know.",
-  "tags": [
-   {
-    "quote": "reduction of do not know or does not know.",
-    "tag": "clipping"
-   }
-  ],
-  "word": "dunno"
  }
 }
