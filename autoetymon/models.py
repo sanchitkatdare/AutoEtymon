@@ -184,6 +184,8 @@ def select():
                 elif result["passed"]:
                     agents.ping(model)
             except (agents.AgentError, agents.QuotaError) as exc:
+                if isinstance(exc, agents.QuotaError):  # this copy of the registry is written last, so keep the mark here too
+                    registry["exhausted"] = {**registry.get("exhausted", {}), model: agents.quota_day()}
                 event(registry, "skipped", f"{model} as {role}: {agents.reason(exc)}")
                 continue
             finally:

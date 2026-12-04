@@ -559,6 +559,20 @@ class ModelTest(unittest.TestCase):
         self.registry["exhausted"] = {"gemini-10-flash": agents.quota_day()}
         self.assertEqual(self.select()["writer"], "gemini-9-flash")
 
+    def test_quota_during_selection_is_kept(self):
+        self.registry["free"] = {m: {"shutdown": None} for m in ("gemini-9-flash", "gemini-10-flash")}
+        self.registry["auditions"]["writer"] = {m: {"passed": True, "prompt": "p", "score": 1} for m in self.registry["free"]}
+        self.registry["auditions"]["judge"] = {m: {"passed": True, "prompt": "p", "score": 1} for m in self.registry["free"]}
+
+        def ping(model):
+            if model == "gemini-10-flash":
+                raise agents.QuotaError("x")
+        with mock.patch.object(models, "load", return_value=self.registry), mock.patch.object(models, "refresh"), \
+             mock.patch.object(models, "fingerprint", return_value="p"), mock.patch.object(store, "write"), \
+             mock.patch.dict(agents.active), mock.patch.object(agents, "ping", ping), self.assertRaises(SystemExit):
+            models.select()  # the only other model is the writer, so no judge is left
+        self.assertEqual(self.registry["exhausted"], {"gemini-10-flash": agents.quota_day()})
+
     def test_no_model_stops(self):
         with self.assertRaises(SystemExit):
             self.select(down=["gemini-10-flash", "gemini-9-flash", "gemini-9-flash-lite"])
