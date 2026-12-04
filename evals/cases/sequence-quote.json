@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. ",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "sequī",
+    "lang": "Latin",
+    "meaning": "Redacted ",
+    "quote": "Redacted text. Redacted t",
+    "relation": "origin"
+   },
+   {
+    "form": "sequēns",
+    "lang": "Latin",
+    "meaning": "Redacted ",
+    "quote": "Latin sequēns (“following”)",
+    "relation": "derived"
+   },
+   {
+    "form": "sequentia",
+    "lang": "Late Latin",
+    "meaning": "Redacted te",
+    "quote": "Late Latin sequentia (“a following”)",
+    "relation": "derived"
+   },
+   {
+    "form": "sequence",
+    "lang": "Old French",
+    "meaning": "Redacted text. Redacted text. Redacte",
+    "quote": "Old French sequence (“a sequence of cards, answering verses”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "sequence",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "Middle English sequence",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted ",
+  "tags": [
+   {
+    "quote": "From Middle English sequence, from Old French sequence",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "sequence"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "From Middle English sequence, from Old French sequence (“a sequence of cards, answering verses”), from Late Latin sequentia (“a following”), from Latin sequēns (“following”), from sequī (“to follow”); see sequent.",
+  "rev": 93721566,
+  "rev_date": "2026-10-19",
+  "senses": "Noun: sequence (countable and uncountable, plural sequences)\nA set of things next to each other in a set order; a series.\n(uncountable) The state of being sequent or following; order of succession.\nA series of musical phrases where a theme or melody is repeated, with some change each time, such as in pitch or length (example: opening of Beethoven's Fifth Symphony).\nA musical composition used in some Catholic Masses between the readings. The most famous sequence is the Dies Irae (Day of Wrath) formerly used in funeral services.\n (mathematics) An ordered list of objects, typically indexed with natural numbers.\n(now rare) A subsequent event; a consequence or result.\nA series of shots that depict a si\nVerb: sequence (third-person singular simple present sequences, present participle sequencing, simple past and past participle sequenced)\n(transitive) To arrange (something) in an order.\n(transitive, biochemistry) To determine the order of monomers in (a biological polymer), e.g. of  amino acids in (a protein), or of bases in (a nucleic acid).\n(transitive, music) To produce (music) with a sequencer.\n(intransitive, uncommon) To proceed through a sequence or series of things.",
+  "url": "https://en.wiktionary.org/w/index.php?title=sequence&oldid=93721566",
+  "word": "sequence"
+ }
+}

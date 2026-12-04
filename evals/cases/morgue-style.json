@@ -1,0 +1,46 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "The second sense developed from the first, via \"a prison examination room\", probably with reference to the haughty attitude of the jailers.",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Reda"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted te",
+  "myth": null,
+  "shift": {
+   "from": "Redacted text. Redacted text. Redacted text. R",
+   "to": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted t"
+  },
+  "stages": [
+   {
+    "form": "morgue",
+    "lang": "French",
+    "meaning": "Redacted t",
+    "quote": "Borrowed from French morgue.",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "Borrowed from French morgue.",
+    "tag": "borrowed"
+   },
+   {
+    "quote": "The second sense developed from the first, via \"a prison examination room\"",
+    "tag": "meaning-shift"
+   }
+  ],
+  "word": "morgue"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "Borrowed from French morgue. The second sense developed from the first, via \"a prison examination room\", probably with reference to the haughty attitude of the jailers.",
+  "rev": 95587032,
+  "rev_date": "2026-11-12",
+  "senses": "Noun: morgue (plural morgues)\n(archaic) A supercilious or haughty attitude; arrogance.\nA building or room where dead bodies are kept before their proper burial or cremation, (now) particularly in legal and law enforcement contexts.\nCoordinate terms: deadhouse, mortuary\n(dated, slang) The archive and background information division of a newspaper.",
+  "url": "https://en.wiktionary.org/w/index.php?title=morgue&oldid=95587032",
+  "word": "morgue"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "of Germanic origin. Cognate with Old Norse langa.",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacte"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted te",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "langa",
+    "lang": "Old Norse",
+    "meaning": "Redacted t",
+    "quote": "Old Norse langa",
+    "relation": "origin"
+   },
+   {
+    "form": "lenge",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "From Middle English lenge",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redac",
+  "tags": [
+   {
+    "quote": "of Germanic origin. Cognate with Old Norse langa.",
+    "tag": "inherited"
+   }
+  ],
+  "word": "ling"
+ },
+ "expect": "tag",
+ "source": {
+  "etymology": "From Middle English lenge, of Germanic origin. Cognate with Old Norse langa. Probably related to long.",
+  "rev": 95739568,
+  "rev_date": "2026-11-20",
+  "senses": "Noun: ling (countable and uncountable, plural lings or ling)\n Any of various codlike saltwater fish often used as food by humans, those of the genus Molva, in the family Lotidae.\nHypernyms: lotid < gadid < gadiform < fish < vertebrate < animal < organism < creature\nCoordinate terms: (fellow lotid) cusk, torsk, tusk; (other commercially important gadiforms) cod (Gadus sense), cod (Gadus morhue sense), hake, haddock, pollock, whiting\n (especially) A common ling (Molva molva).",
+  "url": "https://en.wiktionary.org/w/index.php?title=ling&oldid=95739568",
+  "word": "ling"
+ }
+}

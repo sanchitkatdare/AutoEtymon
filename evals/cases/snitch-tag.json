@@ -1,0 +1,28 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted te",
+  "myth": null,
+  "shift": null,
+  "stages": [],
+  "status": "unknown",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Re",
+  "tags": [
+   {
+    "quote": "Origin uncertain.",
+    "tag": "imitative"
+   }
+  ],
+  "word": "snitch"
+ },
+ "expect": "tag",
+ "source": {
+  "etymology": "Origin uncertain. Perhaps an alteration of Middle English snacche (“a trap, snare”), snacchen (“to seize (prey)”, whence modern English snatch). Compare also Middle English snik snak (“a sudden blow, snap”). Alternatively, perhaps from a dialectal variant of sneak, from Middle English sniken, from Old English snīcan (“to creep; crawl”). More at sneak, snatch.",
+  "rev": 93723372,
+  "rev_date": "2026-10-19",
+  "senses": "Verb: snitch (third-person singular simple present snitches, present participle snitching, simple past and past participle snitched)\n(slang, intransitive) To inform on someone, especially in betrayal of others.\n(slang, intransitive) (Can we verify(+) this sense?) To contact or cooperate with the police for any reason.\n(slang, dated, transitive) To steal, quickly and quietly.\nNoun: snitch (plural snitches)\n(slang) A thief.\n(slang) An informer, one who betrays their group.\n(slang, UK) A nose.\nA tiny morsel.\nA ball used in the sport of Quidditch: the Golden Snitch.",
+  "url": "https://en.wiktionary.org/w/index.php?title=snitch&oldid=93723372",
+  "word": "snitch"
+ }
+}

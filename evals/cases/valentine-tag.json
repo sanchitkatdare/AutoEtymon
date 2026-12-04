@@ -1,0 +1,36 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "Saint Valentine's Day",
+    "lang": "Saint Valentine's Day",
+    "meaning": "Redacted text. Redacted text. Redac",
+    "quote": "From Saint Valentine's Day (“day of celebration of romantic love”).",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacte",
+  "tags": [
+   {
+    "quote": "From Saint Valentine's Day",
+    "tag": "person"
+   }
+  ],
+  "word": "valentine"
+ },
+ "expect": "tag",
+ "source": {
+  "etymology": "From Saint Valentine's Day (“day of celebration of romantic love”).",
+  "rev": 92013892,
+  "rev_date": "2026-08-15",
+  "senses": "Noun: valentine (plural valentines)\nAn expression of affection, especially romantic affection, usually in the form of greeting card, gift, or message given the object of one's affection, especially on February 14th.\nA person to whom a valentine is given or from whom it is received, especially on February 14th.",
+  "url": "https://en.wiktionary.org/w/index.php?title=valentine&oldid=92013892",
+  "word": "valentine"
+ }
+}

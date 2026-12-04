@@ -1,0 +1,57 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "premere",
+    "lang": "Latin",
+    "meaning": "Redacted",
+    "quote": "from in (“in, upon”) + premere (“to press”).",
+    "relation": "origin"
+   },
+   {
+    "form": "imprimere",
+    "lang": "Latin",
+    "meaning": "Redacted text. Redacted text. Redacted text. Red",
+    "quote": "from in (“in, upon”) + premere (“to press”).",
+    "relation": "affixed"
+   },
+   {
+    "form": "impressus",
+    "lang": "Latin",
+    "meaning": "Redacted t",
+    "quote": "from Latin impressus, perfect passive participle of imprimere",
+    "relation": "derived"
+   },
+   {
+    "form": "impressen",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "From Middle English impressen",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted ",
+  "tags": [
+   {
+    "quote": "from in (“in, upon”) + premere (“to press”).",
+    "tag": "affixed"
+   }
+  ],
+  "word": "impress"
+ },
+ "expect": "form",
+ "source": {
+  "etymology": "From Middle English impressen, from Latin impressus, perfect passive participle of imprimere (“to press into or upon, stick, stamp, or dig into”), from in (“in, upon”) + premere (“to press”).",
+  "rev": 93701196,
+  "rev_date": "2026-10-19",
+  "senses": "Verb: impress (third-person singular simple present impresses, present participle impressing, simple past and past participle impressed)\n(transitive) To affect (someone) strongly and often favourably; to inspire admiration from (someone).\nSynonyms: make an impression, grab (informal)\n(intransitive) To make an impression; to be impressive; to arouse interest or favor.\nSynonym: cut a figure\n(transitive) To mark or stamp (something) using pressure; to apply (something) using pressure.\nSynonym: press\n(transitive) To produce (a mark, stamp, image, etc.); to imprint (a mark or figure upon something).\nSynonyms: imprint, print, stamp\n (figurative, reflexive, transitive, intransitive) To produce a vivid im\nNoun: impress (plural impresses)\nThe act of impressing.\nAn impression; an impressed image or copy of something.\nA stamp or seal used to make an impression.\nAn impression on the mind, imagination etc.\nCharacteristic; mark of distinction; stamp.\nA heraldic device; an impresa.\nThe act of impressing, or taking by force for the public service; compulsion to serve; also, that which is impressed.",
+  "url": "https://en.wiktionary.org/w/index.php?title=impress&oldid=93701196",
+  "word": "impress"
+ }
+}

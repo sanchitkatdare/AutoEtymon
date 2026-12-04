@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(obsolete) Wise, having good judgement.",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted te"
+  },
+  "gloss": "Redacted text. Redacted text",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*witagaz",
+    "lang": "Proto-Indo-European",
+    "meaning": "Redacted text. Redact",
+    "quote": "from Proto-Germanic *witagaz, *wītagaz (“knowing, wise, clever”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*witīg",
+    "lang": "Proto-West Germanic",
+    "meaning": "Redacted t",
+    "quote": "from Proto-West Germanic *witīg, *witag",
+    "relation": "inherited"
+   },
+   {
+    "form": "wittiġ",
+    "lang": "Old English",
+    "meaning": "Redacted tex",
+    "quote": "from Old English wittiġ, witiġ, ġewittiġ (“clever, wise”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "witty",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "From Middle English witty, witti",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted ",
+  "tags": [
+   {
+    "quote": "equivalent to wit +‎ -y",
+    "tag": "affixed"
+   },
+   {
+    "quote": "from Old English wittiġ",
+    "tag": "inherited"
+   }
+  ],
+  "word": "witty"
+ },
+ "expect": "lang",
+ "source": {
+  "etymology": "From Middle English witty, witti, from Old English wittiġ, witiġ, ġewittiġ (“clever, wise”), from Proto-West Germanic *witīg, *witag, from Proto-Germanic *witagaz, *wītagaz (“knowing, wise, clever”), equivalent to wit +‎ -y. Cognate with Middle Low German wittich, gewittich (“knowing, clever, wise, understanding”), German witzig (“funny, witty”), Norwegian Bokmål vettig, Norwegian Nynorsk vittig (“witty”).",
+  "rev": 92401126,
+  "rev_date": "2026-08-30",
+  "senses": "Adjective: witty (comparative wittier, superlative wittiest)\nClever; amusingly ingenious.\nFull of wit.\nQuick of mind; insightful; in possession of wits.\n(obsolete) Wise, having good judgement.\n(archaic) Possessing a strong intellect or intellectual capacity; intelligent, skilful, ingenious.",
+  "url": "https://en.wiktionary.org/w/index.php?title=witty&oldid=92401126",
+  "word": "witty"
+ }
+}

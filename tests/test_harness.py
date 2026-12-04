@@ -60,6 +60,7 @@ class GuardTest(unittest.TestCase):
             ("tag", changed(tags=[ENTRY["tags"][0]] * 2)),
             ("tag", changed(tags=[{"tag": "meaning-shift", "quote": "from sal"}])),
             ("status", changed(stages=[])),
+            ("status", changed(status="unknown", tags=[{"tag": "food", "quote": "from sal"}])),
             ("status", changed(status="unknown", stages=[], tags=[{"tag": "borrowed", "quote": "from Latin"}])),
             ("markup", changed(story="<script>x</script>")),
             ("markup", changed(story="See https://example.org")),
@@ -90,7 +91,7 @@ class GuardTest(unittest.TestCase):
 
     def test_unknown_origin_needs_no_formation_tag(self):
         entry = changed(status="unknown", stages=[], tags=[{"tag": "food", "quote": "from sal"}], myth=None)
-        self.assertNotIn("tag", codes(entry))
+        self.assertNotIn("tag", codes(entry, {**SOURCE, "etymology": "Origin unknown. " + SOURCE["etymology"]}))
 
     def test_year_in_source_passes(self):
         self.assertEqual(codes(changed(first_use={"label": "1377", "quote": "First used in 1377."})), set())

@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted te",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "aevum",
+    "lang": "Latin",
+    "meaning": "Red",
+    "quote": "from Latin aeternus (“eternal”), from aevum (“age”)",
+    "relation": "origin"
+   },
+   {
+    "form": "aeternus",
+    "lang": "Latin",
+    "meaning": "Redacte",
+    "quote": "from Latin aeternus (“eternal”)",
+    "relation": "derived"
+   },
+   {
+    "form": "aeternālis",
+    "lang": "Late Latin",
+    "meaning": "Redacted t",
+    "quote": "from Late Latin aeternālis",
+    "relation": "derived"
+   },
+   {
+    "form": "eternal",
+    "lang": "Old French",
+    "meaning": "Redacted t",
+    "quote": "from Old French eternal",
+    "relation": "borrowed"
+   },
+   {
+    "form": "eternal",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "From Middle English eternal",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "from Old French eternal",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "eternal"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "From Middle English eternal, from Old French eternal, from Late Latin aeternālis, from Latin aeternus (“eternal”), from aevum (“age”). Displaced native Old English ēċe.",
+  "rev": 95709109,
+  "rev_date": "2026-11-19",
+  "senses": "Adjective: eternal (comparative more eternal, superlative most eternal)\nLasting forever; unending.\nSynonyms: agelong, endless, everlasting, permanent, sempiternal, unending; see also Thesaurus:eternal\nAntonyms: ephemeral, momentary, transient; see also Thesaurus:ephemeral\n(philosophy) Existing outside time; as opposed to sempiternal, existing within time but everlastingly.\nSynonyms: timeless, atemporal; see also Thesaurus:timeless\n(hyperbolic) Constant; perpetual; ceaseless; ever-present.\n(dated) Exceedingly great or bad; used as an intensifier.\nSynonym: awful\nNoun: eternal (plural eternals)\nOne who lives forever; an immortal.",
+  "url": "https://en.wiktionary.org/w/index.php?title=eternal&oldid=95709109",
+  "word": "eternal"
+ }
+}

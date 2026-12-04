@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "(politics) An organised unit or faction within a larger political organisation.",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted te"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "tendentia",
+    "lang": "Medieval Latin",
+    "meaning": "Redacted t",
+    "quote": "tendentia",
+    "relation": "origin"
+   }
+  ],
+  "status": "attested",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "From Medieval Latin tendentia",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "tendency"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "From Medieval Latin tendentia, from tendēns, present participle of tendō.",
+  "rev": 95806596,
+  "rev_date": "2026-11-21",
+  "senses": "Noun: tendency (plural tendencies)\nA likelihood of behaving in a particular way or going in a particular direction; a tending toward.\nSynonyms: inclination, disposition, propensity, penchant, trend\n(politics) An organised unit or faction within a larger political organisation.",
+  "url": "https://en.wiktionary.org/w/index.php?title=tendency&oldid=95806596",
+  "word": "tendency"
+ }
+}

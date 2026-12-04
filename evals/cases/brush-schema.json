@@ -1,0 +1,64 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted t",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*burstiz",
+    "lang": "Proto-Germanic",
+    "meaning": "Redacte",
+    "quote": "Proto-Germanic *burstiz (“bristle”)",
+    "relation": "origin"
+   },
+   {
+    "form": "*bursti",
+    "lang": "Frankish",
+    "meaning": "Redacted t",
+    "quote": "Frankish *bursti, from Proto-Germanic *burstiz",
+    "relation": "inherited"
+   },
+   {
+    "form": "*brustia",
+    "lang": "Vulgar Latin",
+    "meaning": "Redacted t",
+    "quote": "Vulgar Latin *brustia, from Frankish *bursti",
+    "relation": "borrowed"
+   },
+   {
+    "form": "broisse",
+    "lang": "Old French",
+    "meaning": "Redacted t",
+    "quote": "Old French broisse (Modern French brosse), from Vulgar Latin *brustia",
+    "relation": "inherited"
+   },
+   {
+    "form": "brusshe",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "Middle English brusshe, from Old French broisse",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text.",
+  "tags": [
+   {
+    "quote": "from Old French broisse",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "brush"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From Middle English brusshe, from Old French broisse (Modern French brosse), from Vulgar Latin *brustia, from Frankish *bursti, from Proto-Germanic *burstiz (“bristle”), or also Vulgar Latin *bruscia, from Proto-Germanic *bruskaz (“tuft, thicket, underbrush”), which could be from Proto-Indo-European *bʰrusgo-.",
+  "rev": 95803171,
+  "rev_date": "2026-11-21",
+  "senses": "Noun: brush (countable and uncountable, plural brushes)\n An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle, used for any of various purposes including cleaning, painting, and arranging hair.\nThe act of brushing something.\nA piece of conductive material, usually carbon, serving to maintain electrical contact between the stationary and rotating parts of a machine.\nA brush-like electrical discharge of sparks.\nSynonym: corposant\n (uncountable) Wild vegetation, generally larger than grass but smaller than trees. See shrubland.\n1906, Jack London, Before Adam, chapter 12:\nWe broke away toward the north, the tribe howling on our track. Across the op\nVerb: brush (third-person singular simple present brushes, present participle brushing, simple past and past participle brushed)\n(transitive) To clean with a brush.\n(transitive) To untangle or arrange with a brush.\n(transitive) To apply with a brush.\n(transitive) To remove with a sweeping motion.\n(ambitransitive) To touch with a sweeping motion, or lightly in passing.\n(intransitive) To clean one's teeth by brushing them.",
+  "url": "https://en.wiktionary.org/w/index.php?title=brush&oldid=95803171",
+  "word": "brush"
+ }
+}

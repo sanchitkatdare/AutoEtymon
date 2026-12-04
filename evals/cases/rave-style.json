@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted te",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "raver",
+    "lang": "Old French",
+    "meaning": "Redacted t",
+    "quote": "Old French raver, variant of resver, of uncertain origin",
+    "relation": "origin"
+   },
+   {
+    "form": "raven",
+    "lang": "Middle English",
+    "meaning": "Redacted text. Redacted tex",
+    "quote": "Middle English raven (“to rave; talk like a madman”)",
+    "relation": "borrowed"
+   }
+  ],
+  "status": "disputed",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "From Middle English raven (“to rave; talk like a madman”), from Old French raver",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "rave"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "From Middle English raven (“to rave; talk like a madman”), from Old French raver, variant of resver, of uncertain origin. Compare rave below, and rove.",
+  "rev": 95879374,
+  "rev_date": "2026-11-28",
+  "senses": "Noun: rave (countable and uncountable, plural raves)\n(informal, countable) An enthusiastic review (such as of a play).\nSynonym: raving review\nA large-scale dance party with strobe lights and fast-paced electronic dance music, often illegally organized open-air or in underground venues.\nSynonym: rave-up\n(music, uncountable) The genres of electronic dance music made to be played in rave parties.\nVerb: rave (third-person singular simple present raves, present participle raving, simple past and past participle raved)\n(intransitive) To be mentally unclear; to be delirious; to talk or act irrationally; to be wild, furious, or raging.\n(intransitive) To speak or write wildly or incoherently.\nSynonym: rant\n(intransitive, followed by \"about\", \"of\", \"for\", \"against\" or (formerly) \"on\") To talk or otherwise express oneself with excessive enthusiasm, passion or excitement.\n(transitive) To speak (a message) with intense enthusiasm, passion or excitement.\n(obsolete) To rush wildly or furiously.\n(intransitive) To attend a rave (dance party).",
+  "url": "https://en.wiktionary.org/w/index.php?title=rave&oldid=95879374",
+  "word": "rave"
+ }
+}

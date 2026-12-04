@@ -235,6 +235,8 @@ def check(entry, source):
         fail("tag", "meaning-shift needs the shift field")
     if entry["status"] == "attested" and not entry["stages"]:
         fail("status", "attested needs at least one stage")
+    if entry["status"] == "unknown" and not re.search(r"unknown|uncertain|obscure|unclear|disputed", text):
+        fail("status", "unknown needs a source that says the origin is unknown or uncertain")
     if entry["status"] == "unknown" and {"inherited", "borrowed"} & set(names):
         fail("status", "unknown cannot claim inherited or borrowed")
     return out

@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": null,
+  "gloss": "Redacted text. Redacted text. Redac",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "resemblance",
+    "lang": "Anglo-Norman",
+    "meaning": "Redacted t",
+    "quote": "Anglo-Norman resemblance",
+    "relation": "origin"
+   },
+   {
+    "form": "resemblaunce",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "Middle English resemblaunce",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "Inherited from Middle English resemblaunce",
+    "tag": "inherited"
+   },
+   {
+    "quote": "resemble +‎ -ance",
+    "tag": "affixed"
+   }
+  ],
+  "word": "resemblance"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "Inherited from Middle English resemblaunce, from Anglo-Norman resemblance (compare French ressemblance). Morphologically resemble +‎ -ance.",
+  "rev": 95873573,
+  "rev_date": "2026-11-28",
+  "senses": "Noun: resemblance (countable and uncountable, plural resemblances)\nThe quality or state of resembling.\nSynonyms: likeness, similitude, similarity\nThat which resembles, or is similar; a representation; a likeness.\nA comparison; a simile.\nProbability; verisimilitude.",
+  "url": "https://en.wiktionary.org/w/index.php?title=resemblance&oldid=95873573",
+  "word": "resemblance"
+ }
+}

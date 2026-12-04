@@ -1,0 +1,12 @@
+[
+ {
+  "case": "fink-tag",
+  "date": "2026-12-04",
+  "reason": "Recorded under the rule that every entry needs a formation tag. Commit 54d0bb0 exempts unknown origins, so this case no longer marks a fault."
+ },
+ {
+  "case": "junk-tag",
+  "date": "2026-12-04",
+  "reason": "Recorded under the rule that every entry needs a formation tag. Commit 54d0bb0 exempts unknown origins, so this case no longer marks a fault."
+ }
+]

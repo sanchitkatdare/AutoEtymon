@@ -1,0 +1,46 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Displaced native Old English spelian (“to represent”).",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted tex"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. ",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "repraesentō",
+    "lang": "Latin",
+    "meaning": "Redacted t",
+    "quote": "Latin repraesentō",
+    "relation": "origin"
+   },
+   {
+    "form": "représenter",
+    "lang": "Old French",
+    "meaning": "Redacted t",
+    "quote": "Old French représenter",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Red",
+  "tags": [
+   {
+    "quote": "From Old French représenter, from Latin repraesentō.",
+    "tag": "borrowed"
+   }
+  ],
+  "word": "represent"
+ },
+ "expect": "schema",
+ "source": {
+  "etymology": "From Old French représenter, from Latin repraesentō. Displaced native Old English spelian (“to represent”).",
+  "rev": 95837985,
+  "rev_date": "2026-11-24",
+  "senses": "Verb: represent (third-person singular simple present represents, present participle representing, simple past and past participle represented)\n(transitive) To present again or anew; to present by means of something standing in the place of; to exhibit the counterpart or image of; to typify.\n(transitive) To portray visually; to delineate.\n(transitive) To portray by mimicry or acting; to act the part or character of.\nSynonym: play\n(transitive) To stand or act in the place of; to perform the duties, exercise the rights, or otherwise act on behalf of.\n(politics, transitive) To act as a representative of (a country, state, district etc.).\n(transitive) To portray to another using language; to show; to ",
+  "url": "https://en.wiktionary.org/w/index.php?title=represent&oldid=95837985",
+  "word": "represent"
+ }
+}

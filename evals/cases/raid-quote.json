@@ -1,0 +1,53 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "revived in the northern form raid by Walter Scott in the early 19th century.",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Re"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Red",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "rād",
+    "lang": "Old English",
+    "meaning": "Redacted text. Redacted text. Redacted tex",
+    "quote": "Redacted text. Redacted text. Redacted text. Redacted text. Re",
+    "relation": "origin"
+   },
+   {
+    "form": "rade",
+    "lang": "Northern Middle English",
+    "meaning": "Redacted t",
+    "quote": "Northern Middle English rade",
+    "relation": "inherited"
+   },
+   {
+    "form": "raid",
+    "lang": "Scots",
+    "meaning": "Redacted t",
+    "quote": "Scots raid",
+    "relation": "inherited"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Red",
+  "tags": [
+   {
+    "quote": "from Northern Middle English rade, from Old English rād",
+    "tag": "inherited"
+   }
+  ],
+  "word": "raid"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "From Scots raid, from Northern Middle English rade, from Old English rād (“a riding, an expedition on horseback, road”), whence also the inherited English road (“way, street”). The earlier senses of “a riding, expedition, raid” fell into disuse in Early Modern English, but were revived in the northern form raid by Walter Scott in the early 19th century. The use for a swift police operation appears in the later 19th century and may perhaps have been influenced by French razzia (similar in both original meaning and sound).",
+  "rev": 95806677,
+  "rev_date": "2026-11-21",
+  "senses": "Noun: raid (plural raids)\n(military) A quick hostile or predatory incursion or invasion in a battle.\nSynonyms: attack, foray, incursion\n(law enforcement) An attack or invasion for the purpose of making arrests, seizing property, or plundering.\nSynonym: irruption\n(sports) An attacking movement.\n(Internet slang) An activity initiated at or towards the end of a live broadcast by the broadcaster that sends its viewers to a different broadcast, primarily intended to boost the viewership of the receiving broadcaster. This is frequently accompanied by a message in the form of a hashtag that is posted in the broadcast's chat by the viewers.\n(online gaming) A large group in a massively multiplayer online g\nVerb: raid (third-person singular simple present raids, present participle raiding, simple past and past participle raided)\n(transitive) To engage in a raid against.\n(transitive) To lure from another; to entice away from.\n(transitive) To indulge oneself by taking from.",
+  "url": "https://en.wiktionary.org/w/index.php?title=raid&oldid=95806677",
+  "word": "raid"
+ }
+}

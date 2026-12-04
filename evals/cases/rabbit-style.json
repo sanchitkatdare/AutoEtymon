@@ -1,0 +1,60 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "Meant \"young rabbit\" until the 19th c.",
+   "text": "Redacted text. Redacted text. Redacted text. Redact"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacte",
+  "myth": null,
+  "shift": {
+   "from": "Redacted tex",
+   "to": "Redact"
+  },
+  "stages": [
+   {
+    "form": "rabet",
+    "lang": "Middle English",
+    "meaning": "Redacted t",
+    "quote": "Inherited from Middle English rabet, rabette",
+    "relation": "origin"
+   },
+   {
+    "form": "rabettus",
+    "lang": "Anglo-Latin",
+    "meaning": "Redacted t",
+    "quote": "from Anglo-Latin rabettus",
+    "relation": "derived"
+   },
+   {
+    "form": "rabotte",
+    "lang": "dialectal Old French",
+    "meaning": "Redacted t",
+    "quote": "from dialectal Old French rabotte",
+    "relation": "derived"
+   }
+  ],
+  "status": "attested",
+  "story": "The word is old.",
+  "tags": [
+   {
+    "quote": "A mammal of most genera of the family Leporidae",
+    "tag": "animal"
+   },
+   {
+    "quote": "Inherited from Middle English rabet, rabette",
+    "tag": "inherited"
+   }
+  ],
+  "word": "rabbit"
+ },
+ "expect": "style",
+ "source": {
+  "etymology": "Inherited from Middle English rabet, rabette, from Anglo-Latin rabettus, from dialectal Old French rabotte, probably a diminutive of Middle Dutch or West Flemish robbe (“rabbit, seal”), of uncertain origin; possibly some imitative verb, maybe robben, rubben (“to rub”) is used here to allude to a characteristic of the animal. See rub.\nRelated forms include Middle French rabouillet (“baby rabbit”) and in French rabot (“plane”)), coming via Walloon Old French (reflected nowadays as Walloon robète (“rabbit”)), from Middle Dutch robbe (\"rabbit; seal\"; whence Modern Dutch rob (“rabbit\", also \"seal”)); also Middle Low German robbe, rubbe (“rabbit”), and the later German Low German Rubbe, Robb (“seal”), West Frisian robbe (“seal”), Saterland Frisian Rubbe (“seal”), North Frisian rob (“seal”), borrowed into German Robbe (“seal”).\nMeant \"young rabbit\" until the 19th c., when it came to replace the original general term cony, owing to the latter's resemblance to and use as a euphemism for cunny, \"vulva\" (compare ass and donkey).\nNote that there is no inherited Germanic word for rabbits, since hares are the only leporids native to Britain (as with all of Europe outside the Iberian Peninsula and southwest France); rabbits were introduced from France in the late Middle Ages, likely after the Norman Invasion. (Fittingly, hare is indeed inherited from Proto-Germanic.)",
+  "rev": 95425229,
+  "rev_date": "2026-11-05",
+  "senses": "Noun: rabbit (countable and uncountable, plural rabbits)\nA mammal of most genera of the family Leporidae, with long ears, long hind legs and a short, fluffy tail. (Those of the larger kind are instead called hares)\n(uncountable) The meat from this animal.\n(uncountable) The fur of a rabbit typically used to imitate another animal's fur.\nA runner in a distance race whose goal is mainly to set the pace, either to tire a specific rival so that a teammate can win or to help another break a record; a pacesetter.\n(cricket) A very poor batsman, selected as a bowler or wicket-keeper.\nSynonym: walking wicket\n(cricket) A batsman who is frequently dismissed by the same bowler (said to be that player's rabbit)\nVerb: rabbit (third-person singular simple present rabbits, present participle rabbiting or rabbitting, simple past and past participle rabbited or rabbitted)\n(intransitive) To hunt rabbits.\n(US, intransitive) To flee.",
+  "url": "https://en.wiktionary.org/w/index.php?title=rabbit&oldid=95425229",
+  "word": "rabbit"
+ }
+}

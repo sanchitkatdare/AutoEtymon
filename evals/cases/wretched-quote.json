@@ -1,0 +1,71 @@
+{
+ "entry": {
+  "first_use": null,
+  "fun_fact": {
+   "quote": "ultimately from Proto-Indo-European *wreg- (“to follow, track; to hunt”)",
+   "text": "Redacted text. Redacted text. Redacted text. Redacted text. Reda"
+  },
+  "gloss": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted tex",
+  "myth": null,
+  "shift": null,
+  "stages": [
+   {
+    "form": "*wreg-",
+    "lang": "Proto-Indo-European",
+    "meaning": "Redacted text. Redacted t",
+    "quote": "ultimately from Proto-Indo-European *wreg- (“to follow, track; to hunt”)",
+    "relation": "origin"
+   },
+   {
+    "form": "wreċċa",
+    "lang": "Old English",
+    "meaning": "Redacted text. Re",
+    "quote": "from Old English wreċċa (“an exile, outcast”)",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecc",
+    "lang": "Late Old English",
+    "meaning": "Redacted t",
+    "quote": "from Late Old English wrecc",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecche",
+    "lang": "Middle English",
+    "meaning": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted t",
+    "quote": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted t",
+    "relation": "inherited"
+   },
+   {
+    "form": "wrecched",
+    "lang": "Middle English",
+    "meaning": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted te",
+    "quote": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted ",
+    "relation": "affixed"
+   }
+  ],
+  "status": "attested",
+  "story": "Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted text. Redacted ",
+  "tags": [
+   {
+    "quote": "+ -ed (suffix forming adjectives)",
+    "tag": "affixed"
+   },
+   {
+    "quote": "from Old English wreċċa (“an exile, outcast”)",
+    "tag": "inherited"
+   }
+  ],
+  "word": "wretched"
+ },
+ "expect": "quote",
+ "source": {
+  "etymology": "From Middle English wrecched (“(adjective) characterized by or suffering hardship or misfortune, miserable, unfortunate, unhappy; indigent, poor; of low economic or social status, lowly; (noun) miserable person”) [and other forms], from wrecche (“characterized by or suffering hardship or misfortune, miserable, unfortunate, unhappy; indigent, poor; of low economic or social status, lowly; base, contemptible, vile; reprehensible, wicked; miserly, stingy; of little importance, paltry, worthless”) (from Late Old English wrecc, from Old English wreċċa (“an exile, outcast”), ultimately from Proto-Indo-European *wreg- (“to follow, track; to hunt”)) + -ed (suffix forming adjectives). The English word is analysable as wretch (“(obsolete) wretched”, adjective) +‎ -ed (suffix forming adjectives).",
+  "rev": 93595715,
+  "rev_date": "2026-10-15",
+  "senses": "Adjective: wretched (comparative more wretched, superlative most wretched)\nCharacterized by or feeling deep affliction or distress; very miserable.\nSynonyms: dejected, (archaic or obsolete) wretchful; see also Thesaurus:lamentable, Thesaurus:sad\nOf an inferior or unworthy nature or social status; contemptible, lowly.\nSynonyms: base, lousy, low-grade; see also Thesaurus:low-quality\nOf an insignificant, mean, or poor nature; miserable, paltry, worthless.\nSynonyms: trifling; see also Thesaurus:insignificant\nOf a person, etc.: behaving in a manner causing contempt; base, despicable, wicked.\nSynonyms: see Thesaurus:despicable\nOf weather: causing much discomfort; very unpleasant; miserable.\n(informal) Used t",
+  "url": "https://en.wiktionary.org/w/index.php?title=wretched&oldid=93595715",
+  "word": "wretched"
+ }
+}
