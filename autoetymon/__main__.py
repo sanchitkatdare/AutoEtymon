@@ -95,7 +95,7 @@ def main():
     week = sub.add_parser("weekly")
     week.add_argument("--force", action="store_true")
     week.add_argument("--commit", action="store_true")
-    for name in ("pool", "site", "check", "models"):
+    for name in ("pool", "site", "check", "models", "requeue"):
         sub.add_parser(name)
     for name in ("accept", "reject"):
         sub.add_parser(name).add_argument("proposal")
@@ -124,6 +124,8 @@ def main():
         sys.exit(bool(problems))
     elif args.command == "root":
         root(args)
+    elif args.command == "requeue":
+        print(len(examiner.requeue(store.entries(store.WORDS), store.entries(store.SOURCES))), "words wait for a rewrite")
     elif args.command == "models":
         print(models.select())
     else:

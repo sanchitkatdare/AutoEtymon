@@ -38,7 +38,7 @@ ENTRY = _obj(
         lang=_text("lang"), form=_text("form"), meaning=_text("meaning"), relation={"type": "string", "enum": RELATIONS},
         quote=_text("quote"))},
     first_use=_opt(_obj(label=_text("label"), quote=_text("quote"))),
-    tags={"type": "array", "maxItems": 8, "items": _obj(tag={"type": "string", "enum": TAGS}, quote=_text("quote"))},
+    tags={"type": "array", "minItems": 1, "maxItems": 8, "items": _obj(tag={"type": "string", "enum": TAGS}, quote=_text("quote"))},
     myth=_opt(_obj(claim=_text("claim"), truth=_text("truth"), quote=_text("quote"))),
     shift=_opt(_obj(**{"from": _text("from"), "to": _text("to")})),
     fun_fact=_opt(_obj(text=_text("text"), quote=_text("quote"))),
@@ -71,12 +71,49 @@ def schema_errors(value, schema, path="entry"):
     elif kind is list:
         if len(value) > schema.get("maxItems", 10**6):
             errors.append(f"{path}: more than {schema['maxItems']} items")
+        if len(value) < schema.get("minItems", 0):
+            errors.append(f"{path}: fewer than {schema['minItems']} items")
         for i, item in enumerate(value):
             errors += schema_errors(item, schema["items"], f"{path}[{i}]")
     elif kind is str:
         if len(value) > schema.get("maxLength", 10**6):
             errors.append(f"{path}: {len(value)} characters, limit {schema['maxLength']}")
     return errors
+
+
+INVISIBLE = re.compile(r"[\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff\ufff9-\ufffb]")
+DOMAIN = re.compile(r"(?<![\w.])(?:www\.|[a-z0-9-]{2,}(?:\.[a-z0-9-]{2,})*\.[a-z]{2,6}\b)|@[a-z0-9-]+\.", re.I)
+SCRIPTS = {"latin": re.compile(r"[a-zà-ɏḀ-ỿ]", re.I), "greek": re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]"),
+           "cyrillic": re.compile(r"[\u0400-\u04ff]")}
+FORMULA = re.compile(r"^(the|this) (english |modern english )?(word|term|noun|verb|adjective|adverb|name)\b", re.I)
+WEAK_GLOSS = re.compile(r"^(synonym|alternative (form|spelling)|obsolete form|misspelling|plural) of\b|\b(utterance|the word)\b", re.I)
+LANGUAGES = re.compile(r"\b(latin|greek|french|norman|german|dutch|frisian|spanish|italian|portuguese|norse|danish|swedish|"
+                       r"arabic|persian|sanskrit|hindi|hebrew|yiddish|japanese|chinese|russian|scots|irish|gaelic|welsh|"
+                       r"celtic|breton|tamil|turkish|malay|nahuatl|quechua|frankish|gothic|venetan|occitan|catalan|prakrit)\b")
+# A formation tag needs these words in its quote. Subject tags need only a verbatim quote.
+TAG_EVIDENCE = {
+    "inherited": r"inherit|old english|middle english|proto-", "compound": r"\+|compound",
+    "affixed": r"\+|\w-|-\w|suffix|prefix", "blend": r"blend", "clipping": r"clipp|short|abbreviat|truncat|syllable|part of",
+    "back-formation": r"back-formation", "imitative": r"imitat|onomatop|echoic|sound", "calque": r"calque|translation",
+    "coined": r"coin|invent|introduced by", "doublet": r"doublet", "folk-etymology": r"folk|reanalys|reinterpret",
+}
+
+
+WIDE = re.compile(r"[\uff01-\uff5e]|[\U0001d400-\U0001d7ff]")
+
+
+def text_problems(value, source_text):
+    """Problems of agent prose that its source does not explain: hidden or look-alike characters, web addresses."""
+    out = []
+    if {*INVISIBLE.findall(value), *WIDE.findall(value)} - set(source_text):
+        out.append("hidden or full-width characters")
+    for token in re.findall(r"[^\W\d_]+", value):
+        if token.casefold() not in source_text and sum(bool(p.search(token)) for p in SCRIPTS.values()) > 1:
+            out.append(f"mixed scripts in {token[:30]!r}")
+    for found in DOMAIN.findall(value):
+        if found.casefold() not in source_text:
+            out.append(f"web address {found[:40]!r}")
+    return out
 
 
 def strings(value, path="entry"):
@@ -98,8 +135,9 @@ def check(entry, source):
         out.append({"code": code, "detail": detail})
 
     for error in schema_errors(entry, ENTRY):
-        fail("schema", error)
-    if out:
+        # A missing tag is a content problem; the entry is still readable, so the other checks run too.
+        fail("tag" if error == "entry.tags: fewer than 1 items" else "schema", error)
+    if any(v["code"] == "schema" for v in out):
         return out
     if entry["word"] != source["word"] or not scout.WORD.fullmatch(entry["word"]):
         fail("word", f"{entry['word']!r} was not requested")
@@ -110,6 +148,16 @@ def check(entry, source):
             fail("markup", f"{path}: markup, URL or control character")
         if not value.strip():
             fail("schema", f"{path}: empty text")
+    source_text = source["etymology"].casefold() + " " + source["senses"].casefold()
+    for path, value in strings(entry):
+        if path.endswith(".quote"):
+            continue  # the verbatim check below covers quotes
+        for problem in text_problems(value, source_text):
+            fail("text", f"{path}: {problem}")
+    if FORMULA.search(entry["story"]):
+        fail("style", "story: start with the word's history, not with a phrase like 'The word'")
+    if WEAK_GLOSS.search(entry["gloss"]):
+        fail("gloss", "gloss: give a real meaning, not a cross-reference or the word itself")
     items = [(f"stages[{i}]", s) for i, s in enumerate(entry["stages"])]
     items += [(f"tags[{i}]", t) for i, t in enumerate(entry["tags"])]
     items += [(k, entry[k]) for k in ("first_use", "myth", "fun_fact") if entry[k]]
@@ -138,6 +186,14 @@ def check(entry, source):
     if entry["first_use"] and not re.search(r"\d", entry["first_use"]["quote"]):
         fail("date", "first_use: the quote states no date")
     names = [t["tag"] for t in entry["tags"]]
+    if not names:
+        fail("tag", "at least one tag is required")
+    for i, tag in enumerate(entry["tags"]):
+        quote = norm(tag["quote"])
+        if tag["tag"] in TAG_EVIDENCE and not re.search(TAG_EVIDENCE[tag["tag"]], quote):
+            fail("tag", f"tags[{i}]: the quote does not show {tag['tag']}")
+        if tag["tag"] == "borrowed" and not re.search(r"borrow|loan", quote) and not LANGUAGES.search(quote):
+            fail("tag", f"tags[{i}]: the quote names no source language for borrowed")
     if len(names) != len(set(names)):
         fail("tag", "duplicate tag")
     if "meaning-shift" in names and not entry["shift"]:

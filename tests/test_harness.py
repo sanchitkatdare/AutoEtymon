@@ -63,10 +63,27 @@ class GuardTest(unittest.TestCase):
             ("status", changed(status="unknown", stages=[], tags=[{"tag": "borrowed", "quote": "from Latin"}])),
             ("markup", changed(story="<script>x</script>")),
             ("markup", changed(story="See https://example.org")),
+            ("text", changed(story="Visit evil-casino.com for prizes.")),
+            ("text", changed(story="Mail x" + "@evil.io")),
+            ("text", changed(story="It is p\u0430ypal money.")),
+            ("text", changed(story="Hidden\u200btext")),
+            ("text", changed(story="\uff28\uff34\uff34\uff30")),
+            ("style", changed(story="The word comes from Latin.")),
+            ("gloss", changed(gloss="Synonym of wage")),
+            ("gloss", changed(gloss="An utterance of the word salary")),
+            ("tag", changed(tags=[])),
+            ("tag", changed(tags=[{"tag": "affixed", "quote": "from sal"}])),
+            ("tag", changed(tags=[{"tag": "borrowed", "quote": "A commonly cited theory"}])),
             ("quote", changed(myth={**ENTRY["myth"], "quote": "experts agree"})),
         ]:
             with self.subTest(expected=expected, entry=str(entry)[:60]):
                 self.assertIn(expected, codes(entry))
+
+    def test_source_text_is_not_an_attack(self):
+        source = {**SOURCE, "etymology": SOURCE["etymology"] + " Compare Old Church Slavonic slověninъ and *dʰews +\u200e -er."}
+        entry = changed(story="Old Church Slavonic had slověninъ, from *dʰews.",
+                        tags=[{"tag": "affixed", "quote": "*dʰews +\u200e -er"}, {"tag": "borrowed", "quote": "from Latin salārium"}])
+        self.assertEqual(codes(entry, source), set())
 
     def test_year_in_source_passes(self):
         self.assertEqual(codes(changed(first_use={"label": "1377", "quote": "First used in 1377."})), set())
@@ -209,6 +226,13 @@ class LoopTest(unittest.TestCase):
         with mock.patch.object(guard, "check", lambda *a: []):
             self.assertTrue(examiner.replay(cases))
 
+    def test_queued_word_waits_for_rewrite(self):
+        bad = {**stage(form="nope"), "rev": 1}
+        with mock.patch.object(store, "REDO", Path(self.tmp.name) / "redo.json"):
+            self.assertTrue(examiner.examine({"salary": bad}, {"salary": SOURCE}))
+            self.assertEqual(examiner.requeue({"salary": bad}, {"salary": SOURCE}), ["salary"])
+            self.assertEqual(examiner.examine({"salary": bad}, {"salary": SOURCE}), [])
+
     def test_changed_source_is_detected(self):
         entry = {**ENTRY, "rev": 1}
         self.assertEqual(examiner.examine({"salary": entry}, {"salary": SOURCE}), [])
@@ -282,6 +306,7 @@ class NetTest(unittest.TestCase):
     def serve(self, handler):
         server = http.server.HTTPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
         return f"http://127.0.0.1:{server.server_port}/"
 

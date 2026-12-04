@@ -17,6 +17,18 @@ def relatives(words):
     return out
 
 
+def queued():
+    return set(store.read(store.REDO)) if store.REDO.exists() else set()
+
+
+def requeue(words, sources):
+    """After a rule change: queue every word that breaks a rule. Return the queue."""
+    core = lambda e: {k: v for k, v in e.items() if k in guard.ENTRY["properties"]}
+    failing = sorted(w for w, e in words.items() if guard.check(core(e), sources[w]))
+    store.write(store.REDO, failing)
+    return failing
+
+
 def examine(words, sources):
     problems = []
     for word, entry in words.items():
@@ -29,7 +41,8 @@ def examine(words, sources):
             continue
         if entry["rev"] != source["rev"]:
             problems.append(f"{word}: pinned revision differs")
-        problems += [f"{word}: {v['code']} {v['detail']}" for v in guard.check(core, source)]
+        if word not in queued():  # a queued word breaks a newer rule and waits for its rewrite
+            problems += [f"{word}: {v['code']} {v['detail']}" for v in guard.check(core, source)]
     for place, target in roots.load().items():
         word, _, own = place.partition("|")
         if word in words and own not in {roots.key(s) for s in roots.steps(words[word])}:
