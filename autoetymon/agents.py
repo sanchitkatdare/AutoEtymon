@@ -6,7 +6,7 @@ import time
 import urllib.error
 import urllib.request
 
-from . import guard, store
+from . import guard, net, store
 
 API = "https://generativelanguage.googleapis.com/v1beta/interactions"
 GAP = 7  # seconds between requests, for the free requests-per-minute limit
@@ -63,6 +63,8 @@ def key():
     env = store.ROOT / ".env"
     lines = env.read_text(encoding="utf-8").splitlines() if env.exists() else []
     stored = next((x.split("=", 1)[1].strip().strip("\"'") for x in lines if x.startswith("GEMINI_API_KEY=")), "")
+    if env.exists() and env.stat().st_mode & 0o077:
+        raise SystemExit(".env can be read by other users. Run: chmod 600 .env")
     value = os.environ.get("GEMINI_API_KEY") or stored
     if not value:
         raise SystemExit("GEMINI_API_KEY is not set. Use a key from a project without billing.")
@@ -82,8 +84,7 @@ def _post(body, key, tries=5, errors=None):
         time.sleep(max(0, _last[0] + GAP - time.time()))
         _last[0] = time.time()
         try:
-            with urllib.request.urlopen(request, timeout=300) as response:
-                return json.load(response)
+            return json.loads(net.get(request, 300))
         except urllib.error.HTTPError as exc:
             errors is not None and errors.append(exc.code)
             detail = exc.read().decode(errors="replace").replace(key, "[key]")
@@ -91,7 +92,7 @@ def _post(body, key, tries=5, errors=None):
                 raise QuotaError(detail[:600]) from None
             if exc.code not in (429, 500, 503) or attempt == tries - 1:
                 raise AgentError(f"Gemini status {exc.code}: {detail[:300]}") from None
-        except OSError as exc:
+        except (OSError, ValueError) as exc:
             errors is not None and errors.append("network")
             if attempt == tries - 1:
                 raise AgentError(f"Gemini connection: {exc}") from None

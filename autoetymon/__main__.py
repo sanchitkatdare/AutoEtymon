@@ -54,6 +54,8 @@ def weekly(force, commit):
 
 
 def decide(name, accept):
+    if not re.fullmatch(r"[\w-]{1,40}", name) or not (store.PROPOSALS / f"{name}.json").is_file():
+        sys.exit("No such proposal. Its name is the run id, such as 2026-W48-2.")
     path = store.PROPOSALS / f"{name}.json"
     proposal = store.read(path)
     if proposal["status"] != "pending":

@@ -1,4 +1,7 @@
 import copy
+import http.server
+import threading
+import urllib.request
 import datetime
 import io
 import json
@@ -9,7 +12,7 @@ import urllib.error
 from pathlib import Path
 from unittest import mock
 
-from autoetymon import agents, examiner, guard, models, roots, run, scout, store
+from autoetymon import agents, examiner, guard, models, net, roots, run, scout, store
 
 SOURCE = {"word": "salary", "rev": 1, "url": "u", "rev_date": "2026-01-01",
           "etymology": "From Middle English salarie, from Latin salārium (“wages”), from sal (“salt”). A commonly cited "
@@ -235,7 +238,7 @@ class AgentTest(unittest.TestCase):
 
     def test_daily_quota_stops_and_hides_the_key(self):
         error = urllib.error.HTTPError("u", 429, "m", {}, io.BytesIO(b"GenerateRequestsPerDay for KEY123"))
-        with mock.patch("urllib.request.urlopen", side_effect=error), mock.patch.object(agents, "GAP", 0), \
+        with mock.patch.object(net, "get", side_effect=error), mock.patch.object(agents, "GAP", 0), \
              self.assertRaises(agents.QuotaError) as caught:
             agents._post({}, "KEY123")
         self.assertNotIn("KEY123", str(caught.exception))
@@ -273,6 +276,49 @@ class RootTest(unittest.TestCase):
         conflict = self.lookup("sal", "wit")[2]
         book = roots.decide({"word": "salary", "conflicts": conflict}, 0, same=True)
         self.assertEqual(book, {"salary|Latin|sal": "Latin|sāl"})
+
+
+class NetTest(unittest.TestCase):
+    def serve(self, handler):
+        server = http.server.HTTPServer(("127.0.0.1", 0), handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.shutdown)
+        return f"http://127.0.0.1:{server.server_port}/"
+
+    def test_redirect_does_not_forward_the_key(self):
+        seen = []
+
+        class Target(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                seen.append(self.headers.get("x-goog-api-key"))
+                self.send_response(200)
+                self.end_headers()
+
+            def log_message(self, *args):
+                pass
+        target = self.serve(Target)
+
+        class Mover(Target):
+            def do_GET(self):
+                self.send_response(302)
+                self.send_header("Location", target)
+                self.end_headers()
+        request = urllib.request.Request(self.serve(Mover), headers={"x-goog-api-key": "KEY"})
+        with self.assertRaises(urllib.error.HTTPError):
+            net.get(request, 5)
+        self.assertEqual(seen, [])
+
+    def test_size_cap(self):
+        class Big(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                self.send_response(200)
+                self.end_headers()
+                self.wfile.write(b"x" * 2000)
+
+            def log_message(self, *args):
+                pass
+        with self.assertRaises(ValueError):
+            net.get(urllib.request.Request(self.serve(Big)), 5, limit=1000)
 
 
 class ShardTest(unittest.TestCase):

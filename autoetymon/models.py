@@ -7,9 +7,8 @@ import datetime as dt
 import hashlib
 import json
 import re
-import urllib.request
 
-from . import agents, guard, store
+from . import agents, guard, net, store
 
 DOCS = "https://ai.google.dev/gemini-api/docs/"
 LIST = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
@@ -32,8 +31,7 @@ def event(registry, kind, text):
 
 def _page(url, key=None):
     request = urllib.request.Request(url, headers={"User-Agent": "AutoEtymon/0.2", **({"x-goog-api-key": key} if key else {})})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return response.read().decode()
+    return net.get(request, 60).decode()
 
 
 def parse_free(pricing):

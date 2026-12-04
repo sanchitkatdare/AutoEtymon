@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from . import store
+from . import net, store
 
 API = "https://en.wiktionary.org/w/api.php?"
 DELAY = 1.5  # seconds between requests, to respect the rate limit
@@ -23,15 +23,14 @@ def api(**params):
     request = urllib.request.Request(url, headers={"User-Agent": "AutoEtymon/0.1 (word-origin demo)"})
     for attempt in range(5):
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                data = json.load(response)
+            data = json.loads(net.get(request, 30))
             if "error" not in data:
                 return data
             error = data["error"]["code"]
             wait = 5
         except urllib.error.HTTPError as exc:
             error, wait = str(exc), int(exc.headers.get("Retry-After") or 20)
-        except OSError as exc:
+        except (OSError, ValueError) as exc:
             error, wait = str(exc), 5
         time.sleep(min(wait, 120) + 5 * attempt)
     raise RuntimeError(f"Wiktionary request failed: {error}")
