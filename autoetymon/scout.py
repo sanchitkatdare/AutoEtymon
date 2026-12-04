@@ -129,21 +129,28 @@ def fetch_for_scan(word):
     return {"word": word, "etymology": parsed[0]}
 
 
-def related(count, taken, skip, seed, known, scan=60):
-    """Words whose source names a root that the atlas already has, so readers find families. Return [(word, via)]."""
-    pool = sorted(set(store.read(store.POOL)) - set(taken) - set(skip) - set(rejected_words()))
-    random.Random(f"{seed}-related").shuffle(pool)
+def related(count, taken, skip, seed, known, roots_to_try=25):
+    """Words whose English etymology names a root that the atlas already has, so readers find families.
+
+    Start from the roots: search Wiktionary for the phrase "Language form", keep pool words, and verify each one.
+    Return [(word, via)]."""
+    pool = set(store.read(store.POOL)) - set(taken) - set(skip) - rejected_words() - set(dropped())
+    roots = sorted(known)
+    random.Random(f"{seed}-related").shuffle(roots)
     found = []
-    for word in pool[:scan]:
+    for lang, form in roots[:roots_to_try]:
         if len(found) == count:
             break
-        if related_form(word, set(taken) | {w for w, _ in found}):
-            continue
-        source = fetch_for_scan(word)
-        text = guard.norm(source["etymology"]) if source else ""
-        via = next((f"{lang} {form}" for lang, form in known if f"{guard.norm(lang)} {form}" in text), None)
-        if via and fetch(word):  # fetch pins the source
-            found.append((word, via))
+        phrase = f"{lang} {form.split('#')[0]}"
+        hits = api(action="query", list="search", srsearch=f'"{phrase}"', srnamespace=0, srlimit=50)["query"]["search"]
+        time.sleep(DELAY)
+        for word in sorted({x["title"] for x in hits} & pool - {w for w, _ in found}):
+            if related_form(word, set(taken) | {w for w, _ in found}):
+                continue
+            source = fetch_for_scan(word)
+            if source and guard.norm(phrase) in guard.norm(source["etymology"]) and fetch(word):  # fetch pins it
+                found.append((word, phrase))
+                break
     return found
 
 

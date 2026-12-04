@@ -164,9 +164,12 @@ class ScoutTest(unittest.TestCase):
         self.assertFalse(scout.qualifies("Written form of an informal pronunciation of don't know, long enough.", "Noun: x\nA thing."))
 
     def test_related_words_share_a_root(self):
-        sources = {"sauce": {"word": "sauce", "etymology": "From Latin salsus, salted."}, "other": {"word": "other", "etymology": "From Old Norse x."}}
-        with mock.patch.object(store, "read", return_value=["other", "sauce"]), mock.patch.object(scout, "fetch_for_scan", sources.get), \
-             mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(scout, "rejected_words", return_value=set()):
+        sources = {"sauce": {"word": "sauce", "etymology": "From Latin salsus, salted."}, "salty": {"word": "salty", "etymology": "From Old Norse x."}}
+        hits = {"query": {"search": [{"title": "sauce"}, {"title": "salty"}, {"title": "salsa"}]}}
+        with mock.patch.object(store, "read", return_value=["sauce", "salty"]), mock.patch.object(scout, "fetch_for_scan", sources.get), \
+             mock.patch.object(scout, "api", return_value=hits), mock.patch.object(scout, "DELAY", 0), \
+             mock.patch.object(scout, "fetch", return_value=True), mock.patch.object(scout, "rejected_words", return_value=set()), \
+             mock.patch.object(scout, "dropped", return_value={}):
             self.assertEqual(scout.related(2, set(), set(), "s", {("Latin", "salsus"): {"sausage"}}), [("sauce", "Latin salsus")])
 
     def test_inflections(self):
