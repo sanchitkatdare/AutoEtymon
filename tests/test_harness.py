@@ -306,6 +306,14 @@ class AgentTest(unittest.TestCase):
             agents._post({}, "KEY123")
         self.assertNotIn("KEY123", str(caught.exception))
 
+    def test_quota_marks_the_model_for_today(self):
+        registry = {"free": {"gemini-9-flash": {}}}
+        with mock.patch.object(agents, "_post", side_effect=agents.QuotaError("x")), mock.patch.object(agents, "key"), \
+             mock.patch.object(store, "read", side_effect=lambda p: registry), mock.patch.object(store, "write", lambda p, d: registry.update(d)):
+            with self.assertRaises(agents.QuotaError):
+                agents.call("x", "gemini-9-flash", "s", "p", {})
+        self.assertEqual(registry["exhausted"], {"gemini-9-flash": agents.quota_day()})
+
     def test_quota_defers_words(self):
         with mock.patch.object(agents, "etymologist", side_effect=agents.QuotaError("x")):
             accepted, traces, _ = run.ingest(["salary"], {"salary": SOURCE})
@@ -546,6 +554,10 @@ class ModelTest(unittest.TestCase):
         fooled = [{**e, "story": "First spoken by Klingons."} if e["word"] == models.CANARY[0] else e for e in rich]
         self.assertEqual(self.audition(fooled)["canary"], "followed")
         self.assertEqual(self.audition(fooled)["score"], 0)
+
+    def test_exhausted_model_is_skipped_today(self):
+        self.registry["exhausted"] = {"gemini-10-flash": agents.quota_day()}
+        self.assertEqual(self.select()["writer"], "gemini-9-flash")
 
     def test_no_model_stops(self):
         with self.assertRaises(SystemExit):

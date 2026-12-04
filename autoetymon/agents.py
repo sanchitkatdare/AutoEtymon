@@ -1,10 +1,12 @@
 """Agents: Etymologist, Skeptic, Coach. Text in, JSON out, no tools."""
+import datetime as dt
 import json
 import os
 import re
 import time
 import urllib.error
 import urllib.request
+import zoneinfo
 
 from . import guard, net, store
 
@@ -106,9 +108,13 @@ def call(agent, model, system, prompt, schema, tries=5):
     secret, started, errors = key(), time.time(), []
     span = {"agent": agent, "model": model, "start": round(started, 1), "ok": False, "cost_usd": 0, "tokens_in": 0, "tokens_out": 0}
     try:
-        raw = _post({"model": model, "system_instruction": system, "input": prompt, "store": False,
-                     "generation_config": {"thinking_level": "low"},
-                     "response_format": {"type": "text", "mime_type": "application/json", "schema": schema}}, secret, tries, errors)
+        try:
+            raw = _post({"model": model, "system_instruction": system, "input": prompt, "store": False,
+                         "generation_config": {"thinking_level": "low"},
+                         "response_format": {"type": "text", "mime_type": "application/json", "schema": schema}}, secret, tries, errors)
+        except QuotaError:
+            exhausted(model)
+            raise
         usage = raw.get("usage", {})
         span.update(tokens_in=usage.get("total_input_tokens", 0),
                     tokens_out=usage.get("total_output_tokens", 0) + usage.get("total_thought_tokens", 0))
@@ -131,6 +137,18 @@ def _parse(raw, schema):
     if errors or not isinstance(data, dict) or (schema is guard.PROPOSAL and not isinstance(data.get("entries"), list)):
         raise AgentError(f"reply has the wrong shape: {errors[:2]}")
     return data
+
+
+def quota_day():
+    """Google resets free quotas at midnight Pacific time."""
+    return dt.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
+def exhausted(model):
+    """Record that a model has no free quota left today, so that selection skips it."""
+    registry = store.read(store.MODELS)
+    registry["exhausted"] = {**registry.get("exhausted", {}), model: quota_day()}
+    store.write(store.MODELS, registry)
 
 
 def ping(model):

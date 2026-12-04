@@ -175,7 +175,11 @@ def execute(run_id, kind, target, redo=()):
             if any(t["result"] == "deferred" for t in trace.values()):
                 break
         if any(t["result"] == "deferred" for t in traces.values()):
-            break
+            try:  # the model ran out of quota: switch to the next free model and retry those words
+                chosen = models.select()
+            except SystemExit:
+                break
+            traces = {w: t for w, t in traces.items() if t["result"] != "deferred"}
     if len(accepted) < target and (kind == "weekly" or not accepted):
         problems = [f"only {len(accepted)} of {target} words passed"]
     else:

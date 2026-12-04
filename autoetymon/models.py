@@ -162,6 +162,7 @@ def audition(role, model):
 def select():
     """Choose the newest free model that passes its audition for each role, and log any switch."""
     registry = load()
+    registry["exhausted"] = {m: d for m, d in registry.get("exhausted", {}).items() if d == agents.quota_day()}
     refresh(registry)
     store.write(store.MODELS, registry)  # agents.call() reads the free list from this file
     ranked = sorted(registry["free"], key=_rank, reverse=True)
@@ -171,6 +172,8 @@ def select():
         for model in ranked:
             if model in chosen.values():
                 continue  # the judge must not be the writer
+            if registry.get("exhausted", {}).get(model) == agents.quota_day():
+                continue  # no free quota left today
             result = registry["auditions"][role].get(model)
             try:
                 if not result or result["prompt"] != mark:
