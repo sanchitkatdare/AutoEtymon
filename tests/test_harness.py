@@ -313,6 +313,12 @@ class AgentTest(unittest.TestCase):
             with self.assertRaises(agents.QuotaError):
                 agents.call("x", "gemini-9-flash", "s", "p", {})
         self.assertEqual(registry["exhausted"], {"gemini-9-flash": agents.quota_day()})
+        self.assertNotIn("free_tier_seen", registry)
+        with mock.patch.object(agents, "_post", side_effect=agents.QuotaError("limit: 20 requests per day on Free Tier")), \
+             mock.patch.object(agents, "key"), mock.patch.object(store, "read", side_effect=lambda p: registry), \
+             mock.patch.object(store, "write", lambda p, d: registry.update(d)), self.assertRaises(agents.QuotaError):
+            agents.call("x", "gemini-9-flash", "s", "p", {})
+        self.assertEqual(registry["free_tier_seen"], agents.quota_day())
 
     def test_quota_defers_words(self):
         with mock.patch.object(agents, "etymologist", side_effect=agents.QuotaError("x")):

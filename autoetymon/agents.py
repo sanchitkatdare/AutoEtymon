@@ -112,8 +112,8 @@ def call(agent, model, system, prompt, schema, tries=5):
             raw = _post({"model": model, "system_instruction": system, "input": prompt, "store": False,
                          "generation_config": {"thinking_level": "low"},
                          "response_format": {"type": "text", "mime_type": "application/json", "schema": schema}}, secret, tries, errors)
-        except QuotaError:
-            exhausted(model)
+        except QuotaError as exc:
+            exhausted(model, "free tier" in str(exc).casefold())
             raise
         usage = raw.get("usage", {})
         span.update(tokens_in=usage.get("total_input_tokens", 0),
@@ -144,10 +144,14 @@ def quota_day():
     return dt.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles")).date().isoformat()
 
 
-def exhausted(model):
-    """Record that a model has no free quota left today, so that selection skips it."""
+def exhausted(model, free_tier=False):
+    """Record that a model has no free quota left today, so that selection skips it.
+
+    Google's quota message names the tier. It is the only proof that code sees of a project without billing."""
     registry = store.read(store.MODELS)
     registry["exhausted"] = {**registry.get("exhausted", {}), model: quota_day()}
+    if free_tier:
+        registry["free_tier_seen"] = quota_day()
     store.write(store.MODELS, registry)
 
 

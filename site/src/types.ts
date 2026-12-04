@@ -28,7 +28,7 @@ export interface Run {
 export interface Audition { passed: boolean; score: number; detail: string; date: string; prompt: string }
 export type Role = "writer" | "judge";
 export interface Registry {
-  checked: string | null; free: Record<string, { shutdown: string | null }>; active: Partial<Record<Role, string>>;
+  checked: string | null; free_tier_seen?: string; free: Record<string, { shutdown: string | null }>; active: Partial<Record<Role, string>>;
   auditions: Record<Role, Record<string, Audition>>; events: { date: string; kind: string; text: string }[];
 }
 export interface RootConflict { id: string; meaning: string; root: string; root_meanings: string[]; root_words: string[]; match: "exact" | "near" }

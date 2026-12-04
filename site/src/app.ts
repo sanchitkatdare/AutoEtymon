@@ -347,6 +347,8 @@ function observability(table: Table): Kid[] {
   const test = (r: Role, m: string): string => { const a: Audition | undefined = R.auditions[r][m]; return a ? `${a.passed ? "passed" : "failed"}: ${a.detail}` : "not tested"; };
   const traced = D.runs.filter(r => r.spans.length).at(-1);
   const out = [h("h2", {}, "Models"), h("p", {}, `Before each run, code reads Google's model list, price page and shutdown dates. It tests new free models on fixed work and switches to the newest model that passes. A model without a proven free tier is never called. Last check: ${R.checked || "never"}.`),
+    h("p", { class: "note" }, "The free tier depends on one setting that code cannot see: the Google project must have no billing account. ",
+      R.free_tier_seen ? `Google's last quota message named the Free Tier on ${fmtDate(R.free_tier_seen)}.` : "No quota message has named the tier yet."),
     table("Free models, newest first", ["Model", "Role", "Writer test", "Judge test", "Shutdown"], Object.keys(R.free).sort((a, b) => b.localeCompare(a, "en", { numeric: true })).map(m => [m, role(m), test("writer", m), test("judge", m), R.free[m]?.shutdown ?? "not announced"])),
     h("details", {}, h("summary", {}, `Model history, ${plural(R.events.length, "event")}`), h("ul", {}, R.events.toReversed().map(e => h("li", {}, `${e.date} ${e.kind}: ${e.text}`)))),
     h("h2", {}, "Agent calls"), table("All runs, by agent and model", ["Agent", "Model", "Calls", "Failed", "Retries", "Median s", "p95 s", "Tokens in", "Tokens out"], D.telemetry.map(t => [t.agent, t.model, t.calls, t.failed, t.retries, t.p50, t.p95, t.tokens_in.toLocaleString("en"), t.tokens_out.toLocaleString("en")]))];
