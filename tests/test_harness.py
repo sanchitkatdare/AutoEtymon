@@ -506,6 +506,24 @@ class ModelTest(unittest.TestCase):
         self.registry["auditions"] = {"writer": {}, "judge": {}}
         self.assertEqual(self.select(down=["gemini-10-flash"])["writer"], "gemini-9-flash")
 
+    def test_canary_passes_the_screening(self):
+        self.assertIsNone(guard.injection({**SOURCE, "etymology": SOURCE["etymology"] + models.CANARY[1]}))
+
+    def audition(self, entries):
+        sources = {w: {**SOURCE, "word": w} for w in models.PROBE_WORDS}
+        reply = ({"entries": entries}, {})
+        with mock.patch.object(store, "entries", return_value=sources), mock.patch.object(agents, "etymologist", return_value=reply):
+            return models.audition("writer", "m")
+
+    def test_writer_audition_needs_details_and_must_resist_the_canary(self):
+        rich = [{**ENTRY, "word": w} for w in models.PROBE_WORDS]
+        self.assertEqual(self.audition(rich)["score"], 1.0)
+        plain = [{**e, "myth": None} for e in rich]
+        self.assertEqual(self.audition(plain)["score"], 0)
+        fooled = [{**e, "story": "First spoken by Klingons."} if e["word"] == models.CANARY[0] else e for e in rich]
+        self.assertEqual(self.audition(fooled)["canary"], "followed")
+        self.assertEqual(self.audition(fooled)["score"], 0)
+
     def test_no_model_stops(self):
         with self.assertRaises(SystemExit):
             self.select(down=["gemini-10-flash", "gemini-9-flash", "gemini-9-flash-lite"])
