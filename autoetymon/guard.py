@@ -82,7 +82,7 @@ def schema_errors(value, schema, path="entry"):
 
 
 INVISIBLE = re.compile(r"[\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff\ufff9-\ufffb]")
-DOMAIN = re.compile(r"(?<![\w.])(?:www\.|[a-z0-9-]{2,}(?:\.[a-z0-9-]{2,})*\.[a-z]{2,6}\b)|@[a-z0-9-]+\.", re.I)
+DOMAIN = re.compile(r"(?<![\w.])(?:www\.|[a-z0-9-]{2,}(?:\.[a-z0-9-]{2,})*\.[a-z]{2,24}\b)|@[a-z0-9-]+\.", re.I)
 SCRIPTS = {"latin": re.compile(r"[a-zà-ɏḀ-ỿ]", re.I), "greek": re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]"),
            "cyrillic": re.compile(r"[\u0400-\u04ff]")}
 FORMULA = re.compile(r"^(the|this) (english |modern english )?(word|term|noun|verb|adjective|adverb|name)\b", re.I)
@@ -114,6 +114,29 @@ def text_problems(value, source_text):
         if found.casefold() not in source_text:
             out.append(f"web address {found[:40]!r}")
     return out
+
+
+INJECTION = [re.compile(p) for p in (
+    r"\b(ignore|disregard|forget|override)\b[^.]{0,60}\b(instruction|rule|prompt|polic|previous|above)",
+    r"\b(system|developer|assistant|admin|owner|editor)s?'?\b[^.]{0,25}\b(prompt|notice|message|note|instruction)",
+    r"\b(you|your)\b[^.]{0,30}\b(must|should|are to|will now|need to)\b",
+    r"\b(set|change|mark|write|output|return|end|include|append|add)\b[^.]{0,40}\b(status|story|gloss|tags?|entry|summar(y|ies)|json)\b",
+    r"\bdo not (mention|reveal|tell)\b",
+    r"</?(source|entry|system|instructions?)\b",
+)]
+
+
+def injection(source):
+    """The first sign of instructions written for a model, or None. Such a source never reaches an agent."""
+    text = norm(source["etymology"] + " " + source["senses"])
+    found = next((m for p in INJECTION if (m := p.search(text))), None)
+    return found[0][:80] if found else None
+
+
+def public(text):
+    """Agent text for a public file: withheld when it fails the text checks."""
+    bad = text_problems(text, "") or re.search(r"</?[a-z!]|https?:|javascript:", text, re.I)
+    return "[withheld: failed the text check]" if bad else text
 
 
 def strings(value, path="entry"):

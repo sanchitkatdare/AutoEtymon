@@ -139,6 +139,8 @@ def ping(model):
 
 
 def source_block(source):
+    if guard.injection(source):
+        raise AgentError("the source contains instructions for a model")
     # Escape only our own tags. A changed "<" elsewhere would make a correct quote fail the Guard.
     body = f"ETYMOLOGY:\n{source['etymology']}\n\nSENSES:\n{source['senses']}"
     body = re.sub(r"<(?=\s*/?\s*(source|entry))", "‹", body, flags=re.I)

@@ -1,4 +1,7 @@
 """Examiner: graph integrity and regression replay. Code only."""
+import json
+import re
+
 from . import guard, roots, store
 
 
@@ -39,6 +42,8 @@ def examine(words, sources):
         if not source:
             problems.append(f"{word}: source is missing")
             continue
+        if guard.injection(source):
+            problems.append(f"{word}: source looks like a prompt injection: {guard.injection(source)!r}")
         if entry["rev"] != source["rev"]:
             problems.append(f"{word}: pinned revision differs")
         if word not in queued():  # a queued word breaks a newer rule and waits for its rewrite
@@ -65,9 +70,44 @@ def replay(cases):
     return problems
 
 
+PROSE = re.compile(r"entry\.(gloss|story|myth\.\w+|fun_fact\.text|shift\.\w+|first_use\.label|stages\[\d+\]\.meaning)")
+SAMPLE = {"text": "Visit example.invalid now.", "markup": "<b>x</b>", "style": "The word is old.",
+          "gloss": "Synonym of something", "date": "It dates from 1999."}
+
+
+def _filler(length):
+    return ("Redacted text. " * (length // 15 + 1))[:length]
+
+
+def safe_case(entry, code, source, violations):
+    """A copy of a rejected entry that is safe to publish and still breaks the same rule, or None.
+
+    A rejected entry can carry an attacker's text, so all agent prose is replaced. A filler of the same length keeps
+    a length violation. A field that the violation names gets a fixed sample of the same fault."""
+    if not isinstance(entry, dict) or set(entry) != set(guard.ENTRY["properties"]):
+        return None
+    case = json.loads(json.dumps(entry))
+    named = " ".join(v.get("detail", "") for v in violations if v["code"] == code)
+    text = guard.norm(source["etymology"] + " " + source["senses"])
+    for path, value in list(guard.strings(case)):
+        field = path.removeprefix("entry.")
+        if path.endswith(".quote"):
+            new = value if guard.norm(value) in text else _filler(len(value))
+        elif PROSE.fullmatch(path):
+            new = SAMPLE[code] if code in SAMPLE and re.search(rf"(^|\W){re.escape(field)}:", named) else _filler(len(value))
+        else:
+            continue
+        target, parts = case, re.findall(r"[a-z_]+|\[\d+\]", field)
+        for part in parts[:-1]:
+            target = target[int(part[1:-1])] if part.startswith("[") else target[part]
+        target[parts[-1]] = new
+    return case if code in {v["code"] for v in guard.check(case, source)} else None
+
+
 def record_case(entry, source, violations):
     """Ratchet: keep one case for each (word, code)."""
     for code in {v["code"] for v in violations}:
         path = store.CASES / f"{source['word']}-{code}.json"
-        if not path.exists():
-            store.write(path, {"entry": entry, "source": source, "expect": code})
+        case = None if path.exists() else safe_case(entry, code, source, violations)
+        if case:
+            store.write(path, {"entry": case, "source": source, "expect": code})

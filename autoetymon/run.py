@@ -7,6 +7,10 @@ from . import agents, examiner, guard, models, roots, scout, store
 ATTEMPTS, BATCH, ROUNDS = 3, 8, 3
 
 
+def _public(problems):
+    return [{**p, "detail": guard.public(p["detail"])} for p in problems]
+
+
 def ingest(words, sources):
     """Like _ingest. If the free quota ends, unfinished words are deferred, not held."""
     accepted, traces, usage = {}, {w: {"attempts": [], "result": "held"} for w in words}, []
@@ -39,7 +43,7 @@ def _ingest(words, sources, accepted, traces, usage):
             entry = entries.get(word)
             problems = guard.check(entry, sources[word]) if entry else [{"code": "word", "detail": "entry is missing"}]
             if problems:
-                traces[word]["attempts"].append({"stage": "guard", "problems": problems})
+                traces[word]["attempts"].append({"stage": "guard", "problems": _public(problems)})
                 feedback[word] = {"entry": entry, "problems": problems}
                 if entry:
                     examiner.record_case(entry, sources[word], problems)
@@ -60,7 +64,7 @@ def _ingest(words, sources, accepted, traces, usage):
                     pending.remove(word)
                 else:
                     problems = [{"code": "unsupported", "detail": verdict["problem"]}]
-                    traces[word]["attempts"].append({"stage": "skeptic", "problems": problems})
+                    traces[word]["attempts"].append({"stage": "skeptic", "problems": _public(problems)})
                     feedback[word] = {"entry": entries[word], "problems": problems}
 
 
@@ -180,6 +184,7 @@ def propose_lesson(record):
     if not failures:
         return None
     lesson, _ = agents.coach(failures[:80])
-    proposal = {"run": record["id"], "status": "pending", **lesson, "failures_seen": len(failures)}
+    proposal = {"run": record["id"], "status": "pending", **{k: guard.public(v) for k, v in lesson.items()},
+                "failures_seen": len(failures)}
     store.write(store.PROPOSALS / f"{record['id']}.json", proposal)
     return proposal

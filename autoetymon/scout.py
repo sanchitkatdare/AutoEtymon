@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from . import net, store
+from . import guard, net, store
 
 API = "https://en.wiktionary.org/w/api.php?"
 DELAY = 1.5  # seconds between requests, to respect the rate limit
@@ -82,6 +82,11 @@ def fetch(word):
     time.sleep(DELAY)
     parsed = parse_english(page.get("extract", ""))
     if not parsed or not qualifies(*parsed):
+        return None
+    sign = guard.injection({"etymology": parsed[0], "senses": parsed[1]})
+    if sign:  # possible prompt injection: keep it away from the agents, and record why
+        store.write(store.QUARANTINE, {**(store.read(store.QUARANTINE) if store.QUARANTINE.exists() else {}),
+                                       word: {"rev": page["revisions"][0]["revid"], "sign": sign}})
         return None
     revision = page["revisions"][0]
     source = {"word": word, "rev": revision["revid"], "rev_date": revision["timestamp"][:10],
